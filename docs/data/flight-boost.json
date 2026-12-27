@@ -1,0 +1,97 @@
+{
+  "id": "flight-boost",
+  "label": {
+    "en": "Boost",
+    "fr": "Accélérer",
+    "es": "Acelerar",
+    "de": "Beschleunigen",
+    "it": "Accelerare",
+    "pt": "Acelerar",
+    "nl": "Versnellen",
+    "pl": "Przyspieszenie",
+    "ru": "Ускорение",
+    "tr": "Hızlanma",
+    "ja": "加速",
+    "ko": "가속",
+    "zh": "加速"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "boost",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.19,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 51.98139,
+    "translation": 0.352127,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3.6,
+  "keys": 928,
+  "fingerprint": "c0cfb4aa0025a8044ee1b083105238d6568ed19ddea22bf355d17285752b6f01",
+  "files": {
+    "motion": {
+      "path": "clips/flight-boost.glb",
+      "bytes": 19604,
+      "sha256": "22dea1b3bb710f9bffd8d0d12acbb80127f66e9ca6995757cde23d454cc5bd9e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-boost.glb"
+    },
+    "model": {
+      "path": "models/flight-boost.glb",
+      "bytes": 1252336,
+      "sha256": "bb7d09521d81af5d072f9fa22450debbdf41e484dbff56d50843464b2d1f7621",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-boost.glb"
+    },
+    "poster": {
+      "path": "posters/flight-boost.webp",
+      "bytes": 9096,
+      "sha256": "8975b122b35b0005bf548164797d42f5a26cf91089508418a79217d6a7970b22",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-boost.webp"
+    },
+    "preview": {
+      "path": "previews/flight-boost.mp4",
+      "bytes": 112476,
+      "sha256": "c1687ee1d5644e4d17b7adca2cdf8ce0c86ed5f6e851bbdf8f75734b1b7276e2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 29,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-boost.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05812,
+      0.77104,
+      -0.08885
+    ],
+    "height": 1.99525,
+    "floor": -0.09254,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Boost (flight-boost) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-boost",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

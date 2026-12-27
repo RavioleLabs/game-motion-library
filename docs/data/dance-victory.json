@@ -1,0 +1,97 @@
+{
+  "id": "dance-victory",
+  "label": {
+    "en": "Victory",
+    "fr": "Victoire",
+    "es": "Victoria",
+    "de": "Sieg",
+    "it": "Vittoria",
+    "pt": "Vitória",
+    "nl": "Overwinning",
+    "pl": "Zwycięstwo",
+    "ru": "Победа",
+    "tr": "Zafer",
+    "ja": "勝利",
+    "ko": "승리",
+    "zh": "胜利"
+  },
+  "category": "dance",
+  "collection": "dance",
+  "author": "RavioleLabs",
+  "sourceTitle": "Dance",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "victory",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 2,
+  "channels": 16,
+  "moving": 14,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.4,
+  "keys": 1360,
+  "fingerprint": "2b5a7236aae05426f2a5d216d6fbd2c12a7ffcdb0ebca1238e347dbe6b862b2c",
+  "files": {
+    "motion": {
+      "path": "clips/dance-victory.glb",
+      "bytes": 26612,
+      "sha256": "ba0bd855b3eb5aaaeada18969fd346778e0b32c5854be0024ba38efc9685f3ca",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/dance-victory.glb"
+    },
+    "model": {
+      "path": "models/dance-victory.glb",
+      "bytes": 1254808,
+      "sha256": "9afb7c15a6d48c14ec9c101836c103140b03e82f1770926e93ccbe1aa0d5caf8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/dance-victory.glb"
+    },
+    "poster": {
+      "path": "posters/dance-victory.webp",
+      "bytes": 8644,
+      "sha256": "f102245c3292f870a671677ce10c7ea38dc88e169bcbb5089146bf79cd18526b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/dance-victory.webp"
+    },
+    "preview": {
+      "path": "previews/dance-victory.mp4",
+      "bytes": 124681,
+      "sha256": "248d17bc524d438baabc902ead620ea72c8c724dd153d39cf681154c5e6c0f47",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-victory.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01202,
+      1.10584,
+      -0.01422
+    ],
+    "height": 2.65298,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Victory (dance-victory) · RavioleLabs, Dance, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=dance-victory",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

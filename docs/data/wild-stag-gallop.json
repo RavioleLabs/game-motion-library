@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-gallop",
+  "label": {
+    "en": "Stag · Gallop",
+    "fr": "Cerf · Galoper",
+    "es": "Ciervo · Galopar",
+    "de": "Hirsch · Galopp",
+    "it": "Cervo · Galoppo",
+    "pt": "Veado · Galope",
+    "nl": "Hert · Galop",
+    "pl": "Jeleń · Galop",
+    "ru": "Олень · Галоп",
+    "tr": "Geyik · Dörtnala",
+    "ja": "雄鹿 · ギャロップ",
+    "ko": "수사슴 · 전력 질주",
+    "zh": "雄鹿 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.5,
+  "channels": 32,
+  "moving": 31,
+  "joints": 38,
+  "endpoints": {
+    "match": false,
+    "failing": 18,
+    "rotationDegrees": 30.803657,
+    "translation": 0.005423,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 43.8,
+  "keys": 404,
+  "fingerprint": "f00a015ba80e14fe53a9194be27a689a7b115b9703630f753e0b4be3bfa0d8ac",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-gallop.glb",
+      "bytes": 25180,
+      "sha256": "caad167da8e953344310ccda8edca1747f4284299cdcfb15bc18af92b248b9ca",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-gallop.glb",
+      "bytes": 335548,
+      "sha256": "b1b2c8e394ba9da87682a9871579081e0a60f61fcf0def2ac30daa4d5c6e2fc9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-gallop.webp",
+      "bytes": 14228,
+      "sha256": "5cc2aa50a580ab3f26a4b2f27203d6ef47b35ac01bc7656018a14580c308e7d8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-gallop.mp4",
+      "bytes": 80380,
+      "sha256": "1621a6494761983454ed1a6e3a954ebfde6af06124c6bb792abb29692057471b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 12,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.13035,
+      2.32964,
+      0.33354
+    ],
+    "height": 6.84513,
+    "floor": -0.09447,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Gallop (wild-stag-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

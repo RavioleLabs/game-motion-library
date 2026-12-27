@@ -1,0 +1,97 @@
+{
+  "id": "ual-swim-fwd-loop",
+  "label": {
+    "en": "Swim · Forward",
+    "fr": "Nager · En avant",
+    "es": "Nadar · Adelante",
+    "de": "Schwimmen · Vorwärts",
+    "it": "Nuotare · Avanti",
+    "pt": "Nadar · Para frente",
+    "nl": "Zwemmen · Vooruit",
+    "pl": "Pływanie · Do przodu",
+    "ru": "Плавание · Вперёд",
+    "tr": "Yüzme · İleri",
+    "ja": "泳ぐ · 前進",
+    "ko": "수영 · 앞으로",
+    "zh": "游泳 · 向前"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Swim_Fwd_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.04,
+  "duration": 1.333333,
+  "channels": 46,
+  "moving": 20,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.3,
+  "keys": 1126,
+  "fingerprint": "c0b07d256742f03c5e568046040408c65501479843365c01f43b469ad2b017ad",
+  "files": {
+    "motion": {
+      "path": "clips/ual-swim-fwd-loop.glb",
+      "bytes": 43092,
+      "sha256": "a9fc5ccda80a40400db3c678e635d10c7067404d9bbb502b89b8d879ec71e534",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-swim-fwd-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-swim-fwd-loop.glb",
+      "bytes": 1259344,
+      "sha256": "bd6f35d8d4f3c6b449876afe8a02b8e5ce64130ec10c528a54875e37b681a44c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-swim-fwd-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-swim-fwd-loop.webp",
+      "bytes": 8448,
+      "sha256": "3f16de618cd6446683ab680c140ce0c0c80eb1fbb156f226e3d17bee72ca3f4c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-swim-fwd-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-swim-fwd-loop.mp4",
+      "bytes": 95586,
+      "sha256": "5b2c9ed5841532583bfd69072888e165d3d28e72a37df9bda4766fea65feb3d5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-swim-fwd-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0389,
+      -0.20446,
+      0.0743
+    ],
+    "height": 2.66521,
+    "floor": -0.5887,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Swim · Forward (ual-swim-fwd-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-swim-fwd-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

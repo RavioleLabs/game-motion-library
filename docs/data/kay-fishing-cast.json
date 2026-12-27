@@ -1,0 +1,97 @@
+{
+  "id": "kay-fishing-cast",
+  "label": {
+    "en": "Fish · Cast a line",
+    "fr": "Pêcher · Lancer la ligne",
+    "es": "Pescar · Lanzar el sedal",
+    "de": "Angeln · Angel auswerfen",
+    "it": "Pescare · Lanciare la lenza",
+    "pt": "Pescar · Lançar a linha",
+    "nl": "Vissen · Lijn uitwerpen",
+    "pl": "Łowienie ryb · Zarzucanie wędki",
+    "ru": "Рыбачить · Заброс лески",
+    "tr": "Balık tutma · Olta atma",
+    "ja": "釣り · 釣り糸を投げる",
+    "ko": "낚시 · 낚싯줄 던지기",
+    "zh": "钓鱼 · 抛竿"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Fishing_Cast",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.916667,
+  "channels": 25,
+  "moving": 20,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.242086,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 22.9,
+  "keys": 945,
+  "fingerprint": "e4c86d0f8decc57a42b64b502f5877990e5f5c57aee0dce1bf31085edeabdd2d",
+  "files": {
+    "motion": {
+      "path": "clips/kay-fishing-cast.glb",
+      "bytes": 25928,
+      "sha256": "ea8bc74b5c44ec8bdc1f7df44042adf83165dd86b1e53b26e971935c5e623457",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-fishing-cast.glb"
+    },
+    "model": {
+      "path": "models/kay-fishing-cast.glb",
+      "bytes": 1259032,
+      "sha256": "75c0543deefdf911a688b041bbe6f4a19ac0710abd5bef34580add7d75c84d98",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-fishing-cast.glb"
+    },
+    "poster": {
+      "path": "posters/kay-fishing-cast.webp",
+      "bytes": 9024,
+      "sha256": "924caa91033ee1d295abc7c58d52f21836ccb5cb51a4f8bd24b3195ba8a2d3ba",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-fishing-cast.webp"
+    },
+    "preview": {
+      "path": "previews/kay-fishing-cast.mp4",
+      "bytes": 146144,
+      "sha256": "8d61d2e01d44874c1055886232cc252bea5845cca08cbdb3635d231639886c5c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 46,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-fishing-cast.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.10674,
+      0.88836,
+      0.15938
+    ],
+    "height": 2.14226,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fish · Cast a line (kay-fishing-cast) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-fishing-cast",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

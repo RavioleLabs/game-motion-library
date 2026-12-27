@@ -1,0 +1,97 @@
+{
+  "id": "flight-look-around",
+  "label": {
+    "en": "Look around",
+    "fr": "Regarder autour de soi",
+    "es": "Mirar alrededor",
+    "de": "Umschauen",
+    "it": "Guardarsi intorno",
+    "pt": "Olhar em volta",
+    "nl": "Rondkijken",
+    "pl": "Rozglądanie się",
+    "ru": "Оглядеться",
+    "tr": "Etrafa bakma",
+    "ja": "見回す",
+    "ko": "둘러보기",
+    "zh": "环顾"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "look-around",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 7,
+    "rotationDegrees": 1.887376,
+    "translation": 0.042595,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 2.1,
+  "keys": 2320,
+  "fingerprint": "f2d96b77cf5d1179a5b45e2a8592927eeb5db3548cbbfbdfc349c5b521d5e490",
+  "files": {
+    "motion": {
+      "path": "clips/flight-look-around.glb",
+      "bytes": 41904,
+      "sha256": "f99c7f88367f941462b878bbba7edab8226814754596508a01e30aefa4e1e615",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-look-around.glb"
+    },
+    "model": {
+      "path": "models/flight-look-around.glb",
+      "bytes": 1268768,
+      "sha256": "d6ba12fafe88cf31ecebf9a2e27facb98bd35959ef004b0aa20022b44d840f01",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-look-around.glb"
+    },
+    "poster": {
+      "path": "posters/flight-look-around.webp",
+      "bytes": 10814,
+      "sha256": "b08e4abefa6071b77ea2df9c1a7b5bec8be5414cd1028493f7655928cde6b167",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-look-around.webp"
+    },
+    "preview": {
+      "path": "previews/flight-look-around.mp4",
+      "bytes": 133144,
+      "sha256": "d73b45950bff5dc01712143b567a7fc181a597d0c21ff85da3f372d41e376a29",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 72,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-look-around.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01236,
+      0.88677,
+      -0.08016
+    ],
+    "height": 2.14968,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Look around (flight-look-around) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-look-around",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

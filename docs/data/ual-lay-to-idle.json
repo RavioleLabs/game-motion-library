@@ -1,0 +1,97 @@
+{
+  "id": "ual-lay-to-idle",
+  "label": {
+    "en": "Lie down → Stand up",
+    "fr": "S’allonger → Se relever",
+    "es": "Tumbarse → Levantarse",
+    "de": "Hinlegen → Aufstehen",
+    "it": "Sdraiarsi → Alzarsi",
+    "pt": "Deitar → Levantar",
+    "nl": "Gaan liggen → Opstaan",
+    "pl": "Położenie się → Wstawanie",
+    "ru": "Лечь → Встать",
+    "tr": "Uzanma → Ayağa kalkma",
+    "ja": "横になる → 立ち上がる",
+    "ko": "눕기 → 일어서기",
+    "zh": "躺下 → 起身"
+  },
+  "category": "daily",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "LayToIdle",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.533333,
+  "channels": 50,
+  "moving": 49,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 49,
+    "rotationDegrees": 94.165823,
+    "translation": 0.847451,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 53.2,
+  "keys": 2304,
+  "fingerprint": "8c4d97964474a0f74b8140b00e861a9a69e4f88afe203a89f579c34823feaef9",
+  "files": {
+    "motion": {
+      "path": "clips/ual-lay-to-idle.glb",
+      "bytes": 62832,
+      "sha256": "36fdbf10710a7903951f7f0c4bef89b63065e4f182547b08f8b4152a3bdc2645",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-lay-to-idle.glb"
+    },
+    "model": {
+      "path": "models/ual-lay-to-idle.glb",
+      "bytes": 1279100,
+      "sha256": "792c0b1fdfead75c911d34db1474227bcdcb28a9409571456a0eec33270b7cdd",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-lay-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/ual-lay-to-idle.webp",
+      "bytes": 9092,
+      "sha256": "bd758ab3fc218522670f936e5acc47e1b3eb68dd4356082ad12e674deba69ed7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-lay-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/ual-lay-to-idle.mp4",
+      "bytes": 141748,
+      "sha256": "eae5d4d2e80ff5a08ea2ba55cc03406b90d910c47e163c185fbe8d9c5a39ea7e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 37,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-lay-to-idle.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.05045,
+      0.718,
+      -0.26383
+    ],
+    "height": 2.26065,
+    "floor": -0.08488,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Lie down → Stand up (ual-lay-to-idle) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-lay-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-walk",
+  "label": {
+    "en": "Fox · Walk",
+    "fr": "Renard · Marcher",
+    "es": "Zorro · Caminar",
+    "de": "Fuchs · Gehen",
+    "it": "Volpe · Camminare",
+    "pt": "Raposa · Caminhar",
+    "nl": "Vos · Lopen",
+    "pl": "Lis · Chód",
+    "ru": "Лиса · Ходьба",
+    "tr": "Tilki · Yürüme",
+    "ja": "キツネ · 歩く",
+    "ko": "여우 · 걷기",
+    "zh": "狐狸 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 40,
+  "moving": 39,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 10,
+    "rotationDegrees": 8.437239,
+    "translation": 0.000957,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 19.4,
+  "keys": 1015,
+  "fingerprint": "eac4d1855066126a7331e2ddec03f0ce2af24188480ee507dbc5bfc1f6579638",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-walk.glb",
+      "bytes": 40600,
+      "sha256": "8f6ebdb0c311b1cbc98d828a1ccd979a740530af5999fa2ebd3c3a249d310c08",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-walk.glb",
+      "bytes": 240824,
+      "sha256": "e04ebd27add31a8d543168ea63939ae451e7908eb333f56987dcce6aad655124",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-walk.webp",
+      "bytes": 11118,
+      "sha256": "fc73f3c50881d84148fe6cdbed22fba4095b554baf0c2efdfc03a723ef972932",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-walk.mp4",
+      "bytes": 89145,
+      "sha256": "9c7cf79432fc166a9824d537da3011663c18ed8766956ed95bee30c5fcb3d83c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-walk.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.16805,
+      1.05724,
+      -0.08568
+    ],
+    "height": 5.74424,
+    "floor": -0.03844,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Walk (wild-fox-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

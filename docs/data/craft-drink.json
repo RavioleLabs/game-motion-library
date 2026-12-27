@@ -1,0 +1,97 @@
+{
+  "id": "craft-drink",
+  "label": {
+    "en": "Drink",
+    "fr": "Boire",
+    "es": "Beber",
+    "de": "Trinken",
+    "it": "Bere",
+    "pt": "Beber",
+    "nl": "Drinken",
+    "pl": "Picie",
+    "ru": "Пить",
+    "tr": "İçme",
+    "ja": "飲む",
+    "ko": "마시기",
+    "zh": "喝水"
+  },
+  "category": "daily",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Boire",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 6.7,
+  "channels": 7,
+  "moving": 6,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.5,
+  "keys": 1213,
+  "fingerprint": "0eee9e52bcef772b614dbbf0e74e899a5c3db7436140f9d55f344d0c02183b1b",
+  "files": {
+    "motion": {
+      "path": "clips/craft-drink.glb",
+      "bytes": 22360,
+      "sha256": "59b4c22e087a08a0c0acb36c3d99d4cf225e749d76cc461209436fa80558bcce",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-drink.glb"
+    },
+    "model": {
+      "path": "models/craft-drink.glb",
+      "bytes": 1266052,
+      "sha256": "4b4fbcbc3656ec873dd961144f35844f0b8929a1d4da8a9bc9a48a0067f5a787",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-drink.glb"
+    },
+    "poster": {
+      "path": "posters/craft-drink.webp",
+      "bytes": 10030,
+      "sha256": "9901881e2d2e20c42da3acd028ff4afef69ddcc2f7240235e58552b5959c5883",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-drink.webp"
+    },
+    "preview": {
+      "path": "previews/craft-drink.mp4",
+      "bytes": 145064,
+      "sha256": "3f99c8e945f61230b33c50ec894b84ea2a904cc4588c38b1bf3d4d28459c49db",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 161,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-drink.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.08593,
+      0.90901,
+      0.08409
+    ],
+    "height": 2.16087,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Drink (craft-drink) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-drink",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

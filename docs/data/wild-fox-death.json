@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-death",
+  "label": {
+    "en": "Fox · Death",
+    "fr": "Renard · Mort",
+    "es": "Zorro · Muerte",
+    "de": "Fuchs · Tod",
+    "it": "Volpe · Morte",
+    "pt": "Raposa · Morte",
+    "nl": "Vos · Dood",
+    "pl": "Lis · Śmierć",
+    "ru": "Лиса · Смерть",
+    "tr": "Tilki · Ölüm",
+    "ja": "キツネ · 死亡",
+    "ko": "여우 · 사망",
+    "zh": "狐狸 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 40,
+  "moving": 40,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 32,
+    "rotationDegrees": 107.50006,
+    "translation": 0.008874,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 28.9,
+  "keys": 1040,
+  "fingerprint": "11a0b3ae44e210c081a998d43fe5686424b4b341361733fd45bf93388c54c8c6",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-death.glb",
+      "bytes": 40872,
+      "sha256": "59306484b6c5aa44443c1c3781e52d02d5f8ebe132b100c522e9e4634957a50e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-death.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-death.glb",
+      "bytes": 241092,
+      "sha256": "624122a6edaf9696e90ed079c8258f99def908560cae061cf280742bbd16b528",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-death.webp",
+      "bytes": 6206,
+      "sha256": "a96874a15560bf60821903073e8654c73f66dde00112ee7e1d653807e38c3b9b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-death.mp4",
+      "bytes": 69150,
+      "sha256": "c4781e7c63223f08a6306db3257ba146289f4954b2e0ef1b44400080cd7aa0e1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-death.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      1.03862,
+      1.10097,
+      -0.09648
+    ],
+    "height": 7.04824,
+    "floor": -0.29004,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Death (wild-fox-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

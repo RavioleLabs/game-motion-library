@@ -1,0 +1,97 @@
+{
+  "id": "wild-cow-walk",
+  "label": {
+    "en": "Cow · Walk",
+    "fr": "Vache · Marcher",
+    "es": "Vaca · Caminar",
+    "de": "Kuh · Gehen",
+    "it": "Mucca · Camminare",
+    "pt": "Vaca · Caminhar",
+    "nl": "Koe · Lopen",
+    "pl": "Krowa · Chód",
+    "ru": "Корова · Ходьба",
+    "tr": "İnek · Yürüme",
+    "ja": "牛 · 歩く",
+    "ko": "소 · 걷기",
+    "zh": "奶牛 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-cow",
+  "rigHash": "11b12caf1bc4ec72",
+  "species": "cow",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.666667,
+  "channels": 33,
+  "moving": 32,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.152492,
+    "translation": 0.000022,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 33.4,
+  "keys": 1313,
+  "fingerprint": "ed03eb477fb0d6431e97db6a766435da755cb6b630ae2057ef56eb17594e876f",
+  "files": {
+    "motion": {
+      "path": "r2/clips/wild-cow-walk.glb",
+      "bytes": 36072,
+      "sha256": "c7244140b6802aa5fecfcfcdcb87b6086cb3cc59a60964cac997b94c847922a6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/clips/wild-cow-walk.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-cow-walk.glb",
+      "bytes": 151824,
+      "sha256": "491b7f016394d4707aaee47e8c8b9cc840b2631af222041c7caaa212bd8a6435",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-cow-walk.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-cow-walk.webp",
+      "bytes": 9716,
+      "sha256": "b5bdc05790e1b36404224092afb1b9d161c23466a4c5c55f46e26fbb1b05790e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-cow-walk.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-cow-walk.mp4",
+      "bytes": 126438,
+      "sha256": "4d5ef133c509803bc99251253ff815e080a81a3c0fc04968b507fa443eb0ac41",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-cow-walk.mp4"
+    }
+  },
+  "previewRig": "wild-cow",
+  "display": {
+    "center": [
+      -0.06355,
+      2.27039,
+      0.45561
+    ],
+    "height": 9.93273,
+    "floor": -0.08241,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Cow · Walk (wild-cow-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-cow-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

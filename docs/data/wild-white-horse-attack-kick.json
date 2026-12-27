@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-attack-kick",
+  "label": {
+    "en": "White horse · Kick",
+    "fr": "Cheval blanc · Coup de pied",
+    "es": "Caballo blanco · Patada",
+    "de": "Weißes Pferd · Tritt",
+    "it": "Cavallo bianco · Calcio",
+    "pt": "Cavalo branco · Chute",
+    "nl": "Wit paard · Trap",
+    "pl": "Biały koń · Kopnięcie",
+    "ru": "Белая лошадь · Удар ногой",
+    "tr": "Beyaz at · Tekme",
+    "ja": "白馬 · キック",
+    "ko": "백마 · 발차기",
+    "zh": "白马 · 踢腿"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Kick",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 36,
+  "moving": 35,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 13,
+    "rotationDegrees": 8.971298,
+    "translation": 0.000358,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 52.6,
+  "keys": 876,
+  "fingerprint": "253d33befdb28ea8d4a4d243ec3c32b5488cc36a76aa5421a3b6e1ece9297023",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-attack-kick.glb",
+      "bytes": 36780,
+      "sha256": "4159417e939e9009e13bd0b35887d8441ace0965206c5cbbfd7630513d8f45b3",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-attack-kick.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-attack-kick.glb",
+      "bytes": 272184,
+      "sha256": "1f8f0744b602b650952a4b05634bc17c322f198b3ddf14ea874402b03ce159fb",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-attack-kick.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-attack-kick.webp",
+      "bytes": 7322,
+      "sha256": "60510a6ce74c2a99ff58064c7e7d92e1f932a195b813d9b9a4be007239bcd47e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-attack-kick.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-attack-kick.mp4",
+      "bytes": 71651,
+      "sha256": "d7800ea01c0812bcdb0ac67dda6f6a115504ee065ba7e8b3d2b948aef386869f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-attack-kick.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      0.04996,
+      2.19213,
+      -0.12257
+    ],
+    "height": 8.02569,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Kick (wild-white-horse-attack-kick) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-attack-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

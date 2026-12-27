@@ -1,0 +1,97 @@
+{
+  "id": "craft-rude-gesture",
+  "label": {
+    "en": "Rude gesture",
+    "fr": "Geste impoli",
+    "es": "Gesto grosero",
+    "de": "Unhöfliche Geste",
+    "it": "Gesto scortese",
+    "pt": "Gesto rude",
+    "nl": "Grof gebaar",
+    "pl": "Niegrzeczny gest",
+    "ru": "Грубый жест",
+    "tr": "Kaba hareket",
+    "ja": "無礼な仕草",
+    "ko": "무례한 손짓",
+    "zh": "粗鲁手势"
+  },
+  "category": "social",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Faire un doigt",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 4.2,
+  "channels": 8,
+  "moving": 7,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 4,
+    "rotationDegrees": 78.608642,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.6,
+  "keys": 890,
+  "fingerprint": "bdd1ed7c98aca702cb3777fc329152dd5a0e7d807906e38081ff87efc6cd4d0d",
+  "files": {
+    "motion": {
+      "path": "clips/craft-rude-gesture.glb",
+      "bytes": 17412,
+      "sha256": "dca969c653287614ed1fe0e179f8a0bcdc7938c73b5633a33e950a607cb35467",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-rude-gesture.glb"
+    },
+    "model": {
+      "path": "models/craft-rude-gesture.glb",
+      "bytes": 1258188,
+      "sha256": "9972e1cb967b6ea2c0846fab76a34d88bb5dfaa8fa01306bc29295812d69e6ee",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-rude-gesture.glb"
+    },
+    "poster": {
+      "path": "posters/craft-rude-gesture.webp",
+      "bytes": 9940,
+      "sha256": "0f9e8f976e7bb5a6700ac98248b54c4a4a65c0520193565ee29d40c6cbcaaef0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-rude-gesture.webp"
+    },
+    "preview": {
+      "path": "previews/craft-rude-gesture.mp4",
+      "bytes": 94399,
+      "sha256": "35bee288e2526d5ec88a717ceb794ea26085c696e8ede72e4d0e149a1948f15f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 101,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-rude-gesture.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02694,
+      0.94312,
+      0.14573
+    ],
+    "height": 2.23849,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Rude gesture (craft-rude-gesture) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-rude-gesture",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-gallop",
+  "label": {
+    "en": "Alpaca · Gallop",
+    "fr": "Alpaga · Galoper",
+    "es": "Alpaca · Galopar",
+    "de": "Alpaka · Galopp",
+    "it": "Alpaca · Galoppo",
+    "pt": "Alpaca · Galope",
+    "nl": "Alpaca · Galop",
+    "pl": "Alpaka · Galop",
+    "ru": "Альпака · Галоп",
+    "tr": "Alpaka · Dörtnala",
+    "ja": "アルパカ · ギャロップ",
+    "ko": "알파카 · 전력 질주",
+    "zh": "羊驼 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 39,
+  "moving": 36,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000012,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 41.2,
+  "keys": 615,
+  "fingerprint": "81bf2f94c74a1800671e298cc9e1e83184a343fbeed4088c06c6f67d59fdda58",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-gallop.glb",
+      "bytes": 31876,
+      "sha256": "1fa334a6a6c52e93492836c5d7a23c6a6f4c9c17e71a87737a9c7d4c95056c15",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-gallop.glb",
+      "bytes": 254548,
+      "sha256": "bd841d209cc94a2f1cefc6e5736dc7f425ede5b9554b845463ee27e50f7a5e9f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-gallop.webp",
+      "bytes": 10822,
+      "sha256": "8daa424d9c9c3c7dc1d0c1ce5f2f315af7c77a93eea67bbac493c7bfbd1667da",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-gallop.mp4",
+      "bytes": 81236,
+      "sha256": "2b563c71a3253c6b158bd35c372f1d922f44f067935fe467d6ac771ff6ca4764",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      0.00054,
+      2.3407,
+      0.19249
+    ],
+    "height": 6.44873,
+    "floor": -0.04277,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Gallop (wild-alpaca-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

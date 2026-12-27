@@ -1,0 +1,97 @@
+{
+  "id": "dance-dab",
+  "label": {
+    "en": "Dab",
+    "fr": "Dab",
+    "es": "Dab",
+    "de": "Dab",
+    "it": "Dab",
+    "pt": "Dab",
+    "nl": "Dab",
+    "pl": "Dab",
+    "ru": "Дэб",
+    "tr": "Dab",
+    "ja": "ダブ",
+    "ko": "댑",
+    "zh": "达布舞"
+  },
+  "category": "dance",
+  "collection": "dance",
+  "author": "RavioleLabs",
+  "sourceTitle": "Dance",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "dab",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 1.16,
+  "channels": 13,
+  "moving": 13,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 13,
+    "rotationDegrees": 153.685861,
+    "translation": 0.071611,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 38.2,
+  "keys": 741,
+  "fingerprint": "89fff419115c7c946d93e595b03510fcbe7a2ce90b4162af9800a68a8589efe8",
+  "files": {
+    "motion": {
+      "path": "clips/dance-dab.glb",
+      "bytes": 15924,
+      "sha256": "facd65c2ec083b4ecf85a493a876afb631b5277c562592deba04934da8e90bf2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/dance-dab.glb"
+    },
+    "model": {
+      "path": "models/dance-dab.glb",
+      "bytes": 1249872,
+      "sha256": "36ed2ec70af690f3cc92dc316410319b9c3d8eb968d1962c99c752fb6fe9a05e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/dance-dab.glb"
+    },
+    "poster": {
+      "path": "posters/dance-dab.webp",
+      "bytes": 10524,
+      "sha256": "97cbd9ade8dc051b4211caf16e6d26a9f8664f0f80abceb97354b617ec57e16c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/dance-dab.webp"
+    },
+    "preview": {
+      "path": "previews/dance-dab.mp4",
+      "bytes": 66902,
+      "sha256": "67c6c59a5e9288c3a837e0ec3602aacab611904e9f532d55994e3d3303fa00d4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-dab.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.16839,
+      0.90512,
+      0.08365
+    ],
+    "height": 2.14775,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dab (dance-dab) · RavioleLabs, Dance, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=dance-dab",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

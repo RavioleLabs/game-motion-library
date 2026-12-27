@@ -1,0 +1,97 @@
+{
+  "id": "ual-walk-formal-loop",
+  "label": {
+    "en": "Walk · Formal",
+    "fr": "Marcher · Formel",
+    "es": "Caminar · Formal",
+    "de": "Gehen · Förmlich",
+    "it": "Camminare · Formale",
+    "pt": "Caminhar · Formal",
+    "nl": "Lopen · Formeel",
+    "pl": "Chód · Oficjalnie",
+    "ru": "Ходьба · Торжественно",
+    "tr": "Yürüme · Resmî",
+    "ja": "歩く · かしこまって",
+    "ko": "걷기 · 격식 있게",
+    "zh": "行走 · 正式"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Walk_Formal_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 1.333333,
+  "channels": 52,
+  "moving": 20,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 1.199698,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 19.1,
+  "keys": 892,
+  "fingerprint": "53014344435ee07133a74b4fd5fa60d751ea702f0f1d38ee27b8fcfd56f86565",
+  "files": {
+    "motion": {
+      "path": "clips/ual-walk-formal-loop.glb",
+      "bytes": 40616,
+      "sha256": "dcc9aaae826bc5404220e61e70078d820d626922e1aec02bc0015f064ad040a6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-walk-formal-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-walk-formal-loop.glb",
+      "bytes": 1256896,
+      "sha256": "29c29070c626e2c6e9fee3493b9123e8ad2edd9e8ab5e34b08039b3c0d04d12f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-walk-formal-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-walk-formal-loop.webp",
+      "bytes": 8246,
+      "sha256": "ea957cb5cb6667588fb12b218a1a06719cf3a6cc3cf9ec002c8efbd89146a293",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-walk-formal-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-walk-formal-loop.mp4",
+      "bytes": 105759,
+      "sha256": "83d1fe8da3b7eeaa83bac95d388a192d084f1c2d316e17155035107c8b82f8e3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-walk-formal-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04908,
+      0.87307,
+      -0.00695
+    ],
+    "height": 2.14239,
+    "floor": -0.02242,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Walk · Formal (ual-walk-formal-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-walk-formal-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

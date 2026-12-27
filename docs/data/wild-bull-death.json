@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-death",
+  "label": {
+    "en": "Bull · Death",
+    "fr": "Taureau · Mort",
+    "es": "Toro · Muerte",
+    "de": "Stier · Tod",
+    "it": "Toro · Morte",
+    "pt": "Touro · Morte",
+    "nl": "Stier · Dood",
+    "pl": "Byk · Śmierć",
+    "ru": "Бык · Смерть",
+    "tr": "Boğa · Ölüm",
+    "ja": "雄牛 · 死亡",
+    "ko": "황소 · 사망",
+    "zh": "公牛 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 34,
+  "moving": 34,
+  "joints": 42,
+  "endpoints": {
+    "match": false,
+    "failing": 33,
+    "rotationDegrees": 131.724906,
+    "translation": 0.012479,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 21.5,
+  "keys": 850,
+  "fingerprint": "33e187e58f2a562e49a2bf6b452e325f3fe32e721863966db391cb088b357471",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-death.glb",
+      "bytes": 33616,
+      "sha256": "7190421c72504dcaaa534236c3c9c1f2223f5029e08d9fbcfdd49b9c4a098e83",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-death.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-death.glb",
+      "bytes": 294164,
+      "sha256": "fa41b6e5101300f6bfb9c473e976d89951ce3f02f038a42d2f38d7371998e0ee",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-death.webp",
+      "bytes": 6854,
+      "sha256": "c0d2f6115ae81481c74c8de51d82710d61f634f5b534d89075218f0c98ddc7fe",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-death.mp4",
+      "bytes": 84582,
+      "sha256": "56cf1ff35764db2a67bd6c1b1a21961cf88c122c72d738972a5daec52d56368a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-death.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      1.55113,
+      1.80671,
+      0.93383
+    ],
+    "height": 10.52185,
+    "floor": -1.03055,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Death (wild-bull-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

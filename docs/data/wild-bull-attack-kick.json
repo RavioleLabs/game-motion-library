@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-attack-kick",
+  "label": {
+    "en": "Bull · Kick",
+    "fr": "Taureau · Coup de pied",
+    "es": "Toro · Patada",
+    "de": "Stier · Tritt",
+    "it": "Toro · Calcio",
+    "pt": "Touro · Chute",
+    "nl": "Stier · Trap",
+    "pl": "Byk · Kopnięcie",
+    "ru": "Бык · Удар ногой",
+    "tr": "Boğa · Tekme",
+    "ja": "雄牛 · キック",
+    "ko": "황소 · 발차기",
+    "zh": "公牛 · 踢腿"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Kick",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 32,
+  "moving": 31,
+  "joints": 42,
+  "endpoints": {
+    "match": false,
+    "failing": 13,
+    "rotationDegrees": 10.204222,
+    "translation": 0.000358,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.8,
+  "keys": 776,
+  "fingerprint": "cdb6a5110e8a212bd95c27c6cfd807ea04c7e55be5b86c4849da6af951063da0",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-attack-kick.glb",
+      "bytes": 32236,
+      "sha256": "8b2abac59bd95ad4535c203cf97df8a61d1811c45d5a68c2e6bffe6e5ed71e79",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-attack-kick.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-attack-kick.glb",
+      "bytes": 292788,
+      "sha256": "01dafb99f6f2e0578dfe2cbcaa45f691b3482b5f85ca1cf5aad96a999c603581",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-attack-kick.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-attack-kick.webp",
+      "bytes": 9768,
+      "sha256": "5afa3f74623b35aa66e329e289d3ba2ca3a36a68baff0d6ab65372bdd3c1cdb5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-attack-kick.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-attack-kick.mp4",
+      "bytes": 98247,
+      "sha256": "ee0a4611ebc648edb91ec2f9707bb3caddcba89871bf23de27ed2d85d866063f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-attack-kick.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.17457,
+      2.43934,
+      0.44085
+    ],
+    "height": 10.44905,
+    "floor": -0.05551,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Kick (wild-bull-attack-kick) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-attack-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "stage-pray",
+  "label": {
+    "en": "Pray",
+    "fr": "Prier",
+    "es": "Rezar",
+    "de": "Beten",
+    "it": "Pregare",
+    "pt": "Rezar",
+    "nl": "Bidden",
+    "pl": "Modlitwa",
+    "ru": "Молиться",
+    "tr": "Dua etme",
+    "ja": "祈る",
+    "ko": "기도하기",
+    "zh": "祈祷"
+  },
+  "category": "social",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Prier",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 5.6,
+  "channels": 13,
+  "moving": 9,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.4,
+  "keys": 1525,
+  "fingerprint": "2a7b1572d1f6385547bbfc6e1f3af795c3146012415f7d370b2d7087631e4c9b",
+  "files": {
+    "motion": {
+      "path": "clips/stage-pray.glb",
+      "bytes": 28640,
+      "sha256": "88474727429d33674e55c1ea49c0fbd59b85335faec77ad365f4c778cb2d81be",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-pray.glb"
+    },
+    "model": {
+      "path": "models/stage-pray.glb",
+      "bytes": 1270936,
+      "sha256": "ca4da4caa52369527c1a1b71709e5c0c6bd165745ae6da617f6f7beaffab9f1b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-pray.glb"
+    },
+    "poster": {
+      "path": "posters/stage-pray.webp",
+      "bytes": 9336,
+      "sha256": "bc2cf562570b13a9f24def43e3ade200c11c934c0d7842c9cd348c40ed50b8f1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-pray.webp"
+    },
+    "preview": {
+      "path": "previews/stage-pray.mp4",
+      "bytes": 71419,
+      "sha256": "82946df09572753bddf06f0cfc72ceeede689e7f8de4d74e25e6112f8553b571",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 134,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-pray.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.0145,
+      0.90464,
+      0.10816
+    ],
+    "height": 2.16184,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pray (stage-pray) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-pray",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

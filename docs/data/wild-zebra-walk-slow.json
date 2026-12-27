@@ -1,0 +1,97 @@
+{
+  "id": "wild-zebra-walk-slow",
+  "label": {
+    "en": "Zebra · Walk · Slow",
+    "fr": "Zèbre · Marcher · Lent",
+    "es": "Cebra · Caminar · Lento",
+    "de": "Zebra · Gehen · Langsam",
+    "it": "Zebra · Camminare · Lento",
+    "pt": "Zebra · Caminhar · Lento",
+    "nl": "Zebra · Lopen · Langzaam",
+    "pl": "Zebra · Chód · Powoli",
+    "ru": "Зебра · Ходьба · Медленно",
+    "tr": "Zebra · Yürüme · Yavaş",
+    "ja": "シマウマ · 歩く · ゆっくり",
+    "ko": "얼룩말 · 걷기 · 천천히",
+    "zh": "斑马 · 行走 · 缓慢"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "WalkSlow",
+  "license": "CC0-1.0",
+  "rig": "wild-zebra",
+  "rigHash": "143b87a66b9a411f",
+  "species": "zebra",
+  "props": [],
+  "angle": 1.02,
+  "duration": 2,
+  "channels": 33,
+  "moving": 29,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 33.5,
+  "keys": 1425,
+  "fingerprint": "eda72418ee7bb8b48948c2ac45a5b4202d55a4c81f0bcc528a89afb35e0b029c",
+  "files": {
+    "motion": {
+      "path": "clips/wild-zebra-walk-slow.glb",
+      "bytes": 37580,
+      "sha256": "7692f80590d1a9333ace706267066026e1bd952a002e143fc26e65a2f0190b91",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-zebra-walk-slow.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-zebra-walk-slow.glb",
+      "bytes": 227960,
+      "sha256": "fcaf5639673c63a8b4cf1dc972a2a63b1e6d425e0cb1d1751b53605d61a77fa2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-zebra-walk-slow.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-zebra-walk-slow.webp",
+      "bytes": 20204,
+      "sha256": "a249b364632b7427d1d5590ab1fdee9fbd75f32aec17b500ad49e16e6dcccc07",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-zebra-walk-slow.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-zebra-walk-slow.mp4",
+      "bytes": 276684,
+      "sha256": "be6722046105fdb8fc3d5e488d121000c0637e045eb6c0a76ae587941b036470",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-zebra-walk-slow.mp4"
+    }
+  },
+  "previewRig": "wild-zebra",
+  "display": {
+    "center": [
+      -0.0894,
+      2.91944,
+      -0.06345
+    ],
+    "height": 9.9103,
+    "floor": -0.17406,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Zebra · Walk · Slow (wild-zebra-walk-slow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-zebra-walk-slow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

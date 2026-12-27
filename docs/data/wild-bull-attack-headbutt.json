@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-attack-headbutt",
+  "label": {
+    "en": "Bull · Headbutt",
+    "fr": "Taureau · Coup de tête",
+    "es": "Toro · Cabezazo",
+    "de": "Stier · Kopfstoß",
+    "it": "Toro · Testata",
+    "pt": "Touro · Cabeçada",
+    "nl": "Stier · Kopstoot",
+    "pl": "Byk · Uderzenie głową",
+    "ru": "Бык · Удар головой",
+    "tr": "Boğa · Kafa vuruşu",
+    "ja": "雄牛 · 頭突き",
+    "ko": "황소 · 박치기",
+    "zh": "公牛 · 头撞"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Headbutt",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 26,
+  "moving": 26,
+  "joints": 42,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.743389,
+    "translation": 0.000018,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 30.5,
+  "keys": 650,
+  "fingerprint": "728acb677e2a9256e7376519159f2bc299e1744689ffdb482ee9d304c50bbd68",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-attack-headbutt.glb",
+      "bytes": 28796,
+      "sha256": "fe188c649af714495858d60497c4fc96feee65199bb462c7c27cba5eef392aa3",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-attack-headbutt.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-attack-headbutt.glb",
+      "bytes": 289340,
+      "sha256": "5660fee5484f7a7b61886fc3dc5fa6276fe2621f83adb4adf47666e11b167289",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-attack-headbutt.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-attack-headbutt.webp",
+      "bytes": 10970,
+      "sha256": "c13935a370c9f484734c696729bbc49fe841782e25dfecb738320d1c4ce72900",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-attack-headbutt.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-attack-headbutt.mp4",
+      "bytes": 85399,
+      "sha256": "c709aeedf24f22ef6bc12a712dca27635a8475ae5529941f1c1c61ee2e4932e3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-attack-headbutt.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.40834,
+      2.28013,
+      0.94567
+    ],
+    "height": 9.38647,
+    "floor": -0.05551,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Headbutt (wild-bull-attack-headbutt) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-attack-headbutt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

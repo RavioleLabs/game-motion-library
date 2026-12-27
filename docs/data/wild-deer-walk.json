@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-walk",
+  "label": {
+    "en": "Deer · Walk",
+    "fr": "Biche · Marcher",
+    "es": "Cierva · Caminar",
+    "de": "Hirschkuh · Gehen",
+    "it": "Cerva · Camminare",
+    "pt": "Corça · Caminhar",
+    "nl": "Hinde · Lopen",
+    "pl": "Łania · Chód",
+    "ru": "Лань · Ходьба",
+    "tr": "Dişi geyik · Yürüme",
+    "ja": "雌鹿 · 歩く",
+    "ko": "암사슴 · 걷기",
+    "zh": "母鹿 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.166667,
+  "channels": 34,
+  "moving": 33,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.3,
+  "keys": 958,
+  "fingerprint": "92473aebbc61523546563079d0f5df22c3759ad193958a0dad2cbc5996e4a780",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-walk.glb",
+      "bytes": 35988,
+      "sha256": "724e92e8c74ab0c03c2adbe58b109a433389c5f06cb66b17065a9a7f9fbc346d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-walk.glb",
+      "bytes": 334064,
+      "sha256": "f6893dde9e8f8cdf665a1c6a4d5e4bfe40d1448679f8b61f3747e13d0bf88503",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-walk.webp",
+      "bytes": 12276,
+      "sha256": "17039cfab1a8b4032e02549013dfe19f8a99786f5ec91feaa94707dbe9c6a4ff",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-walk.mp4",
+      "bytes": 124606,
+      "sha256": "c20ce613e5dfa351c6e5fc1348a5d974b7b708af3515d470033b877b0e16f9d8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-walk.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      -0.00637,
+      1.94825,
+      0.17684
+    ],
+    "height": 5.28477,
+    "floor": -0.04806,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Walk (wild-deer-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

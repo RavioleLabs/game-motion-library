@@ -1,0 +1,99 @@
+{
+  "id": "studio-wedding",
+  "label": {
+    "en": "Wedding",
+    "fr": "Mariage",
+    "es": "Boda",
+    "de": "Hochzeit",
+    "it": "Matrimonio",
+    "pt": "Casamento",
+    "nl": "Bruiloft",
+    "pl": "Ślub",
+    "ru": "Свадьба",
+    "tr": "Düğün",
+    "ja": "結婚式",
+    "ko": "결혼식",
+    "zh": "婚礼"
+  },
+  "category": "social",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Mariage",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "bouquet"
+  ],
+  "angle": 0.62,
+  "duration": 6.2,
+  "channels": 43,
+  "moving": 25,
+  "joints": 52,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 4.7,
+  "keys": 4693,
+  "fingerprint": "21e16823f9fcf7ab0bb81577267ed61ff99a1a96dfebf6a7e160fe97ca28395a",
+  "files": {
+    "motion": {
+      "path": "clips/studio-wedding.glb",
+      "bytes": 94408,
+      "sha256": "1fd7135d6ac964cff749ef6ef46cdfa22e18bbd422b4d9d492c91567abf27b30",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-wedding.glb"
+    },
+    "model": {
+      "path": "models/studio-wedding.glb",
+      "bytes": 1304460,
+      "sha256": "0b9280785c8ff8bc3d5790a6e7ea5076f1f7e991cd67fec3a64ec997d08c70b1",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-wedding.glb"
+    },
+    "poster": {
+      "path": "posters/studio-wedding.webp",
+      "bytes": 10110,
+      "sha256": "eca0b346330237a8ce422d907c305c8a199f62ccfe4b1fb831698969520aa7f7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-wedding.webp"
+    },
+    "preview": {
+      "path": "previews/studio-wedding.mp4",
+      "bytes": 144634,
+      "sha256": "2adb1ff45bdeb274248c3131d7c47989f9c1a5c9efa66b062f9064ac738c1381",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 149,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-wedding.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.09971,
+      0.91239,
+      0.13997
+    ],
+    "height": 2.14856,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Wedding (studio-wedding) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-wedding",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

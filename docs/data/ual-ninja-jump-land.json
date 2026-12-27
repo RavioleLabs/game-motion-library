@@ -1,0 +1,97 @@
+{
+  "id": "ual-ninja-jump-land",
+  "label": {
+    "en": "Ninja · Jump · Land",
+    "fr": "Ninja · Sauter · Atterrir",
+    "es": "Ninja · Saltar · Aterrizar",
+    "de": "Ninja · Springen · Landen",
+    "it": "Ninja · Saltare · Atterrare",
+    "pt": "Ninja · Pular · Aterrissar",
+    "nl": "Ninja · Springen · Landen",
+    "pl": "Ninja · Skok · Lądowanie",
+    "ru": "Ниндзя · Прыжок · Приземление",
+    "tr": "Ninja · Zıplama · İniş",
+    "ja": "忍者 · ジャンプ · 着地",
+    "ko": "닌자 · 점프 · 착지",
+    "zh": "忍者 · 跳跃 · 落地"
+  },
+  "category": "agility",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "NinjaJump_Land",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.266667,
+  "channels": 50,
+  "moving": 35,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 34,
+    "rotationDegrees": 148.492659,
+    "translation": 0.063205,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 37.7,
+  "keys": 1456,
+  "fingerprint": "9ecb433c3d65fded998c276d49716158d40048e0b60db1331f22dedb20f328f7",
+  "files": {
+    "motion": {
+      "path": "clips/ual-ninja-jump-land.glb",
+      "bytes": 49256,
+      "sha256": "bb0acca6f7f37ed7f57b0260afb521d70edb726ccb4d591581510ae966c5dbc8",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-ninja-jump-land.glb"
+    },
+    "model": {
+      "path": "models/ual-ninja-jump-land.glb",
+      "bytes": 1265516,
+      "sha256": "5e7bf965971e5224f9713634501bd8a16b94f1e40a2577237b6890074524b617",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-ninja-jump-land.glb"
+    },
+    "poster": {
+      "path": "posters/ual-ninja-jump-land.webp",
+      "bytes": 9160,
+      "sha256": "d3792d49c6fb82ad7a7144996928ed49dd47fb1f7aaab476ebfc8bdf20b3aaff",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-ninja-jump-land.webp"
+    },
+    "preview": {
+      "path": "previews/ual-ninja-jump-land.mp4",
+      "bytes": 93863,
+      "sha256": "9212d7a2563be98eb2bd143087db5afc54781e3ef80e95703cf34cb0cb46c887",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 30,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-ninja-jump-land.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.06655,
+      0.84579,
+      -0.09132
+    ],
+    "height": 2.16185,
+    "floor": -0.03234,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Ninja · Jump · Land (ual-ninja-jump-land) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-ninja-jump-land",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

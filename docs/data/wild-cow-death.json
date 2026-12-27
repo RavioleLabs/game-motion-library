@@ -1,0 +1,97 @@
+{
+  "id": "wild-cow-death",
+  "label": {
+    "en": "Cow · Death",
+    "fr": "Vache · Mort",
+    "es": "Vaca · Muerte",
+    "de": "Kuh · Tod",
+    "it": "Mucca · Morte",
+    "pt": "Vaca · Morte",
+    "nl": "Koe · Dood",
+    "pl": "Krowa · Śmierć",
+    "ru": "Корова · Смерть",
+    "tr": "İnek · Ölüm",
+    "ja": "牛 · 死亡",
+    "ko": "소 · 사망",
+    "zh": "奶牛 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-cow",
+  "rigHash": "11b12caf1bc4ec72",
+  "species": "cow",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.25,
+  "channels": 31,
+  "moving": 31,
+  "joints": 28,
+  "endpoints": {
+    "match": false,
+    "failing": 29,
+    "rotationDegrees": 113.297955,
+    "translation": 0.018857,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.6,
+  "keys": 961,
+  "fingerprint": "bd683771571a7d8320e236ff0b49708f5827c1524b73dd82b26cfd0e5bb4076c",
+  "files": {
+    "motion": {
+      "path": "clips/wild-cow-death.glb",
+      "bytes": 30460,
+      "sha256": "59e2b5db992dcbbfc4fc06e6e36f877597ff889311b6786afeca77b546373793",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-cow-death.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-cow-death.glb",
+      "bytes": 146212,
+      "sha256": "1908d34b75ef847dc39f7aa4e7661b820bf625b34da979a9dd77e24acdf70813",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-cow-death.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-cow-death.webp",
+      "bytes": 5568,
+      "sha256": "7305e697f78c3a178f7d0194cd399380107f2b6c485e931ce8cbdf13670c1c86",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-cow-death.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-cow-death.mp4",
+      "bytes": 76458,
+      "sha256": "7e0f96c193e0f7c0dd16f56fe75b33dadc51d4e4b97d17945ba7cf384587af9f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 30,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-cow-death.mp4"
+    }
+  },
+  "previewRig": "wild-cow",
+  "display": {
+    "center": [
+      1.6842,
+      2.75417,
+      1.13538
+    ],
+    "height": 11.95324,
+    "floor": -0.24562,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Cow · Death (wild-cow-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-cow-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

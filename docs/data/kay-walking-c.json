@@ -1,0 +1,97 @@
+{
+  "id": "kay-walking-c",
+  "label": {
+    "en": "Walk · C",
+    "fr": "Marcher · C",
+    "es": "Caminar · C",
+    "de": "Gehen · C",
+    "it": "Camminare · C",
+    "pt": "Caminhar · C",
+    "nl": "Lopen · C",
+    "pl": "Chód · C",
+    "ru": "Ходьба · C",
+    "tr": "Yürüme · C",
+    "ja": "歩く · C",
+    "ko": "걷기 · C",
+    "zh": "行走 · C"
+  },
+  "category": "locomotion",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Walking_C",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 1.583333,
+  "channels": 27,
+  "moving": 19,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 5,
+    "rotationDegrees": 4.183642,
+    "translation": 0.0103,
+    "scale": 0.000001
+  },
+  "maxRotationStepDegrees": 43.1,
+  "keys": 712,
+  "fingerprint": "b31230af80f20411312ef5a85c4d746e02b8d9697fe0264664991c66c885b1ab",
+  "files": {
+    "motion": {
+      "path": "clips/kay-walking-c.glb",
+      "bytes": 22440,
+      "sha256": "04cef241f643311fdc7d9f8c4b0959ecdbc95eaf605e0810ad84e15bac6f98f6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-walking-c.glb"
+    },
+    "model": {
+      "path": "models/kay-walking-c.glb",
+      "bytes": 1251732,
+      "sha256": "2e88f8b0c1d490a68d065b97ecd7a2940df0455edd2e3af95cfe0aa762fb7a1e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-walking-c.glb"
+    },
+    "poster": {
+      "path": "posters/kay-walking-c.webp",
+      "bytes": 10092,
+      "sha256": "b016dca0fd06be5219d23d977f11fb4b4ae61d8e8f614991234dce3c33c3d739",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-walking-c.webp"
+    },
+    "preview": {
+      "path": "previews/kay-walking-c.mp4",
+      "bytes": 140200,
+      "sha256": "5c8a4680db059b29171ae7747030c6530ef2381143c8d4dd209901da65fec71f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 38,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-walking-c.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.0445,
+      0.84406,
+      -0.09106
+    ],
+    "height": 2.08351,
+    "floor": -0.00969,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Walk · C (kay-walking-c) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-walking-c",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

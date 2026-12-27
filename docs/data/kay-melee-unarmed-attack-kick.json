@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-unarmed-attack-kick",
+  "label": {
+    "en": "Unarmed · Kick",
+    "fr": "À mains nues · Coup de pied",
+    "es": "Sin armas · Patada",
+    "de": "Unbewaffnet · Tritt",
+    "it": "A mani nude · Calcio",
+    "pt": "Sem armas · Chute",
+    "nl": "Ongewapend · Trap",
+    "pl": "Bez broni · Kopnięcie",
+    "ru": "Без оружия · Удар ногой",
+    "tr": "Silahsız · Tekme",
+    "ja": "素手 · キック",
+    "ko": "맨손 · 발차기",
+    "zh": "徒手 · 踢腿"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Unarmed_Attack_Kick",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": -0.89,
+  "duration": 0.916667,
+  "channels": 25,
+  "moving": 23,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 5,
+    "rotationDegrees": 2.46945,
+    "translation": 0.001235,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 35.5,
+  "keys": 531,
+  "fingerprint": "09d9b621e86bf4d1d20f86f340065eb93077cc7bdb53306c79c13e9fe60cf3ca",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-unarmed-attack-kick.glb",
+      "bytes": 18980,
+      "sha256": "b65958ec7b836f77c4bc3f92256f026e504538298f41a57728c97c9e223626e4",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-unarmed-attack-kick.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-unarmed-attack-kick.glb",
+      "bytes": 1249936,
+      "sha256": "c317beec5f3d4b3e982413c8079bcef57d8aa56c45367db8e9eb055a5adc1065",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-unarmed-attack-kick.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-unarmed-attack-kick.webp",
+      "bytes": 9796,
+      "sha256": "53dab6d41143d581d5a856009a62fd85c3a5afbb49747e75f56e19077ca4cff6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-unarmed-attack-kick.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-unarmed-attack-kick.mp4",
+      "bytes": 104081,
+      "sha256": "b1d258ed8a92c2c1daa565c51b105d15dfeb2cac5d97d295a572a41d222b10c2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 22,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-unarmed-attack-kick.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00222,
+      0.86387,
+      -0.04834
+    ],
+    "height": 2.09245,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Unarmed · Kick (kay-melee-unarmed-attack-kick) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-unarmed-attack-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

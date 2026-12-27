@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-idle-hit-react-right",
+  "label": {
+    "en": "Deer · Hit reaction · Right",
+    "fr": "Biche · Réaction à un choc · Droite",
+    "es": "Cierva · Reacción al golpe · Derecha",
+    "de": "Hirschkuh · Trefferreaktion · Rechts",
+    "it": "Cerva · Reazione al colpo · Destra",
+    "pt": "Corça · Reação ao golpe · Direita",
+    "nl": "Hinde · Trefferreactie · Rechts",
+    "pl": "Łania · Reakcja na cios · Prawo",
+    "ru": "Лань · Реакция на удар · Вправо",
+    "tr": "Dişi geyik · Darbe tepkisi · Sağ",
+    "ja": "雌鹿 · 被弾 · 右",
+    "ko": "암사슴 · 피격 · 오른쪽",
+    "zh": "母鹿 · 受击 · 右"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Right",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.5,
+  "channels": 21,
+  "moving": 20,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.966246,
+    "translation": 0.000034,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15,
+  "keys": 261,
+  "fingerprint": "e31b5d5f976b4866a039ae63737cd593348159e242dad3a1faaac95b56562121",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-idle-hit-react-right.glb",
+      "bytes": 22720,
+      "sha256": "77a750eedc820e13c33f211892323f529c270dadf191c9808ff6dbdfbd211c8f",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-idle-hit-react-right.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-idle-hit-react-right.glb",
+      "bytes": 320788,
+      "sha256": "53c07f1ab049042a58ddb6a15aa94c2ecb06250c5613000d3fbffd90ba7b8d51",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-idle-hit-react-right.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-idle-hit-react-right.webp",
+      "bytes": 13260,
+      "sha256": "9458e9191bc81618bf6fe184c54daf9ff56a0932467078567f3a8bfebf8724c0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-idle-hit-react-right.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-idle-hit-react-right.mp4",
+      "bytes": 53914,
+      "sha256": "efb9ce1559b60abfb373b643fb93d63966b4d12422ec540b08d95f117939fd98",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 12,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-idle-hit-react-right.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      -0.03912,
+      2.08833,
+      0.39304
+    ],
+    "height": 5.20294,
+    "floor": -0.01311,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Hit reaction · Right (wild-deer-idle-hit-react-right) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-idle-hit-react-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

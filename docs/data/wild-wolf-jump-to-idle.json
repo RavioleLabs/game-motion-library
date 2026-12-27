@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-jump-to-idle",
+  "label": {
+    "en": "Wolf · Jump → Idle",
+    "fr": "Loup · Sauter → Repos",
+    "es": "Lobo · Saltar → Reposo",
+    "de": "Wolf · Springen → Ruhe",
+    "it": "Lupo · Saltare → Riposo",
+    "pt": "Lobo · Pular → Repouso",
+    "nl": "Wolf · Springen → Rust",
+    "pl": "Wilk · Skok → Spoczynek",
+    "ru": "Волк · Прыжок → Покой",
+    "tr": "Kurt · Zıplama → Bekleme",
+    "ja": "オオカミ · ジャンプ → 待機",
+    "ko": "늑대 · 점프 → 대기",
+    "zh": "狼 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_ToIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 49,
+  "moving": 49,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 32,
+    "rotationDegrees": 97.001152,
+    "translation": 0.009949,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 72.5,
+  "keys": 1617,
+  "fingerprint": "0cfc003b11cf5145c506c1b66ae73cc6840206bc319bb126a8b399a468d62d26",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-jump-to-idle.glb",
+      "bytes": 50996,
+      "sha256": "d94aea547f41b36d369e411d78ead967f831891c3e75a5c25a99222612df4ed9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-jump-to-idle.glb",
+      "bytes": 262484,
+      "sha256": "beab3d5a62801c31bf3d7045ff0ddbdaf69e1bda11c60cce8c02f2d76bc1f587",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-jump-to-idle.webp",
+      "bytes": 8750,
+      "sha256": "f286ce228d1fceeec36ab4bba0227d4b721970b7431ee3259f89e610c3ed783c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-jump-to-idle.mp4",
+      "bytes": 128800,
+      "sha256": "8ac58769df80d774a991dae4fe6281c4a66f7b960b2a8d9ebf51dd3807bcbf19",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.06696,
+      1.94721,
+      0.05933
+    ],
+    "height": 5.65339,
+    "floor": -0.07946,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Jump → Idle (wild-wolf-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

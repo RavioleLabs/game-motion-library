@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-idle-headlow",
+  "label": {
+    "en": "Donkey · Idle · Head lowered",
+    "fr": "Âne · Repos · Tête baissée",
+    "es": "Burro · Reposo · Cabeza baja",
+    "de": "Esel · Ruhe · Kopf gesenkt",
+    "it": "Asino · Riposo · Testa bassa",
+    "pt": "Burro · Repouso · Cabeça baixa",
+    "nl": "Ezel · Rust · Kop omlaag",
+    "pl": "Osioł · Spoczynek · Głowa w dół",
+    "ru": "Осёл · Покой · Голова опущена",
+    "tr": "Eşek · Bekleme · Baş aşağı",
+    "ja": "ロバ · 待機 · 頭を下げる",
+    "ko": "당나귀 · 대기 · 머리 숙임",
+    "zh": "驴 · 待机 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_Headlow",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 31,
+  "moving": 30,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.5,
+  "keys": 2431,
+  "fingerprint": "bcde8f6cec8bad2103c8d3fa219f866f73d50da6f316a7bcefa792edca177a0e",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-idle-headlow.glb",
+      "bytes": 60116,
+      "sha256": "e6bc81b3c256a46d1d9a9b1eb735c2b6df3aac9fb111651a186a1ac59ef59791",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-idle-headlow.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-idle-headlow.glb",
+      "bytes": 278348,
+      "sha256": "77505f4b0fd61c93406db254e6e6daa515fc06b7bbad42c90b95a556ea6438a8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-idle-headlow.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-idle-headlow.webp",
+      "bytes": 10558,
+      "sha256": "5369e9cf0f5caee6e6083ea7e8e71d1fe2fa1d065fb54d9c9f3ae00c595edfcf",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-idle-headlow.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-idle-headlow.mp4",
+      "bytes": 159068,
+      "sha256": "5fb04783280cb0660451ef0b41938d1670248bf9c6b6043628234487889e3049",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-idle-headlow.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      0.01867,
+      1.82328,
+      0.39527
+    ],
+    "height": 5.26761,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Idle · Head lowered (wild-donkey-idle-headlow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-idle-headlow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

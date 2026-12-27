@@ -1,0 +1,97 @@
+{
+  "id": "ual-driving-loop",
+  "label": {
+    "en": "Drive",
+    "fr": "Conduire",
+    "es": "Conducir",
+    "de": "Fahren",
+    "it": "Guidare",
+    "pt": "Dirigir",
+    "nl": "Rijden",
+    "pl": "Prowadzenie",
+    "ru": "Вождение",
+    "tr": "Sürüş",
+    "ja": "運転",
+    "ko": "운전",
+    "zh": "驾驶"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Driving_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.666667,
+  "channels": 50,
+  "moving": 11,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.3,
+  "keys": 600,
+  "fingerprint": "59b44a753588cad55c63c91a9fbe468009a3c349d0e2b313c1cfd131b30a5249",
+  "files": {
+    "motion": {
+      "path": "clips/ual-driving-loop.glb",
+      "bytes": 35652,
+      "sha256": "9592792ce298bdf9dae6fd70e2c04dc339da16452d3ca0802a50e44b201c6593",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-driving-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-driving-loop.glb",
+      "bytes": 1251960,
+      "sha256": "2a5daa07462307327761723bbaf96db39a90e98aba569179765f3569c01408ba",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-driving-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-driving-loop.webp",
+      "bytes": 11060,
+      "sha256": "2e9bd86bff096a702a4a7c80e1999e559c19141cba2a50865c00004666f3f72e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-driving-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-driving-loop.mp4",
+      "bytes": 32397,
+      "sha256": "dd4a8346ae20f9a2e84f311363d905489555e2b01bf08a1b74544c61da4de895",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-driving-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01577,
+      0.70581,
+      -0.08145
+    ],
+    "height": 1.76757,
+    "floor": -0.0029,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Drive (ual-driving-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-driving-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

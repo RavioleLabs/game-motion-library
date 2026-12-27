@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-jump-to-idle",
+  "label": {
+    "en": "Horse · Jump → Idle",
+    "fr": "Cheval · Sauter → Repos",
+    "es": "Caballo · Saltar → Reposo",
+    "de": "Pferd · Springen → Ruhe",
+    "it": "Cavallo · Saltare → Riposo",
+    "pt": "Cavalo · Pular → Repouso",
+    "nl": "Paard · Springen → Rust",
+    "pl": "Koń · Skok → Spoczynek",
+    "ru": "Лошадь · Прыжок → Покой",
+    "tr": "At · Zıplama → Bekleme",
+    "ja": "馬 · ジャンプ → 待機",
+    "ko": "말 · 점프 → 대기",
+    "zh": "马 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_toIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.708333,
+  "channels": 45,
+  "moving": 45,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 37,
+    "rotationDegrees": 97.457567,
+    "translation": 0.012955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.7,
+  "keys": 1890,
+  "fingerprint": "5f056e19c771caea239a916d63043f0290c27937fb9f7546fe69106865e07d70",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-jump-to-idle.glb",
+      "bytes": 53484,
+      "sha256": "54ca2d03117995a89151d9197d10fe6593317c9c1f06fc8c713908cfec651e30",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-jump-to-idle.glb",
+      "bytes": 289960,
+      "sha256": "1daf6d9a7e55d207b3b214450c658a5aa85ae68e0910fabe96a07afe87059002",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-jump-to-idle.webp",
+      "bytes": 11678,
+      "sha256": "128fea7b5c5b947b5287f4833659fa25d516bf6fffef870d9c9a3b34e506bfcf",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-jump-to-idle.mp4",
+      "bytes": 172502,
+      "sha256": "2fef0cfd0af1adece1807e0571374f9658816ab01deb5c6cdfc879cfe72175bb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 41,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      0.04972,
+      2.78887,
+      0.30201
+    ],
+    "height": 8.0967,
+    "floor": -0.10554,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Jump → Idle (wild-horse-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

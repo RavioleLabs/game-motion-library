@@ -1,0 +1,97 @@
+{
+  "id": "kay-idle-a",
+  "label": {
+    "en": "Idle · A",
+    "fr": "Repos · A",
+    "es": "Reposo · A",
+    "de": "Ruhe · A",
+    "it": "Riposo · A",
+    "pt": "Repouso · A",
+    "nl": "Rust · A",
+    "pl": "Spoczynek · A",
+    "ru": "Покой · A",
+    "tr": "Bekleme · A",
+    "ja": "待機 · A",
+    "ko": "대기 · A",
+    "zh": "待机 · A"
+  },
+  "category": "daily",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Idle_A",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.041667,
+  "channels": 25,
+  "moving": 21,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.08125,
+    "translation": 0.000069,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1,
+  "keys": 550,
+  "fingerprint": "75388f61f5f61a554dc2ee667d5cdc2b52f70034c7464707b9494732de11e033",
+  "files": {
+    "motion": {
+      "path": "clips/kay-idle-a.glb",
+      "bytes": 19604,
+      "sha256": "d15d295b0bfcec872f38973dbbedc8067a74d75fc46e4211888e5e9ab289515a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-idle-a.glb"
+    },
+    "model": {
+      "path": "models/kay-idle-a.glb",
+      "bytes": 1250812,
+      "sha256": "2935061aff532b02c83c40038183f5fbf55eed236d0d09655db207040f57f511",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-idle-a.glb"
+    },
+    "poster": {
+      "path": "posters/kay-idle-a.webp",
+      "bytes": 10988,
+      "sha256": "2ecd594ebb7b4305d22d87ccf008ce8fccb6e0c582d7a1f18373fa9b8535fd22",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-idle-a.webp"
+    },
+    "preview": {
+      "path": "previews/kay-idle-a.mp4",
+      "bytes": 53417,
+      "sha256": "965e38a6ae57534df98471e60544f77b2d6ebd7b1131f60ca209fac3d336afac",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-idle-a.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00228,
+      0.88394,
+      -0.00235
+    ],
+    "height": 2.13585,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Idle · A (kay-idle-a) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-idle-a",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

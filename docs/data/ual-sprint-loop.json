@@ -1,0 +1,108 @@
+{
+  "id": "ual-sprint-loop",
+  "label": {
+    "en": "Sprint",
+    "fr": "Sprinter",
+    "es": "Esprintar",
+    "de": "Sprinten",
+    "it": "Scattare",
+    "pt": "Disparar em corrida",
+    "nl": "Sprinten",
+    "pl": "Sprint",
+    "ru": "Спринт",
+    "tr": "Depar",
+    "ja": "全力疾走",
+    "ko": "전력 질주",
+    "zh": "冲刺"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Sprint_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 0.666667,
+  "channels": 52,
+  "moving": 20,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.650487,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 67.9,
+  "keys": 572,
+  "fingerprint": "516790f5a3df516c11dbf950bd7bff5426357399df4004766f7a4e42e5dd98f0",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sprint-loop.glb",
+      "bytes": 35484,
+      "sha256": "dd9a95f1f682365f5a30406d20c87b72fa34d68c7f30046f012097632e8ee7b9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sprint-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-sprint-loop.glb",
+      "bytes": 1251772,
+      "sha256": "08ba3776991e6927cf80a954406e9c0eacbbbf995b690442ac794b23f6b4d872",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sprint-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sprint-loop.webp",
+      "bytes": 9112,
+      "sha256": "508e49cd16e4322e8a9fb72afba0b6231a8328922421aeb137c19d54d71f09b4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sprint-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sprint-loop.mp4",
+      "bytes": 85999,
+      "sha256": "df3b0c931781c22bb36282454069769ec1aca1ce4928b92440cbb015e104a783",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sprint-loop.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-sprint-loop.mp4",
+      "bytes": 238722,
+      "sha256": "33a2d4f945700f9761bd071f66744b478f9936683acb6528bb361bc13c34baf4",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 20,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-sprint-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.00099,
+      0.80161,
+      -0.02043
+    ],
+    "height": 1.9815,
+    "floor": -0.02545,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sprint (ual-sprint-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sprint-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

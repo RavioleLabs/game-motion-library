@@ -1,0 +1,97 @@
+{
+  "id": "ual-shield-dash-rm",
+  "label": {
+    "en": "Shield · Dash",
+    "fr": "Bouclier · Ruée",
+    "es": "Escudo · Embestida",
+    "de": "Schild · Vorstoß",
+    "it": "Scudo · Scatto",
+    "pt": "Escudo · Investida",
+    "nl": "Schild · Uitval",
+    "pl": "Tarcza · Zryw",
+    "ru": "Щит · Рывок",
+    "tr": "Kalkan · Atılma",
+    "ja": "盾 · 突進",
+    "ko": "방패 · 돌진",
+    "zh": "盾牌 · 突进"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Shield_Dash_RM",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.1,
+  "channels": 53,
+  "moving": 23,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 21,
+    "rotationDegrees": 91.628249,
+    "translation": 1,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 28,
+  "keys": 1307,
+  "fingerprint": "7f5cf0507639471927640e1c9c65245bfec8db8b51ec68d9c194823a0adeeef6",
+  "files": {
+    "motion": {
+      "path": "clips/ual-shield-dash-rm.glb",
+      "bytes": 47372,
+      "sha256": "b13679d4bb8c6f02bb8474fccb81b1759f59e73f96c6e6689674e22055080e4a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-shield-dash-rm.glb"
+    },
+    "model": {
+      "path": "models/ual-shield-dash-rm.glb",
+      "bytes": 1263648,
+      "sha256": "30c5a2ccab1a8683e212e474969fe3acf58a1a94f8fa9fb763c22c9255fd1e66",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-shield-dash-rm.glb"
+    },
+    "poster": {
+      "path": "posters/ual-shield-dash-rm.webp",
+      "bytes": 7506,
+      "sha256": "172519037bb26808188b47c4a89345aea06d89da5f3faa84ecadd66ba6f3eac9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-shield-dash-rm.webp"
+    },
+    "preview": {
+      "path": "previews/ual-shield-dash-rm.mp4",
+      "bytes": 80701,
+      "sha256": "acd8d065e7b8427ddba73b8915e629b9dce27f7f5038ce5c3065dacbffebef7a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 26,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-shield-dash-rm.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.13244,
+      0.78378,
+      0.39666
+    ],
+    "height": 2.24651,
+    "floor": -0.0402,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Shield · Dash (ual-shield-dash-rm) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-shield-dash-rm",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

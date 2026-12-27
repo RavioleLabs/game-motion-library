@@ -1,0 +1,97 @@
+{
+  "id": "wild-cow-run",
+  "label": {
+    "en": "Cow · Run",
+    "fr": "Vache · Courir",
+    "es": "Vaca · Correr",
+    "de": "Kuh · Laufen",
+    "it": "Mucca · Correre",
+    "pt": "Vaca · Correr",
+    "nl": "Koe · Rennen",
+    "pl": "Krowa · Bieg",
+    "ru": "Корова · Бег",
+    "tr": "İnek · Koşma",
+    "ja": "牛 · 走る",
+    "ko": "소 · 달리기",
+    "zh": "奶牛 · 跑步"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Run",
+  "license": "CC0-1.0",
+  "rig": "wild-cow",
+  "rigHash": "11b12caf1bc4ec72",
+  "species": "cow",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.416667,
+  "channels": 34,
+  "moving": 33,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 72.6,
+  "keys": 1156,
+  "fingerprint": "9e9375a09d6a18cab9db022334f4fa9f316b95ac5f240f5450211b070457f132",
+  "files": {
+    "motion": {
+      "path": "clips/wild-cow-run.glb",
+      "bytes": 33852,
+      "sha256": "26612408cf33ec009e9e75060de931eee181a67b7a2a250eb550ce0f1ecce950",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-cow-run.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-cow-run.glb",
+      "bytes": 149608,
+      "sha256": "9edf096b92ca08ac9b015548df990d0355ad24d48d8f643c3fe8eb029cb793e6",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-cow-run.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-cow-run.webp",
+      "bytes": 8684,
+      "sha256": "ffdfa3cdb0803f126d3cb6821dbb41b19350ccaa92266cf11458eb84e34d1550",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-cow-run.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-cow-run.mp4",
+      "bytes": 109015,
+      "sha256": "8194fd3a18fba5a8a9809f6750a1b05d06961c10c636d9475d03271b33bf8253",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 34,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-cow-run.mp4"
+    }
+  },
+  "previewRig": "wild-cow",
+  "display": {
+    "center": [
+      -0.04286,
+      2.24061,
+      0.04292
+    ],
+    "height": 11.34966,
+    "floor": -0.07847,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Cow · Run (wild-cow-run) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-cow-run",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

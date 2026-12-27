@@ -1,0 +1,97 @@
+{
+  "id": "ual-ninja-jump-idle-loop",
+  "label": {
+    "en": "Ninja · Jump · Idle",
+    "fr": "Ninja · Sauter · Repos",
+    "es": "Ninja · Saltar · Reposo",
+    "de": "Ninja · Springen · Ruhe",
+    "it": "Ninja · Saltare · Riposo",
+    "pt": "Ninja · Pular · Repouso",
+    "nl": "Ninja · Springen · Rust",
+    "pl": "Ninja · Skok · Spoczynek",
+    "ru": "Ниндзя · Прыжок · Покой",
+    "tr": "Ninja · Zıplama · Bekleme",
+    "ja": "忍者 · ジャンプ · 待機",
+    "ko": "닌자 · 점프 · 대기",
+    "zh": "忍者 · 跳跃 · 待机"
+  },
+  "category": "agility",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "NinjaJump_Idle_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2,
+  "channels": 47,
+  "moving": 16,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1,
+  "keys": 2447,
+  "fingerprint": "b15e4cc9cc113b0da4f7ae01355ca169365b1ead5195c4a3a25c498d5f8c27e6",
+  "files": {
+    "motion": {
+      "path": "clips/ual-ninja-jump-idle-loop.glb",
+      "bytes": 64452,
+      "sha256": "87bff6ead68d69ce2ad8971353950e30d096a65b181544dc064e88a38d3b4128",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-ninja-jump-idle-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-ninja-jump-idle-loop.glb",
+      "bytes": 1280720,
+      "sha256": "753cd6055bb82517316b77833ec580325daa39ab76f652c65b321bfc320dab27",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-ninja-jump-idle-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-ninja-jump-idle-loop.webp",
+      "bytes": 12146,
+      "sha256": "86a434fb7bd823b05a72c722685fdbb9f315ad27f7ed1da361a7d9385223c434",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-ninja-jump-idle-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-ninja-jump-idle-loop.mp4",
+      "bytes": 119442,
+      "sha256": "005724109310177013b24c4014bf32b24f8d9d23db296096dabd466c9ea715e7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-ninja-jump-idle-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00755,
+      1.03421,
+      -0.19492
+    ],
+    "height": 1.45176,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Ninja · Jump · Idle (ual-ninja-jump-idle-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-ninja-jump-idle-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

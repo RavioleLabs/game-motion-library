@@ -1,0 +1,108 @@
+{
+  "id": "ual-jog-fwd-loop",
+  "label": {
+    "en": "Jog",
+    "fr": "Trottiner",
+    "es": "Trotar",
+    "de": "Joggen",
+    "it": "Jogging",
+    "pt": "Correr devagar",
+    "nl": "Joggen",
+    "pl": "Trucht",
+    "ru": "Бег трусцой",
+    "tr": "Hafif koşu",
+    "ja": "ジョギング",
+    "ko": "조깅",
+    "zh": "慢跑"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Jog_Fwd_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 0.933333,
+  "channels": 52,
+  "moving": 20,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.650497,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 60.9,
+  "keys": 976,
+  "fingerprint": "c9925505ca656a674a3942890c2d4a4ffcf5553045ef2f375c08bfe4840e6bb5",
+  "files": {
+    "motion": {
+      "path": "clips/ual-jog-fwd-loop.glb",
+      "bytes": 41976,
+      "sha256": "6ab3f7900ce13c37a0058d60234ec2d8c571f420dcb6880ad4ca2674542f2d2b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-jog-fwd-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-jog-fwd-loop.glb",
+      "bytes": 1258256,
+      "sha256": "ea239bb54e9d9e56572d8762b1cdd58bb3afa4070ae6ee6c3123cf5895713045",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-jog-fwd-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-jog-fwd-loop.webp",
+      "bytes": 9594,
+      "sha256": "9047a6e4e672f06846606e3faf1f773ca42ca6f042415b1d7a815d006d325cbe",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-jog-fwd-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-jog-fwd-loop.mp4",
+      "bytes": 105666,
+      "sha256": "a48bc980aa877f037e59e5b306f8fe4fb546a940ef0dccbfa3db32717d0958e2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 22,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-jog-fwd-loop.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-jog-fwd-loop.mp4",
+      "bytes": 296816,
+      "sha256": "bc70c9e269d7835eeaca45699ed4222e1d0ffd39a64adc9411f782b7712fc92e",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 28,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-jog-fwd-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01802,
+      0.85491,
+      -0.05925
+    ],
+    "height": 2.08328,
+    "floor": -0.0029,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Jog (ual-jog-fwd-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-jog-fwd-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

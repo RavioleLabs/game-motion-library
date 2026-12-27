@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-idle-hit-react-right",
+  "label": {
+    "en": "Donkey · Hit reaction · Right",
+    "fr": "Âne · Réaction à un choc · Droite",
+    "es": "Burro · Reacción al golpe · Derecha",
+    "de": "Esel · Trefferreaktion · Rechts",
+    "it": "Asino · Reazione al colpo · Destra",
+    "pt": "Burro · Reação ao golpe · Direita",
+    "nl": "Ezel · Trefferreactie · Rechts",
+    "pl": "Osioł · Reakcja na cios · Prawo",
+    "ru": "Осёл · Реакция на удар · Вправо",
+    "tr": "Eşek · Darbe tepkisi · Sağ",
+    "ja": "ロバ · 被弾 · 右",
+    "ko": "당나귀 · 피격 · 오른쪽",
+    "zh": "驴 · 受击 · 右"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Right",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.5,
+  "channels": 28,
+  "moving": 28,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 3,
+    "rotationDegrees": 1.371019,
+    "translation": 0.000034,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15,
+  "keys": 364,
+  "fingerprint": "7deaf32e19cce28843bc52b9cf569766a4a41b04bda2ed1cd19699353bafb8b2",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-idle-hit-react-right.glb",
+      "bytes": 27068,
+      "sha256": "a071db09ce15d8c19052d9d3682bac6e2802ffe74621ed17cfd88d467d70825d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-idle-hit-react-right.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-idle-hit-react-right.glb",
+      "bytes": 245324,
+      "sha256": "c0a7b440d5b35d099c7fafaa50d929db3cad9d2f21e8c5eb0fc84d1867f2c43f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-idle-hit-react-right.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-idle-hit-react-right.webp",
+      "bytes": 9872,
+      "sha256": "9c055a66907ce1a43728f67f1378d175653b840a4c579d5724a7ff079969c0a5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-idle-hit-react-right.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-idle-hit-react-right.mp4",
+      "bytes": 50878,
+      "sha256": "a909b8ae8540e4cea652000d13c95d5856da4b3f5208a2f39a6fe05e02c9e7e2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 12,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-idle-hit-react-right.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      -0.04218,
+      1.9559,
+      0.44271
+    ],
+    "height": 5.47387,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Hit reaction · Right (wild-donkey-idle-hit-react-right) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-idle-hit-react-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

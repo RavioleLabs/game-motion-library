@@ -1,0 +1,97 @@
+{
+  "id": "strike-hammer",
+  "label": {
+    "en": "Hammer strike",
+    "fr": "Coup de marteau",
+    "es": "Martillazo",
+    "de": "Hammerschlag",
+    "it": "Martellata",
+    "pt": "Martelada",
+    "nl": "Hamerslag",
+    "pl": "Uderzenie młotkiem",
+    "ru": "Удар молотком",
+    "tr": "Çekiç vuruşu",
+    "ja": "ハンマー打ち",
+    "ko": "망치질",
+    "zh": "锤击"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "hammer",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.74,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 58.391698,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 29.6,
+  "keys": 720,
+  "fingerprint": "f2a1d6ca60c9c5c46f2c645ceab22bc9adaef2c6924295987da9e4a4e3a51919",
+  "files": {
+    "motion": {
+      "path": "clips/strike-hammer.glb",
+      "bytes": 16236,
+      "sha256": "987481839c78fe02945897d5f715994f94116d7795be832da9bc0ee8b31de72c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-hammer.glb"
+    },
+    "model": {
+      "path": "models/strike-hammer.glb",
+      "bytes": 1248080,
+      "sha256": "7563b03b088c4d59bb7973c70ae80fe7837e2b3ec36b9f9f4f27e482686cebb7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-hammer.glb"
+    },
+    "poster": {
+      "path": "posters/strike-hammer.webp",
+      "bytes": 7786,
+      "sha256": "631a5fd2451bc1b2874329cff462cd5db19d4da3183438bd45f737a19d24c1d7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-hammer.webp"
+    },
+    "preview": {
+      "path": "previews/strike-hammer.mp4",
+      "bytes": 60632,
+      "sha256": "4ac7c61f1b27c99add5e14b68495332a54b78b34a43078ff70b02a6e0abe0626",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 18,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-hammer.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00435,
+      0.99813,
+      0.11773
+    ],
+    "height": 2.40718,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Hammer strike (strike-hammer) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-hammer",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-sit-floor-stand-up",
+  "label": {
+    "en": "Sit on the ground · Stand up",
+    "fr": "Assis au sol · Se relever",
+    "es": "Sentarse en el suelo · Levantarse",
+    "de": "Am Boden sitzen · Aufstehen",
+    "it": "Sedersi a terra · Alzarsi",
+    "pt": "Sentar no chão · Levantar",
+    "nl": "Op de grond zitten · Opstaan",
+    "pl": "Siedzenie na ziemi · Wstawanie",
+    "ru": "Сидеть на земле · Встать",
+    "tr": "Yerde oturma · Ayağa kalkma",
+    "ja": "地面に座る · 立ち上がる",
+    "ko": "바닥에 앉기 · 일어서기",
+    "zh": "坐在地上 · 起身"
+  },
+  "category": "daily",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Sit_Floor_StandUp",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.125,
+  "channels": 26,
+  "moving": 25,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 22,
+    "rotationDegrees": 109.591207,
+    "translation": 0.331009,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.8,
+  "keys": 701,
+  "fingerprint": "aaf74b56be38464cb74caed788b1c20eff886d17294dde89d57c8fb4148f504f",
+  "files": {
+    "motion": {
+      "path": "clips/kay-sit-floor-stand-up.glb",
+      "bytes": 21828,
+      "sha256": "9ff56e17698c4c84b8dc994829ebc4d8d92bb095052a684a7bad0d7346754cef",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-sit-floor-stand-up.glb"
+    },
+    "model": {
+      "path": "models/kay-sit-floor-stand-up.glb",
+      "bytes": 1251736,
+      "sha256": "b0146bf23f26e8bae2b7f5a6a2a40891b1b2dd1a3214f0b3a7af03e955f78c68",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-sit-floor-stand-up.glb"
+    },
+    "poster": {
+      "path": "posters/kay-sit-floor-stand-up.webp",
+      "bytes": 10860,
+      "sha256": "54993e3dc84ff80dce19171bd3ca86686c9d4c1f95b6301151c8c65b21b22377",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-sit-floor-stand-up.webp"
+    },
+    "preview": {
+      "path": "previews/kay-sit-floor-stand-up.mp4",
+      "bytes": 104378,
+      "sha256": "6014ff463d0267d3f8be9657a1b2d12d14c0258dc388398b2c2a767e62b065f2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 27,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-sit-floor-stand-up.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02369,
+      0.90396,
+      0.21874
+    ],
+    "height": 2.12998,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sit on the ground · Stand up (kay-sit-floor-stand-up) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-sit-floor-stand-up",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

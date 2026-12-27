@@ -1,0 +1,53 @@
+{
+  "name": "@raviolelabs/game-motion-library",
+  "version": "2.0.0",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RavioleLabs/game-motion-library.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/catalog.mjs && node scripts/panel.mjs && node scripts/build.mjs",
+    "strips": "node scripts/strips.mjs"
+  },
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "2.2.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "three": "0.188.0",
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource-variable/space-grotesk": "6.0.1",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "esbuild": "0.28.2",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "sharp": "0.35.6"
+  },
+  "description": "Search 533 game animation clips in 13 languages, preview them in 3D and download GLBs with a local MCP server.",
+  "bin": {
+    "motion-mcp": "bin/cli.mjs"
+  },
+  "exports": "./src/catalog.mjs",
+  "files": [
+    "bin",
+    "src/catalog.mjs",
+    "src/server.mjs",
+    "src/transport.mjs",
+    "src/panel.html",
+    "src/query.mjs",
+    "docs/catalog.json",
+    "README.md",
+    "ASSETS.md",
+    "DATA.md",
+    "LICENSE",
+    "NOTICES.txt",
+    "skills"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-cow-walk-slow",
+  "label": {
+    "en": "Cow · Walk · Slow",
+    "fr": "Vache · Marcher · Lent",
+    "es": "Vaca · Caminar · Lento",
+    "de": "Kuh · Gehen · Langsam",
+    "it": "Mucca · Camminare · Lento",
+    "pt": "Vaca · Caminhar · Lento",
+    "nl": "Koe · Lopen · Langzaam",
+    "pl": "Krowa · Chód · Powoli",
+    "ru": "Корова · Ходьба · Медленно",
+    "tr": "İnek · Yürüme · Yavaş",
+    "ja": "牛 · 歩く · ゆっくり",
+    "ko": "소 · 걷기 · 천천히",
+    "zh": "奶牛 · 行走 · 缓慢"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "WalkSlow",
+  "license": "CC0-1.0",
+  "rig": "wild-cow",
+  "rigHash": "11b12caf1bc4ec72",
+  "species": "cow",
+  "props": [],
+  "angle": 1.02,
+  "duration": 2.083333,
+  "channels": 33,
+  "moving": 29,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 31.7,
+  "keys": 1483,
+  "fingerprint": "17fb62ad3e3020827400825903bb626cf946233a52bdbe57a488b175f4ab29ec",
+  "files": {
+    "motion": {
+      "path": "clips/wild-cow-walk-slow.glb",
+      "bytes": 38632,
+      "sha256": "87d7fb5b7d96b8116caff4ca109b418f325264b034cc57a5a02f12bf78d9bed1",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-cow-walk-slow.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-cow-walk-slow.glb",
+      "bytes": 154388,
+      "sha256": "44da659346bd379334d7932ac69584f44815d65bb83ab46d64d88e81cfa25dd2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-cow-walk-slow.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-cow-walk-slow.webp",
+      "bytes": 9482,
+      "sha256": "77011307099cd1000c6c8db565b2a9cbc55d92474a9c124aa4de7ccc56cfda0d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-cow-walk-slow.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-cow-walk-slow.mp4",
+      "bytes": 138182,
+      "sha256": "ccd46647cde387949d7e12d7a884f8fb8c618362407b14825ff0e47140da90a6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 50,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-cow-walk-slow.mp4"
+    }
+  },
+  "previewRig": "wild-cow",
+  "display": {
+    "center": [
+      -0.08816,
+      2.27387,
+      0.33001
+    ],
+    "height": 10.00514,
+    "floor": -0.07809,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Cow · Walk · Slow (wild-cow-walk-slow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-cow-walk-slow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

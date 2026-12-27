@@ -1,0 +1,101 @@
+{
+  "id": "studio-write",
+  "label": {
+    "en": "Write",
+    "fr": "Écrire",
+    "es": "Escribir",
+    "de": "Schreiben",
+    "it": "Scrivere",
+    "pt": "Escrever",
+    "nl": "Schrijven",
+    "pl": "Pisanie",
+    "ru": "Писать",
+    "tr": "Yazma",
+    "ja": "書く",
+    "ko": "쓰기",
+    "zh": "书写"
+  },
+  "category": "work",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Écrire",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "pen",
+    "table",
+    "stool"
+  ],
+  "angle": -0.91,
+  "duration": 5,
+  "channels": 44,
+  "moving": 16,
+  "joints": 53,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3.5,
+  "keys": 2444,
+  "fingerprint": "1e515141e2a3691d1683a86ed0a65175b7e4221e160898a5dbaae58ecf88d458",
+  "files": {
+    "motion": {
+      "path": "clips/studio-write.glb",
+      "bytes": 58700,
+      "sha256": "d1c1948ae638c6c051344fda489df5c42c5f052edc042ddfd4b82f1b589e09d7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-write.glb"
+    },
+    "model": {
+      "path": "models/studio-write.glb",
+      "bytes": 1346780,
+      "sha256": "3f13a9f5dc2aabd91685d829d7f0545286b2fae77cea73208a7875fadf40fd4c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-write.glb"
+    },
+    "poster": {
+      "path": "posters/studio-write.webp",
+      "bytes": 15400,
+      "sha256": "0a8aa7c7fa8245cddee3ba7a26c4659f12f9d17fbc6a65cb65dc45e5bd77f418",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-write.webp"
+    },
+    "preview": {
+      "path": "previews/studio-write.mp4",
+      "bytes": 83979,
+      "sha256": "a732f68d0ecd8f5f389c93fc348db07cf20b6a64b4752775759addf33e0feb14",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 120,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-write.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01859,
+      0.78098,
+      0.43453
+    ],
+    "height": 1.96631,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Write (studio-write) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-write",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

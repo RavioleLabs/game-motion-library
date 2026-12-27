@@ -1,0 +1,97 @@
+{
+  "id": "kay-ranged-bow-idle",
+  "label": {
+    "en": "Bow · Idle",
+    "fr": "Arc · Repos",
+    "es": "Arco · Reposo",
+    "de": "Bogen · Ruhe",
+    "it": "Arco · Riposo",
+    "pt": "Arco · Repouso",
+    "nl": "Boog · Rust",
+    "pl": "Łuk · Spoczynek",
+    "ru": "Лук · Покой",
+    "tr": "Yay · Bekleme",
+    "ja": "弓 · 待機",
+    "ko": "활 · 대기",
+    "zh": "弓 · 待机"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Ranged_Bow_Idle",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.541667,
+  "channels": 29,
+  "moving": 18,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.037992,
+    "translation": 0.000064,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.9,
+  "keys": 695,
+  "fingerprint": "90741ac177f580e8becf543bd2c95562bb05f50f56a340c63de5719bbd87404f",
+  "files": {
+    "motion": {
+      "path": "clips/kay-ranged-bow-idle.glb",
+      "bytes": 22452,
+      "sha256": "bb891f43e32a2a5a45ec4dde25bf672013126967cc99c4745e5fff0866cf54a0",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-ranged-bow-idle.glb"
+    },
+    "model": {
+      "path": "models/kay-ranged-bow-idle.glb",
+      "bytes": 1253408,
+      "sha256": "c545f56892653a7c9d0512e0932f56ca3af62678dfc632af72807cd5e053bdc9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-ranged-bow-idle.glb"
+    },
+    "poster": {
+      "path": "posters/kay-ranged-bow-idle.webp",
+      "bytes": 9148,
+      "sha256": "55eace7971a70363d52fd935edc78ef54b63c110910d0f531f754db640d1becd",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-ranged-bow-idle.webp"
+    },
+    "preview": {
+      "path": "previews/kay-ranged-bow-idle.mp4",
+      "bytes": 57423,
+      "sha256": "2631d313a017937183045fe790c024ec30c44f31b516849e52a2a2e3295d1680",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 37,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-ranged-bow-idle.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.1253,
+      0.8776,
+      -0.00533
+    ],
+    "height": 2.12575,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Bow · Idle (kay-ranged-bow-idle) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-ranged-bow-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

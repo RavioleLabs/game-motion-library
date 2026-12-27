@@ -1,0 +1,108 @@
+{
+  "id": "flight-vault",
+  "label": {
+    "en": "Swing over",
+    "fr": "Franchir en se balançant",
+    "es": "Saltar con impulso",
+    "de": "Überschwingen",
+    "it": "Scavalcare",
+    "pt": "Saltar com impulso",
+    "nl": "Overheen zwaaien",
+    "pl": "Przeskok",
+    "ru": "Перемахнуть",
+    "tr": "Aşma",
+    "ja": "飛び越す",
+    "ko": "뛰어넘기",
+    "zh": "摆荡翻越"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "vault",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.6,
+  "channels": 17,
+  "moving": 17,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 19.839116,
+    "translation": 0.012082,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.6,
+  "keys": 1326,
+  "fingerprint": "6bfd2de98bf94b193a3866e497b41b5f3c01fe673a337626323a564692d79cb1",
+  "files": {
+    "motion": {
+      "path": "clips/flight-vault.glb",
+      "bytes": 25896,
+      "sha256": "b887ce3cdcd08752ba5700dcf3e745c7ad9c514820b35acd10f900872d6783b3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-vault.glb"
+    },
+    "model": {
+      "path": "models/flight-vault.glb",
+      "bytes": 1255984,
+      "sha256": "21bf15391eaf040985047dc3ff87150fe441446188fd29fdb69ac50626933069",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-vault.glb"
+    },
+    "poster": {
+      "path": "posters/flight-vault.webp",
+      "bytes": 7100,
+      "sha256": "b5e75c13ab057e64f5348671a70190b58c75754c472fc2de69a733e6676baf3e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-vault.webp"
+    },
+    "preview": {
+      "path": "previews/flight-vault.mp4",
+      "bytes": 106742,
+      "sha256": "d6dd9aaa4b8018bf867de23fbef4c97e1d655279e17aeba6d9bb97dcd2c929b2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 38,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-vault.mp4"
+    },
+    "hd": {
+      "path": "samples/flight-vault.mp4",
+      "bytes": 291803,
+      "sha256": "341bbd175fa556f2972dad2a7fe106306d6d762a665292067f6f668015e99b79",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 48,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/flight-vault.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02671,
+      1.26349,
+      0.03832
+    ],
+    "height": 3.01503,
+    "floor": -0.04025,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Swing over (flight-vault) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-vault",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

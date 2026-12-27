@@ -1,0 +1,97 @@
+{
+  "id": "dance-balance",
+  "label": {
+    "en": "Balance gesture",
+    "fr": "Geste de balance",
+    "es": "Gesto de balanza",
+    "de": "Wiegebewegung",
+    "it": "Gesto di equilibrio",
+    "pt": "Gesto de equilíbrio",
+    "nl": "Balansgebaar",
+    "pl": "Gest równowagi",
+    "ru": "Жест весов",
+    "tr": "Denge hareketi",
+    "ja": "天秤の動作",
+    "ko": "저울 동작",
+    "zh": "平衡手势"
+  },
+  "category": "dance",
+  "collection": "dance",
+  "author": "RavioleLabs",
+  "sourceTitle": "Dance",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "balance",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 1.427997,
+  "channels": 14,
+  "moving": 14,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5,
+  "keys": 980,
+  "fingerprint": "0682683414f1b7fde3a91b0d4091a538674427b7b65bdac2041081c6c64746d2",
+  "files": {
+    "motion": {
+      "path": "clips/dance-balance.glb",
+      "bytes": 19984,
+      "sha256": "6dfc5e835c662d7c91f13661d6393b1aff52e9e521fc43eda7aaa710a1c5e8f7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/dance-balance.glb"
+    },
+    "model": {
+      "path": "models/dance-balance.glb",
+      "bytes": 1252852,
+      "sha256": "a465738bfb4c9a0a289454236025eeb2c23aa7dac2d730c23f8fc8c43fa9e982",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/dance-balance.glb"
+    },
+    "poster": {
+      "path": "posters/dance-balance.webp",
+      "bytes": 10146,
+      "sha256": "645fa037b241c85dbfff085b5a8ac9566c5ddca12aaf997a8d914f1f8a6353a1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/dance-balance.webp"
+    },
+    "preview": {
+      "path": "previews/dance-balance.mp4",
+      "bytes": 98769,
+      "sha256": "e21a41f727c1ea6c2c9e6ccd16373a13b5fabb4488e1ed2966411524afffdb2b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 34,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-balance.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00397,
+      0.88579,
+      0.18082
+    ],
+    "height": 2.09436,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Balance gesture (dance-balance) · RavioleLabs, Dance, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=dance-balance",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

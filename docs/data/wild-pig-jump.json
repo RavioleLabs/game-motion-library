@@ -1,0 +1,97 @@
+{
+  "id": "wild-pig-jump",
+  "label": {
+    "en": "Pig · Jump",
+    "fr": "Cochon · Sauter",
+    "es": "Cerdo · Saltar",
+    "de": "Schwein · Springen",
+    "it": "Maiale · Saltare",
+    "pt": "Porco · Pular",
+    "nl": "Varken · Springen",
+    "pl": "Świnia · Skok",
+    "ru": "Свинья · Прыжок",
+    "tr": "Domuz · Zıplama",
+    "ja": "豚 · ジャンプ",
+    "ko": "돼지 · 점프",
+    "zh": "猪 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-pig",
+  "rigHash": "0d5fed06317ec754",
+  "species": "pig",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.5,
+  "channels": 33,
+  "moving": 33,
+  "joints": 24,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 58,
+  "keys": 1221,
+  "fingerprint": "1afe9db4079cff5a2632d42dbf001627f23e30e91644d97ad1d1edb5e816c7da",
+  "files": {
+    "motion": {
+      "path": "clips/wild-pig-jump.glb",
+      "bytes": 33344,
+      "sha256": "8a1da09b6a3a17a2da7537bf00f852a5065f6c252f9d034ccada11984c7b433d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-pig-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-pig-jump.glb",
+      "bytes": 115100,
+      "sha256": "209113bca26b59f753ca0759a7535fb142c44afead4dfd20660214cbb8d81102",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-pig-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-pig-jump.webp",
+      "bytes": 6482,
+      "sha256": "37d1d1b0cd3b5b1fa49601c1434cd4b7e772978f4cf3f0cfcd54133da004bf14",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-pig-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-pig-jump.mp4",
+      "bytes": 83840,
+      "sha256": "301f22abe0e4537296e0846725c549de8100c259c5786fd349945e4c5ab3bca3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 36,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-pig-jump.mp4"
+    }
+  },
+  "previewRig": "wild-pig",
+  "display": {
+    "center": [
+      -0.26207,
+      2.02449,
+      -0.22259
+    ],
+    "height": 12.60924,
+    "floor": -0.03856,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Pig · Jump (wild-pig-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-pig-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

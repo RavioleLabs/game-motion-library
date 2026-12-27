@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-idle-hit-react-right",
+  "label": {
+    "en": "Wolf · Hit reaction · Right",
+    "fr": "Loup · Réaction à un choc · Droite",
+    "es": "Lobo · Reacción al golpe · Derecha",
+    "de": "Wolf · Trefferreaktion · Rechts",
+    "it": "Lupo · Reazione al colpo · Destra",
+    "pt": "Lobo · Reação ao golpe · Direita",
+    "nl": "Wolf · Trefferreactie · Rechts",
+    "pl": "Wilk · Reakcja na cios · Prawo",
+    "ru": "Волк · Реакция на удар · Вправо",
+    "tr": "Kurt · Darbe tepkisi · Sağ",
+    "ja": "オオカミ · 被弾 · 右",
+    "ko": "늑대 · 피격 · 오른쪽",
+    "zh": "狼 · 受击 · 右"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Right",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 32,
+  "moving": 30,
+  "joints": 51,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15,
+  "keys": 512,
+  "fingerprint": "2148ea27b9c7264acc7ec30b6f9d7ec3c2a9436a6d5ed65cda5eab8e973c81ec",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-idle-hit-react-right.glb",
+      "bytes": 30928,
+      "sha256": "a59c9d232b5d6ed5c5d48e100b92875b424a199b73fab27d31e4b8ee117c4c82",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-idle-hit-react-right.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-idle-hit-react-right.glb",
+      "bytes": 242408,
+      "sha256": "9b3a425a2f93faa0c9ac49fdcb59b53f3b14a075a957c2aa492f828519ed2374",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-idle-hit-react-right.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-idle-hit-react-right.webp",
+      "bytes": 8368,
+      "sha256": "10f45fce352cbb0cac48ffcd259d0a424406c24099fec7de16ea10b59b40a6aa",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-idle-hit-react-right.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-idle-hit-react-right.mp4",
+      "bytes": 48420,
+      "sha256": "17a8eed77d8cf80cdbe880a142f2c2d6c54611005c9d9e709b8ab3b313f9b6c8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-idle-hit-react-right.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.14817,
+      1.34827,
+      -0.04033
+    ],
+    "height": 5.53178,
+    "floor": -0.0102,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Hit reaction · Right (wild-wolf-idle-hit-react-right) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-idle-hit-react-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

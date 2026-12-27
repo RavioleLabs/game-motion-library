@@ -1,0 +1,97 @@
+{
+  "id": "ual-death01",
+  "label": {
+    "en": "Death",
+    "fr": "Mort",
+    "es": "Muerte",
+    "de": "Tod",
+    "it": "Morte",
+    "pt": "Morte",
+    "nl": "Dood",
+    "pl": "Śmierć",
+    "ru": "Смерть",
+    "tr": "Ölüm",
+    "ja": "死亡",
+    "ko": "사망",
+    "zh": "死亡"
+  },
+  "category": "reactions",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Death01",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.4,
+  "channels": 54,
+  "moving": 53,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 50,
+    "rotationDegrees": 134.33418,
+    "translation": 0.935378,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 29.1,
+  "keys": 3942,
+  "fingerprint": "466ddbec2e5ef62b983a40ebc36fe162755a5867153f5d81a2c795dac4c0f36a",
+  "files": {
+    "motion": {
+      "path": "clips/ual-death01.glb",
+      "bytes": 89232,
+      "sha256": "488e4ef57a88fb65ae2bc599688919abc5b6ce941a0fb2a7843c31021bf3d166",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-death01.glb"
+    },
+    "model": {
+      "path": "models/ual-death01.glb",
+      "bytes": 1305500,
+      "sha256": "b2da6c4b3c63e80f3c519d2854b0c8cdb1c4b690f8ba4534377ea5a3014e4d47",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-death01.glb"
+    },
+    "poster": {
+      "path": "posters/ual-death01.webp",
+      "bytes": 8674,
+      "sha256": "87d01b3ab8cd6acb60c243c31db3c857d6caa16081e0d925a0b9911794f1a092",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-death01.webp"
+    },
+    "preview": {
+      "path": "previews/ual-death01.mp4",
+      "bytes": 162888,
+      "sha256": "68fdfb06a4cccf996e34424b207f74cd6e2b1bb94554207da375cfe9cf0ea96a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 58,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-death01.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.11042,
+      0.64379,
+      -0.84738
+    ],
+    "height": 2.16184,
+    "floor": -0.05434,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Death (ual-death01) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-death01",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

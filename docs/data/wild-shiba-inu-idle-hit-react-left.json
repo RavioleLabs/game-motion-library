@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-idle-hit-react-left",
+  "label": {
+    "en": "Shiba Inu · Hit reaction · Left",
+    "fr": "Shiba inu · Réaction à un choc · Gauche",
+    "es": "Shiba inu · Reacción al golpe · Izquierda",
+    "de": "Shiba Inu · Trefferreaktion · Links",
+    "it": "Shiba inu · Reazione al colpo · Sinistra",
+    "pt": "Shiba inu · Reação ao golpe · Esquerda",
+    "nl": "Shiba inu · Trefferreactie · Links",
+    "pl": "Shiba inu · Reakcja na cios · Lewo",
+    "ru": "Сиба-ину · Реакция на удар · Влево",
+    "tr": "Shiba Inu · Darbe tepkisi · Sol",
+    "ja": "柴犬 · 被弾 · 左",
+    "ko": "시바견 · 피격 · 왼쪽",
+    "zh": "柴犬 · 受击 · 左"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Left",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 25,
+  "moving": 24,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15,
+  "keys": 409,
+  "fingerprint": "830bec39db66f08abbe5db42f8d84d70b3eb22698be63d359292081bd4f50d02",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-idle-hit-react-left.glb",
+      "bytes": 26536,
+      "sha256": "279eb62a2cf712c8e41bfc2619dd179bdde69d0d4281372e6c78beb478822beb",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-idle-hit-react-left.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-idle-hit-react-left.glb",
+      "bytes": 238360,
+      "sha256": "4d86dd9739d2fe15a585cba5ea419877591025b11d27aad8d64f19032a927d83",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-idle-hit-react-left.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-idle-hit-react-left.webp",
+      "bytes": 12518,
+      "sha256": "419cd5b09f6667778e80e0bbf5fd83b7cf53b4111b7ec099ace62c2c73de2499",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-idle-hit-react-left.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-idle-hit-react-left.mp4",
+      "bytes": 67016,
+      "sha256": "486264f1b035b9d625b9451e681bfffb36be7850c910e4991f639145cc0ee28f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-idle-hit-react-left.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      0.15136,
+      1.54968,
+      0.43363
+    ],
+    "height": 4.35207,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Hit reaction · Left (wild-shiba-inu-idle-hit-react-left) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-idle-hit-react-left",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "strike-backhand",
+  "label": {
+    "en": "Backhand",
+    "fr": "Revers",
+    "es": "Revés",
+    "de": "Rückhand",
+    "it": "Rovescio",
+    "pt": "Revés",
+    "nl": "Backhand",
+    "pl": "Bekhend",
+    "ru": "Удар слева",
+    "tr": "Ters vuruş",
+    "ja": "バックハンド",
+    "ko": "백핸드",
+    "zh": "反手击"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "backhand",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.54,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 18.993656,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.9,
+  "keys": 528,
+  "fingerprint": "c39673c36aa89642f993c96082c40c29a04f67dc12c45fc7d6f32375f99ab2c1",
+  "files": {
+    "motion": {
+      "path": "clips/strike-backhand.glb",
+      "bytes": 13164,
+      "sha256": "29bbd5ae3bfcf1f0469c7c95287027859a02efd2536599629f755a266dec2ed7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-backhand.glb"
+    },
+    "model": {
+      "path": "models/strike-backhand.glb",
+      "bytes": 1246260,
+      "sha256": "dfb70ee9f6ee6d860e494b76cbf8394034dd86e89bdfbc2a0783c3173c15d31d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-backhand.glb"
+    },
+    "poster": {
+      "path": "posters/strike-backhand.webp",
+      "bytes": 8692,
+      "sha256": "0b0202c6aba750296faf6aea7c22d224f32b7526d60d0c76b2ee78a2b536a5d6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-backhand.webp"
+    },
+    "preview": {
+      "path": "previews/strike-backhand.mp4",
+      "bytes": 48946,
+      "sha256": "c543b5a3cb55b7bcf6c6005f0f33269e644e26c2dd384edce02d564f95885ce0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-backhand.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0599,
+      0.87221,
+      0.18899
+    ],
+    "height": 2.10534,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Backhand (strike-backhand) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-backhand",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

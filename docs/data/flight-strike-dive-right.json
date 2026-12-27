@@ -1,0 +1,97 @@
+{
+  "id": "flight-strike-dive-right",
+  "label": {
+    "en": "Attack · Dive · Right",
+    "fr": "Attaquer · Plonger · Droite",
+    "es": "Atacar · Lanzarse en picado · Derecha",
+    "de": "Angriff · Sturzflug · Rechts",
+    "it": "Attacco · Picchiata · Destra",
+    "pt": "Ataque · Mergulho · Direita",
+    "nl": "Aanval · Duikvlucht · Rechts",
+    "pl": "Atak · Nurkowanie · Prawo",
+    "ru": "Атака · Пикирование · Вправо",
+    "tr": "Saldırı · Dalış · Sağ",
+    "ja": "攻撃 · 急降下 · 右",
+    "ko": "공격 · 급강하 · 오른쪽",
+    "zh": "攻击 · 俯冲 · 右"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "strike-dive-right",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.88,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 11.675554,
+    "translation": 0.056955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 25.3,
+  "keys": 688,
+  "fingerprint": "0c20ca21dcedc33222a6636479d7c6c21c98365a5bb5211747839a1c6888e652",
+  "files": {
+    "motion": {
+      "path": "clips/flight-strike-dive-right.glb",
+      "bytes": 15772,
+      "sha256": "d42f7a33c3ae7e67071e23fe556a6c0036bb50a26690447f5e8b47d1e8db161f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-strike-dive-right.glb"
+    },
+    "model": {
+      "path": "models/flight-strike-dive-right.glb",
+      "bytes": 1249320,
+      "sha256": "7dea4d1aa0fb168618d39950600f40fd4e15908b8f8168720a300a5d7129cc41",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-strike-dive-right.glb"
+    },
+    "poster": {
+      "path": "posters/flight-strike-dive-right.webp",
+      "bytes": 6774,
+      "sha256": "601b1c6a6955b06b9c3983ab314b38288e32348c3c0a3692f645b10ec70024ac",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-strike-dive-right.webp"
+    },
+    "preview": {
+      "path": "previews/flight-strike-dive-right.mp4",
+      "bytes": 104385,
+      "sha256": "54e6f4893bd0dd010760ce673b2c63c01c24c72bb92faee04f7575926db8f01b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 21,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-strike-dive-right.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.16649,
+      0.87012,
+      0.11758
+    ],
+    "height": 2.22403,
+    "floor": -0.1132,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Attack · Dive · Right (flight-strike-dive-right) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-strike-dive-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

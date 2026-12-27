@@ -1,0 +1,97 @@
+{
+  "id": "ual-sitting-talking-loop",
+  "label": {
+    "en": "Seated · Talk",
+    "fr": "Assis · Parler",
+    "es": "Sentado · Hablar",
+    "de": "Sitzend · Sprechen",
+    "it": "Seduto · Parlare",
+    "pt": "Sentado · Falar",
+    "nl": "Zittend · Praten",
+    "pl": "Na siedząco · Rozmowa",
+    "ru": "Сидя · Разговор",
+    "tr": "Oturarak · Konuşma",
+    "ja": "座る · 話す",
+    "ko": "앉은 자세 · 말하기",
+    "zh": "坐姿 · 交谈"
+  },
+  "category": "social",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Sitting_Talking_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.933333,
+  "channels": 48,
+  "moving": 39,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 11.4,
+  "keys": 3744,
+  "fingerprint": "4ccc27ad17fd27d2e27ff5ca9c5853812a347a522de116b8f559ba7f142d333c",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sitting-talking-loop.glb",
+      "bytes": 85836,
+      "sha256": "2fc479ac35e1b81216913bdba283bcbfb77712038ff8696f9e4f60b29d497d00",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sitting-talking-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-sitting-talking-loop.glb",
+      "bytes": 1302104,
+      "sha256": "1b7d81aa56d9b875d496922244950c5c82fd0f8808655683b6e6dd2a0130949d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sitting-talking-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sitting-talking-loop.webp",
+      "bytes": 11124,
+      "sha256": "1feb69cea54e40b0609ee9055414c4aaa03a40897a74496bf84c4d02fd31132d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sitting-talking-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sitting-talking-loop.mp4",
+      "bytes": 127758,
+      "sha256": "4da316c608a9c892d73b1bb4e40541bb53c8f31c3a55a0f9747f8f900c8938f4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 70,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sitting-talking-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01368,
+      0.69753,
+      -0.02117
+    ],
+    "height": 1.73751,
+    "floor": -0.0029,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Seated · Talk (ual-sitting-talking-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sitting-talking-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

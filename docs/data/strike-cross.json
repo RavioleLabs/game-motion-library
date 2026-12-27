@@ -1,0 +1,97 @@
+{
+  "id": "strike-cross",
+  "label": {
+    "en": "Cross punch",
+    "fr": "Direct du bras arrière",
+    "es": "Directo de atrás",
+    "de": "Schlaghand",
+    "it": "Diretto posteriore",
+    "pt": "Direto",
+    "nl": "Directe stoot",
+    "pl": "Prawy prosty",
+    "ru": "Прямой удар",
+    "tr": "Arka direkt",
+    "ja": "ストレート",
+    "ko": "스트레이트",
+    "zh": "后手直拳"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "cross",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.42,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 28.097439,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 27.1,
+  "keys": 416,
+  "fingerprint": "54bc0b4acc8563e1e536fa7665a61e4cf3e5bec8be9cb86adf6ec29b29e3c31c",
+  "files": {
+    "motion": {
+      "path": "clips/strike-cross.glb",
+      "bytes": 11368,
+      "sha256": "52651a7c6407a27584bf06779fd6e76e4c5d148e2003d18cc03709ca0a75a5ba",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-cross.glb"
+    },
+    "model": {
+      "path": "models/strike-cross.glb",
+      "bytes": 1245344,
+      "sha256": "51712aa70b8a1d14ae628397ef5b1ac07a4b0c1e3b4dc5ec566ae10b0ba16cd8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-cross.glb"
+    },
+    "poster": {
+      "path": "posters/strike-cross.webp",
+      "bytes": 8800,
+      "sha256": "61a42224e16eddd9396bbca3c38fcf576a374d599782a769a1c1ca5b22ae147a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-cross.webp"
+    },
+    "preview": {
+      "path": "previews/strike-cross.mp4",
+      "bytes": 35840,
+      "sha256": "06fde97333bfea36ae780ef1d67e93fbb537a587c22a855044bbfb2bfec2a634",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 10,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-cross.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.04291,
+      0.87579,
+      0.23014
+    ],
+    "height": 2.10288,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cross punch (strike-cross) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-cross",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

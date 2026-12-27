@@ -1,0 +1,97 @@
+{
+  "id": "ual-slide-exit",
+  "label": {
+    "en": "Slide · Exit",
+    "fr": "Glissade · Fin",
+    "es": "Deslizarse · Salida",
+    "de": "Rutschen · Ende",
+    "it": "Scivolata · Fine",
+    "pt": "Deslizar · Saída",
+    "nl": "Glijden · Einde",
+    "pl": "Ślizg · Koniec",
+    "ru": "Скольжение · Завершение",
+    "tr": "Kayma · Çıkış",
+    "ja": "スライディング · 終了",
+    "ko": "슬라이딩 · 종료",
+    "zh": "滑行 · 结束"
+  },
+  "category": "agility",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Slide_Exit",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.04,
+  "duration": 0.5,
+  "channels": 51,
+  "moving": 36,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 18,
+    "rotationDegrees": 130.935684,
+    "translation": 0.783293,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 43.7,
+  "keys": 606,
+  "fingerprint": "2ef674b7ee2c4bb73067d0ebd5338dc899478c448bfa3fd92d15d5b82fd0950f",
+  "files": {
+    "motion": {
+      "path": "clips/ual-slide-exit.glb",
+      "bytes": 35808,
+      "sha256": "af7089705435af4d1a1b06f73dd2d6363ba6ca2ee73c1f2bb2a1b5c0668295ec",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-slide-exit.glb"
+    },
+    "model": {
+      "path": "models/ual-slide-exit.glb",
+      "bytes": 1252104,
+      "sha256": "38f3aa434b7f4e6e0c3e143045c6b9699b113a24d5c98a88fffb1802b26b2214",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-slide-exit.glb"
+    },
+    "poster": {
+      "path": "posters/ual-slide-exit.webp",
+      "bytes": 9220,
+      "sha256": "08a1fbe3364bccd948ba6b80e7abc447f416445f8d2f44500b15e396ffa7154b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-slide-exit.webp"
+    },
+    "preview": {
+      "path": "previews/ual-slide-exit.mp4",
+      "bytes": 62793,
+      "sha256": "e52ac582fbc8c36dbd05cac8be79b71da0e11a0eb296e29274e3e897dee0c8d1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 12,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-slide-exit.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05979,
+      0.76675,
+      0.04642
+    ],
+    "height": 2.04844,
+    "floor": -0.06441,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Slide · Exit (ual-slide-exit) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-slide-exit",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

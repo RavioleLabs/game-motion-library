@@ -1,0 +1,97 @@
+{
+  "id": "stage-water-plants",
+  "label": {
+    "en": "Water plants",
+    "fr": "Arroser les plantes",
+    "es": "Regar plantas",
+    "de": "Pflanzen gießen",
+    "it": "Innaffiare",
+    "pt": "Regar plantas",
+    "nl": "Planten water geven",
+    "pl": "Podlewanie",
+    "ru": "Полив растений",
+    "tr": "Bitki sulama",
+    "ja": "水やり",
+    "ko": "물 주기",
+    "zh": "浇水"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Arroser le jardin",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 5.7,
+  "channels": 10,
+  "moving": 5,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.3,
+  "keys": 865,
+  "fingerprint": "77284dfa9c34289e80450d5bc8af079e73fde30896f8f54c00bfa46922e4f48f",
+  "files": {
+    "motion": {
+      "path": "clips/stage-water-plants.glb",
+      "bytes": 17428,
+      "sha256": "a4c9128f2df81d9055fe036fdd7977378e90bc23ac46de2de0df59a72583e776",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-water-plants.glb"
+    },
+    "model": {
+      "path": "models/stage-water-plants.glb",
+      "bytes": 1259832,
+      "sha256": "a6c1465f3b03168247f2f68e80e00c7bba2d41dd4011823754c9d57d662222a6",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-water-plants.glb"
+    },
+    "poster": {
+      "path": "posters/stage-water-plants.webp",
+      "bytes": 10112,
+      "sha256": "219472210042fb3080f097edbd25bf04928b7a1df8116b3c804ba8c624427242",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-water-plants.webp"
+    },
+    "preview": {
+      "path": "previews/stage-water-plants.mp4",
+      "bytes": 86523,
+      "sha256": "887eacf6913236d2a1fc2f3cc75eec24d67ad66a635f3be087d5a76de81342ac",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 137,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-water-plants.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03393,
+      0.91336,
+      0.22445
+    ],
+    "height": 2.1568,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Water plants (stage-water-plants) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-water-plants",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

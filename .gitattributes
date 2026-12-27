@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.glb binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+*.woff2 binary
+# The bundled Three.js distribution embeds GLSL with its own spacing.
+docs/viewer.js -whitespace linguist-generated=true
+docs/app.js linguist-generated=true
+docs/data/*.json linguist-generated=true
+docs/catalog.* linguist-generated=true

@@ -1,0 +1,97 @@
+{
+  "id": "strike-battering-ram",
+  "label": {
+    "en": "Battering ram",
+    "fr": "Coup de bélier",
+    "es": "Ariete",
+    "de": "Rammbock",
+    "it": "Ariete",
+    "pt": "Aríete",
+    "nl": "Stormram",
+    "pl": "Taran",
+    "ru": "Таран",
+    "tr": "Koçbaşı",
+    "ja": "破城槌",
+    "ko": "공성추",
+    "zh": "撞锤"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "battering-ram",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.86,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 71.914698,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 30.9,
+  "keys": 848,
+  "fingerprint": "cd4844ee9cb876f8d897d360562adb895a85be6431719438bd019f75ea1d3d02",
+  "files": {
+    "motion": {
+      "path": "clips/strike-battering-ram.glb",
+      "bytes": 18292,
+      "sha256": "aa9e54da2dc3d449899675139793f3e1a5e648cb7e94eb8d839e0a383d30b828",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-battering-ram.glb"
+    },
+    "model": {
+      "path": "models/strike-battering-ram.glb",
+      "bytes": 1249312,
+      "sha256": "8739af283f4375224e66976562f027549d57653d8f433b17e36c6d070622552a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-battering-ram.glb"
+    },
+    "poster": {
+      "path": "posters/strike-battering-ram.webp",
+      "bytes": 8886,
+      "sha256": "25a1ccde708b172e052a7c6f2a4f69ea6714f9ee4f4204d78b4373858b2858c9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-battering-ram.webp"
+    },
+    "preview": {
+      "path": "previews/strike-battering-ram.mp4",
+      "bytes": 70498,
+      "sha256": "c0147308a2076e3517e65e146c85f0a83e3ebec585b61d6750738bc015c7195a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 21,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-battering-ram.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01355,
+      0.87246,
+      0.16638
+    ],
+    "height": 2.10647,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Battering ram (strike-battering-ram) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-battering-ram",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-sit-chair-stand-up",
+  "label": {
+    "en": "Sit on a chair · Stand up",
+    "fr": "Assis sur une chaise · Se relever",
+    "es": "Sentarse en una silla · Levantarse",
+    "de": "Auf einem Stuhl sitzen · Aufstehen",
+    "it": "Sedersi su una sedia · Alzarsi",
+    "pt": "Sentar na cadeira · Levantar",
+    "nl": "Op een stoel zitten · Opstaan",
+    "pl": "Siedzenie na krześle · Wstawanie",
+    "ru": "Сидеть на стуле · Встать",
+    "tr": "Sandalyede oturma · Ayağa kalkma",
+    "ja": "椅子に座る · 立ち上がる",
+    "ko": "의자에 앉기 · 일어서기",
+    "zh": "坐在椅上 · 起身"
+  },
+  "category": "daily",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Sit_Chair_StandUp",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.791667,
+  "channels": 29,
+  "moving": 24,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 19,
+    "rotationDegrees": 82.278941,
+    "translation": 0.406737,
+    "scale": 0.000001
+  },
+  "maxRotationStepDegrees": 20.1,
+  "keys": 467,
+  "fingerprint": "6dcd1dce45db6e25c68a4350eb6cb83bcb50dcb3f7a09441af2df70bf5bd03b7",
+  "files": {
+    "motion": {
+      "path": "clips/kay-sit-chair-stand-up.glb",
+      "bytes": 19120,
+      "sha256": "2470e999d7d90846d861a3c7c61af393bf87fa41aa940834e52ad4dc95a5eb87",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-sit-chair-stand-up.glb"
+    },
+    "model": {
+      "path": "models/kay-sit-chair-stand-up.glb",
+      "bytes": 1248708,
+      "sha256": "5ca0f095385dfa2197e9d26b9ecae4c5aee3c662df90336f62dacf9e06f02e88",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-sit-chair-stand-up.glb"
+    },
+    "poster": {
+      "path": "posters/kay-sit-chair-stand-up.webp",
+      "bytes": 10310,
+      "sha256": "ada585baf64e71f397f95fcf10874b65df0b9d09f7174e12d7a0718b3b14d38e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-sit-chair-stand-up.webp"
+    },
+    "preview": {
+      "path": "previews/kay-sit-chair-stand-up.mp4",
+      "bytes": 76207,
+      "sha256": "9dfa0850491130147497f5d75518d3ac76961b57067a2e978c9438cdc8bf231e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-sit-chair-stand-up.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0601,
+      0.96446,
+      -0.22943
+    ],
+    "height": 2.35821,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sit on a chair · Stand up (kay-sit-chair-stand-up) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-sit-chair-stand-up",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

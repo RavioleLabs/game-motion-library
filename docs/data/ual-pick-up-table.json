@@ -1,0 +1,97 @@
+{
+  "id": "ual-pick-up-table",
+  "label": {
+    "en": "Pick up · Table",
+    "fr": "Ramasser · Table",
+    "es": "Recoger · Mesa",
+    "de": "Aufheben · Tisch",
+    "it": "Raccogliere · Tavolo",
+    "pt": "Pegar · Mesa",
+    "nl": "Oppakken · Tafel",
+    "pl": "Podnoszenie · Stół",
+    "ru": "Поднять · Стол",
+    "tr": "Yerden alma · Masa",
+    "ja": "拾う · テーブル",
+    "ko": "줍기 · 탁자",
+    "zh": "拾取 · 桌子"
+  },
+  "category": "work",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "PickUp_Table",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.833333,
+  "channels": 50,
+  "moving": 30,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 38.5,
+  "keys": 800,
+  "fingerprint": "35ec71b068277844530cc5f2133eec05fd1d57f496b0342526ee545331e55649",
+  "files": {
+    "motion": {
+      "path": "clips/ual-pick-up-table.glb",
+      "bytes": 38716,
+      "sha256": "4ae7972a36ae2e751845b5a4dbbff6fcb3f43a53b49af56776431ee066769084",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-pick-up-table.glb"
+    },
+    "model": {
+      "path": "models/ual-pick-up-table.glb",
+      "bytes": 1255000,
+      "sha256": "50be90dcfd7a1705583a92d41f98a8b1e3aec937908d488232f57101c45781a3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-pick-up-table.glb"
+    },
+    "poster": {
+      "path": "posters/ual-pick-up-table.webp",
+      "bytes": 8140,
+      "sha256": "d9ddc3c155e2a1e906ebc471efcb1ec1a8ae460ca87e7675709308ed97d5b417",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-pick-up-table.webp"
+    },
+    "preview": {
+      "path": "previews/ual-pick-up-table.mp4",
+      "bytes": 59299,
+      "sha256": "6ba6a3a14b4432fe66ffabd106d4e2f8317dc26a7af8a49147dd8ae74d5633da",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-pick-up-table.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0291,
+      0.86623,
+      0.07906
+    ],
+    "height": 2.12499,
+    "floor": -0.00292,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pick up · Table (ual-pick-up-table) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-pick-up-table",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

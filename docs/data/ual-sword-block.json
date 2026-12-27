@@ -1,0 +1,97 @@
+{
+  "id": "ual-sword-block",
+  "label": {
+    "en": "Sword · Block",
+    "fr": "Épée · Parer",
+    "es": "Espada · Bloquear",
+    "de": "Schwert · Blocken",
+    "it": "Spada · Parare",
+    "pt": "Espada · Bloquear",
+    "nl": "Zwaard · Blokkeren",
+    "pl": "Miecz · Blok",
+    "ru": "Меч · Блок",
+    "tr": "Kılıç · Engelleme",
+    "ja": "剣 · 防御",
+    "ko": "검 · 방어",
+    "zh": "剑 · 格挡"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Sword_Block",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.233333,
+  "channels": 51,
+  "moving": 32,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 73.5,
+  "keys": 1235,
+  "fingerprint": "b8a3a298de08734a6c2fe5e0b457b9c4dbdb9c66d0df5dc6c16535851e7208ef",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sword-block.glb",
+      "bytes": 45896,
+      "sha256": "bde5b6f7bbe2a88a2cb063d9f825cab4f2e0c17539ca18ca3be55aa3fcef82e9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sword-block.glb"
+    },
+    "model": {
+      "path": "models/ual-sword-block.glb",
+      "bytes": 1262176,
+      "sha256": "b0f39e18fb0785901b12901fc8723b12d2651caa303e0c44a7b7c8f5950eaf8c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sword-block.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sword-block.webp",
+      "bytes": 10194,
+      "sha256": "5615b175e60ec2b435dc468c9d18b8645fd10e47edce053989adfad23a2b373e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sword-block.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sword-block.mp4",
+      "bytes": 93544,
+      "sha256": "7f1283580b5aa7b87ba06d8a3d446ff3ad6549772762a6ee54b1b4bf394868b2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 30,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sword-block.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04851,
+      0.83846,
+      -0.0694
+    ],
+    "height": 2.14829,
+    "floor": -0.0366,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sword · Block (ual-sword-block) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sword-block",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

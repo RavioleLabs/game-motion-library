@@ -1,0 +1,97 @@
+{
+  "id": "craft-net-hunt",
+  "label": {
+    "en": "Chase with net",
+    "fr": "Chasser au filet",
+    "es": "Cazar con red",
+    "de": "Mit Netz jagen",
+    "it": "Caccia con rete",
+    "pt": "Caçar com rede",
+    "nl": "Jagen met net",
+    "pl": "Polowanie z siatką",
+    "ru": "Ловить сачком",
+    "tr": "Ağla avlanma",
+    "ja": "網で捕まえる",
+    "ko": "뜰채로 잡기",
+    "zh": "持网追捕"
+  },
+  "category": "work",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Battue au filet",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.604152,
+  "channels": 12,
+  "moving": 11,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 0.000002,
+    "translation": 0.00786,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 28.8,
+  "keys": 210,
+  "fingerprint": "d458aa2cebaaa2839dfabc5835a45999336ee17608bf145c9b7c017318e26a2c",
+  "files": {
+    "motion": {
+      "path": "clips/craft-net-hunt.glb",
+      "bytes": 7360,
+      "sha256": "353a2329342fc0d29aa4bf2c495a6fc2d0d8d89a1ad1b22a21621562f4a1b5b8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-net-hunt.glb"
+    },
+    "model": {
+      "path": "models/craft-net-hunt.glb",
+      "bytes": 1244720,
+      "sha256": "119e8fff26b66454348a7f91b1250d16f28a121df3c2660414663406817e0bd2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-net-hunt.glb"
+    },
+    "poster": {
+      "path": "posters/craft-net-hunt.webp",
+      "bytes": 9094,
+      "sha256": "189663220e31f0bf76be00ea472bd927b84c68d96b00f9817b0f73739419d396",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-net-hunt.webp"
+    },
+    "preview": {
+      "path": "previews/craft-net-hunt.mp4",
+      "bytes": 68309,
+      "sha256": "a19fd394d022ce7c5cd06c263c50102bfaa12a73626b522c3a00401886479ab3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 14,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-net-hunt.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02677,
+      0.86662,
+      -0.00924
+    ],
+    "height": 2.21023,
+    "floor": -0.02142,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Chase with net (craft-net-hunt) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-net-hunt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

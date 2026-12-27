@@ -1,0 +1,108 @@
+{
+  "id": "ual-jump-start",
+  "label": {
+    "en": "Jump · Start",
+    "fr": "Sauter · Début",
+    "es": "Saltar · Inicio",
+    "de": "Springen · Start",
+    "it": "Saltare · Inizio",
+    "pt": "Pular · Início",
+    "nl": "Springen · Start",
+    "pl": "Skok · Początek",
+    "ru": "Прыжок · Начало",
+    "tr": "Zıplama · Başlangıç",
+    "ja": "ジャンプ · 開始",
+    "ko": "점프 · 시작",
+    "zh": "跳跃 · 开始"
+  },
+  "category": "agility",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Jump_Start",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.333333,
+  "channels": 50,
+  "moving": 48,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 48,
+    "rotationDegrees": 95.597485,
+    "translation": 0.355557,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 86.8,
+  "keys": 2010,
+  "fingerprint": "1b72328877b28d07710c9010cc15bf16574ada7c0930e1307cd50306f8487417",
+  "files": {
+    "motion": {
+      "path": "clips/ual-jump-start.glb",
+      "bytes": 58128,
+      "sha256": "5e96d18def153b7e1fd25cc1f5d1e616bce1c63c7daaeb01e5f050acf4ac27fa",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-jump-start.glb"
+    },
+    "model": {
+      "path": "models/ual-jump-start.glb",
+      "bytes": 1274392,
+      "sha256": "0799cfcdf4d049230f6a58524dda75eaa0cdb6a60324add29298f626d315231a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-jump-start.glb"
+    },
+    "poster": {
+      "path": "posters/ual-jump-start.webp",
+      "bytes": 9382,
+      "sha256": "c5f5e272fe792f8e87829209633ebf8cc1ae55254514ece27fed91d30a283d11",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-jump-start.webp"
+    },
+    "preview": {
+      "path": "previews/ual-jump-start.mp4",
+      "bytes": 112303,
+      "sha256": "609989be5cea3ecb672521a36baaddd75705e02426b58b5c72fd05fd9fcbe0c1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-jump-start.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-jump-start.mp4",
+      "bytes": 300733,
+      "sha256": "905660949de1d50568c857e74b45d9608cc65d3e5ddbc785feb9b1fd0b9e78cb",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 40,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-jump-start.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.05555,
+      0.81461,
+      0.02633
+    ],
+    "height": 2.24721,
+    "floor": -0.13472,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Jump · Start (ual-jump-start) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-jump-start",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-husky-attack",
+  "label": {
+    "en": "Husky · Attack",
+    "fr": "Husky · Attaquer",
+    "es": "Husky · Atacar",
+    "de": "Husky · Angriff",
+    "it": "Husky · Attacco",
+    "pt": "Husky · Ataque",
+    "nl": "Husky · Aanval",
+    "pl": "Husky · Atak",
+    "ru": "Хаски · Атака",
+    "tr": "Husky · Saldırı",
+    "ja": "ハスキー · 攻撃",
+    "ko": "허스키 · 공격",
+    "zh": "哈士奇 · 攻击"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack",
+  "license": "CC0-1.0",
+  "rig": "wild-husky",
+  "rigHash": "e19266f3f9cc1c76",
+  "species": "husky",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.166667,
+  "channels": 31,
+  "moving": 28,
+  "joints": 49,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 1.138126,
+    "translation": 0.000128,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 48.5,
+  "keys": 815,
+  "fingerprint": "bdd36a421eba417109f9203d6e1523644afefcf52246b6b6742e9781b8b7a69f",
+  "files": {
+    "motion": {
+      "path": "clips/wild-husky-attack.glb",
+      "bytes": 35100,
+      "sha256": "0a742f44f705c71dfe561fae8c8367f3bc47fbdbd137dd9e0fa2f28a8ab6cd93",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-husky-attack.glb"
+    },
+    "model": {
+      "path": "models/wild-husky-attack.glb",
+      "bytes": 242716,
+      "sha256": "1a3db0b8f596f5eb606232ad96fd8638294f62e8671dc8f18db34e29281d1ac8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-husky-attack.glb"
+    },
+    "poster": {
+      "path": "posters/wild-husky-attack.webp",
+      "bytes": 9350,
+      "sha256": "8bba5e6d2b30896bd750a6874ecb6c2c381f48f41a49a7d6ace56b95237c5a87",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-husky-attack.webp"
+    },
+    "preview": {
+      "path": "previews/wild-husky-attack.mp4",
+      "bytes": 107141,
+      "sha256": "debe356f65981b3746f0f48d53715c2a18414eccc5d2a172ed3e73bb0d430038",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-husky-attack.mp4"
+    }
+  },
+  "previewRig": "wild-husky",
+  "display": {
+    "center": [
+      -0.03476,
+      1.49417,
+      0.51088
+    ],
+    "height": 5.2687,
+    "floor": -0.05437,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Husky · Attack (wild-husky-attack) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-husky-attack",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

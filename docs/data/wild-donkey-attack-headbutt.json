@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-attack-headbutt",
+  "label": {
+    "en": "Donkey · Headbutt",
+    "fr": "Âne · Coup de tête",
+    "es": "Burro · Cabezazo",
+    "de": "Esel · Kopfstoß",
+    "it": "Asino · Testata",
+    "pt": "Burro · Cabeçada",
+    "nl": "Ezel · Kopstoot",
+    "pl": "Osioł · Uderzenie głową",
+    "ru": "Осёл · Удар головой",
+    "tr": "Eşek · Kafa vuruşu",
+    "ja": "ロバ · 頭突き",
+    "ko": "당나귀 · 박치기",
+    "zh": "驴 · 头撞"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Headbutt",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.583333,
+  "channels": 39,
+  "moving": 39,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 13,
+    "rotationDegrees": 11.171112,
+    "translation": 0.0008,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 78.6,
+  "keys": 1521,
+  "fingerprint": "bf46db8b792bd546aaacf33d3419540359b4f763c72adff01c6f0b188d5b97d4",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-attack-headbutt.glb",
+      "bytes": 47008,
+      "sha256": "5350830aa40f8beafc43b3047ba57a6a2ab7b868437cfbf83432e9309f50eb2a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-attack-headbutt.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-attack-headbutt.glb",
+      "bytes": 265268,
+      "sha256": "8a7f59a0d91e7bb1fa6c9b743fbcca48c28383c0d52bd1933f2e02ac1233b414",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-attack-headbutt.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-attack-headbutt.webp",
+      "bytes": 8194,
+      "sha256": "d3f5660cd0e960050806c292d398555685811cb767067513953cf717171eb741",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-attack-headbutt.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-attack-headbutt.mp4",
+      "bytes": 121655,
+      "sha256": "545ad59ca51c9097070bf52e7dc67cf49f613cc2663f8c502f993f1bc8a4eaaf",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 38,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-attack-headbutt.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      0.17717,
+      1.84349,
+      -0.12966
+    ],
+    "height": 7.13459,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Headbutt (wild-donkey-attack-headbutt) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-attack-headbutt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

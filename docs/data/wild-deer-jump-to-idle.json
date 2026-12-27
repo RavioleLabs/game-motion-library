@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-jump-to-idle",
+  "label": {
+    "en": "Deer · Jump → Idle",
+    "fr": "Biche · Sauter → Repos",
+    "es": "Cierva · Saltar → Reposo",
+    "de": "Hirschkuh · Springen → Ruhe",
+    "it": "Cerva · Saltare → Riposo",
+    "pt": "Corça · Pular → Repouso",
+    "nl": "Hinde · Springen → Rust",
+    "pl": "Łania · Skok → Spoczynek",
+    "ru": "Лань · Прыжок → Покой",
+    "tr": "Dişi geyik · Zıplama → Bekleme",
+    "ja": "雌鹿 · ジャンプ → 待機",
+    "ko": "암사슴 · 점프 → 대기",
+    "zh": "母鹿 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_toIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.5,
+  "channels": 41,
+  "moving": 41,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 33,
+    "rotationDegrees": 97.457556,
+    "translation": 0.012955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 57,
+  "keys": 1517,
+  "fingerprint": "780136c8bc12961de482a16b1f9119847301afb9e62b7678afc5826c1452d661",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-jump-to-idle.glb",
+      "bytes": 45508,
+      "sha256": "f3f8e61e387bd4251bcd79b3152f75d578c88bc739969c5f599adf614e0f0107",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-jump-to-idle.glb",
+      "bytes": 343596,
+      "sha256": "80828598bfc63820b3a07a69dc6c259a4828cce5ce06a1a7cd2a6e7021c31648",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-jump-to-idle.webp",
+      "bytes": 10188,
+      "sha256": "18301da503b7ed1943c2cb02ba9c49580dae6bc64a56b3eb6781a7ad3c78fdb0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-jump-to-idle.mp4",
+      "bytes": 146292,
+      "sha256": "30d25fb4373d9179786f7a240b4fb384c6830295777bf66162c9bb7d71526a92",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 36,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      0.03836,
+      2.54294,
+      0.37196
+    ],
+    "height": 6.78189,
+    "floor": -0.10352,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Jump → Idle (wild-deer-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-idle-2-head-low",
+  "label": {
+    "en": "Wolf · Idle · 2 · Head lowered",
+    "fr": "Loup · Repos · 2 · Tête baissée",
+    "es": "Lobo · Reposo · 2 · Cabeza baja",
+    "de": "Wolf · Ruhe · 2 · Kopf gesenkt",
+    "it": "Lupo · Riposo · 2 · Testa bassa",
+    "pt": "Lobo · Repouso · 2 · Cabeça baixa",
+    "nl": "Wolf · Rust · 2 · Kop omlaag",
+    "pl": "Wilk · Spoczynek · 2 · Głowa w dół",
+    "ru": "Волк · Покой · 2 · Голова опущена",
+    "tr": "Kurt · Bekleme · 2 · Baş aşağı",
+    "ja": "オオカミ · 待機 · 2 · 頭を下げる",
+    "ko": "늑대 · 대기 · 2 · 머리 숙임",
+    "zh": "狼 · 待机 · 2 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2_HeadLow",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 4,
+  "channels": 27,
+  "moving": 26,
+  "joints": 51,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.7,
+  "keys": 2523,
+  "fingerprint": "1f8ee4f9a93c4619e469648208c97e8540a72a86a6cb3789e611fbb720a0cde3",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-idle-2-head-low.glb",
+      "bytes": 62192,
+      "sha256": "e7c93b2b1f7c0ac505f5442bc477fb1d5ef854a6e23f0b1c9e04cc60ecf3fb39",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-idle-2-head-low.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-idle-2-head-low.glb",
+      "bytes": 273628,
+      "sha256": "65a50b9603eb8ea251e59594cd4b34df759102b8169368b170a0e2b87214206d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-idle-2-head-low.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-idle-2-head-low.webp",
+      "bytes": 9398,
+      "sha256": "88a950f4a9b07b2415375a8039bf3716e1141d3f824444e3fa933080db72eb49",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-idle-2-head-low.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-idle-2-head-low.mp4",
+      "bytes": 103378,
+      "sha256": "34ba2c7dc92d8d2c8d0e52788ae5cb37dd68801e581cd323eab2993bace7f052",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 96,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-idle-2-head-low.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.13728,
+      1.19825,
+      0.08152
+    ],
+    "height": 5.36403,
+    "floor": -0.0102,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Idle · 2 · Head lowered (wild-wolf-idle-2-head-low) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-idle-2-head-low",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

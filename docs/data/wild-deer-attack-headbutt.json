@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-attack-headbutt",
+  "label": {
+    "en": "Deer · Headbutt",
+    "fr": "Biche · Coup de tête",
+    "es": "Cierva · Cabezazo",
+    "de": "Hirschkuh · Kopfstoß",
+    "it": "Cerva · Testata",
+    "pt": "Corça · Cabeçada",
+    "nl": "Hinde · Kopstoot",
+    "pl": "Łania · Uderzenie głową",
+    "ru": "Лань · Удар головой",
+    "tr": "Dişi geyik · Kafa vuruşu",
+    "ja": "雌鹿 · 頭突き",
+    "ko": "암사슴 · 박치기",
+    "zh": "母鹿 · 头撞"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Headbutt",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.791667,
+  "channels": 22,
+  "moving": 22,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.162409,
+    "translation": 0.000008,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 36.8,
+  "keys": 440,
+  "fingerprint": "718ba966a7dce3383017328931933d7059cfcb41682be4398c14bb2423c6a13f",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-attack-headbutt.glb",
+      "bytes": 25468,
+      "sha256": "264e2869cff9403593b6daff19a52a7947236113c01f1c6a6ad6500cd430595f",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-attack-headbutt.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-attack-headbutt.glb",
+      "bytes": 323532,
+      "sha256": "3cded2c938561f5e7fe06bf2b53cb90257e486b6c753b5c0d4749dd4dfbfe22d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-attack-headbutt.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-attack-headbutt.webp",
+      "bytes": 12686,
+      "sha256": "0924d4078b3766dd4f3581b94a3a91c386bca1a1722c9a3eaead07d11441641c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-attack-headbutt.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-attack-headbutt.mp4",
+      "bytes": 76151,
+      "sha256": "2cd0ffad9bea4c8f881f3c53b384c0e57e764908559dd739ecdbdffdaf6cfb8e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-attack-headbutt.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      0.02124,
+      2.04904,
+      0.67856
+    ],
+    "height": 5.33981,
+    "floor": -0.01311,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Headbutt (wild-deer-attack-headbutt) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-attack-headbutt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

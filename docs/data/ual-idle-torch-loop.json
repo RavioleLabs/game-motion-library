@@ -1,0 +1,97 @@
+{
+  "id": "ual-idle-torch-loop",
+  "label": {
+    "en": "Idle · Torch",
+    "fr": "Repos · Torche",
+    "es": "Reposo · Antorcha",
+    "de": "Ruhe · Fackel",
+    "it": "Riposo · Torcia",
+    "pt": "Repouso · Tocha",
+    "nl": "Rust · Fakkel",
+    "pl": "Spoczynek · Pochodnia",
+    "ru": "Покой · Факел",
+    "tr": "Bekleme · Meşale",
+    "ja": "待機 · 松明",
+    "ko": "대기 · 횃불",
+    "zh": "待机 · 火把"
+  },
+  "category": "daily",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Idle_Torch_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.266667,
+  "channels": 50,
+  "moving": 19,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.9,
+  "keys": 1342,
+  "fingerprint": "f1f47ad6900b841f9adcae507e19ed74286a748b4f92cf94a677d251ae47e4d0",
+  "files": {
+    "motion": {
+      "path": "clips/ual-idle-torch-loop.glb",
+      "bytes": 47428,
+      "sha256": "eb70a98e507cf1110996c1cfbe87fb27db49b6ca6cc388088e0d6a263338b600",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-idle-torch-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-idle-torch-loop.glb",
+      "bytes": 1263684,
+      "sha256": "81c7262d157cb5db7b7be9043f92b7dc6a70bef29ae9ffe66436c69aa699de54",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-idle-torch-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-idle-torch-loop.webp",
+      "bytes": 8570,
+      "sha256": "0c3f6a6b3e4d67d287d264d67be522795481ac4b36ad2e8782bc87b85c12594a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-idle-torch-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-idle-torch-loop.mp4",
+      "bytes": 49461,
+      "sha256": "a19ac5b79bfa4f6441f6cd3871dc348a68c0f7dcc13b3c59b65ce35836637b90",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 30,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-idle-torch-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.08216,
+      0.87237,
+      0.09522
+    ],
+    "height": 2.1233,
+    "floor": -0.00285,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Idle · Torch (ual-idle-torch-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-idle-torch-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

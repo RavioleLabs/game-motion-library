@@ -1,0 +1,97 @@
+{
+  "id": "kay-dodge-right",
+  "label": {
+    "en": "Dodge · Right",
+    "fr": "Esquiver · Droite",
+    "es": "Esquivar · Derecha",
+    "de": "Ausweichen · Rechts",
+    "it": "Schivare · Destra",
+    "pt": "Esquivar · Direita",
+    "nl": "Ontwijken · Rechts",
+    "pl": "Unik · Prawo",
+    "ru": "Уклонение · Вправо",
+    "tr": "Kaçınma · Sağ",
+    "ja": "回避 · 右",
+    "ko": "회피 · 오른쪽",
+    "zh": "闪避 · 右"
+  },
+  "category": "agility",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Dodge_Right",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.375,
+  "channels": 26,
+  "moving": 23,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 20,
+    "rotationDegrees": 63.802434,
+    "translation": 0.495312,
+    "scale": 0.000002
+  },
+  "maxRotationStepDegrees": 40.8,
+  "keys": 217,
+  "fingerprint": "ad1656b7cce8bdf6019c2c34434977b1335cffcae74f546e0842ca6fe57446e3",
+  "files": {
+    "motion": {
+      "path": "clips/kay-dodge-right.glb",
+      "bytes": 14528,
+      "sha256": "cc943d2edeb17d1efd8ad59001f1a490dcaebbdcdb0cb69f43f6244b90abd8e4",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-dodge-right.glb"
+    },
+    "model": {
+      "path": "models/kay-dodge-right.glb",
+      "bytes": 1244728,
+      "sha256": "11c952fde245b5e8bc3dc8af06c64adad93cfbc5cf06c3335b1a2f9fc1b90916",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-dodge-right.glb"
+    },
+    "poster": {
+      "path": "posters/kay-dodge-right.webp",
+      "bytes": 9114,
+      "sha256": "3b8a16ce390d7d7e7f6a48b6672e0ea6095d4e942866e474ecb6ae7f96cf99f5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-dodge-right.webp"
+    },
+    "preview": {
+      "path": "previews/kay-dodge-right.mp4",
+      "bytes": 37674,
+      "sha256": "502fcd98fafee9377d864a5ccbeb6c83492a49ea1929a0075feb2b4b321cae7a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 9,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-dodge-right.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.46382,
+      0.86354,
+      0.03124
+    ],
+    "height": 2.32341,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dodge · Right (kay-dodge-right) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-dodge-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-idle-hit-react-left",
+  "label": {
+    "en": "Horse · Hit reaction · Left",
+    "fr": "Cheval · Réaction à un choc · Gauche",
+    "es": "Caballo · Reacción al golpe · Izquierda",
+    "de": "Pferd · Trefferreaktion · Links",
+    "it": "Cavallo · Reazione al colpo · Sinistra",
+    "pt": "Cavalo · Reação ao golpe · Esquerda",
+    "nl": "Paard · Trefferreactie · Links",
+    "pl": "Koń · Reakcja na cios · Lewo",
+    "ru": "Лошадь · Реакция на удар · Влево",
+    "tr": "At · Darbe tepkisi · Sol",
+    "ja": "馬 · 被弾 · 左",
+    "ko": "말 · 피격 · 왼쪽",
+    "zh": "马 · 受击 · 左"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Left",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 28,
+  "moving": 27,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000013,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 12.6,
+  "keys": 460,
+  "fingerprint": "ec960ed387213682a840d6a6dfe6ea90f593d833b17f4e2976bf15c1c7facb90",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-idle-hit-react-left.glb",
+      "bytes": 28804,
+      "sha256": "df6aaaa79350befa48791f3b2b702fd64498a0947bb32a316ba67e53122a9783",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-idle-hit-react-left.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-idle-hit-react-left.glb",
+      "bytes": 265272,
+      "sha256": "8ee2ccac338179cc150965e70c7dfc3501a5a5fd5660d666fb9669a7db4a5b69",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-idle-hit-react-left.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-idle-hit-react-left.webp",
+      "bytes": 12678,
+      "sha256": "7657f2b57d1078bf9849a16f78217dce540b31a0ed4399e7248af098d81bcec7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-idle-hit-react-left.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-idle-hit-react-left.mp4",
+      "bytes": 67072,
+      "sha256": "eda8c988e6a62845c88365d6c89bcdde9187fe061200b13567b332ad4e180e51",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-idle-hit-react-left.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      0.34962,
+      2.31956,
+      0.44266
+    ],
+    "height": 6.50304,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Hit reaction · Left (wild-horse-idle-hit-react-left) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-idle-hit-react-left",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

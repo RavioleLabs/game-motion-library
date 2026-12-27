@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-jump-to-idle",
+  "label": {
+    "en": "Donkey · Jump → Idle",
+    "fr": "Âne · Sauter → Repos",
+    "es": "Burro · Saltar → Reposo",
+    "de": "Esel · Springen → Ruhe",
+    "it": "Asino · Saltare → Riposo",
+    "pt": "Burro · Pular → Repouso",
+    "nl": "Ezel · Springen → Rust",
+    "pl": "Osioł · Skok → Spoczynek",
+    "ru": "Осёл · Прыжок → Покой",
+    "tr": "Eşek · Zıplama → Bekleme",
+    "ja": "ロバ · ジャンプ → 待機",
+    "ko": "당나귀 · 점프 → 대기",
+    "zh": "驴 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_toIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.5,
+  "channels": 45,
+  "moving": 45,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 37,
+    "rotationDegrees": 97.457556,
+    "translation": 0.012955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 59.2,
+  "keys": 1665,
+  "fingerprint": "2c411aa624c02ad013745941223174c21641894f825f09f212301aefcac0a511",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-jump-to-idle.glb",
+      "bytes": 50064,
+      "sha256": "8a490793b70ec6a66971616d49f021d828137a4bb9b3c8359a876558a7609f37",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-jump-to-idle.glb",
+      "bytes": 268332,
+      "sha256": "fafca8bd1fa7b5ca7a461148f47349a24777356924e5692eacd7e63874a7f75e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-jump-to-idle.webp",
+      "bytes": 8776,
+      "sha256": "236e5a377fbaf89ffa48a770f65aea02483eae5823002641ae43059ca0c9c832",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-jump-to-idle.mp4",
+      "bytes": 151446,
+      "sha256": "647d40551fe403a0c0dd59c1584a73eb08cd0392005c11da369c9e0c0161233a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 36,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      0.04467,
+      2.38926,
+      0.28581
+    ],
+    "height": 6.6415,
+    "floor": -0.08051,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Jump → Idle (wild-donkey-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

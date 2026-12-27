@@ -1,0 +1,108 @@
+{
+  "id": "studio-run",
+  "label": {
+    "en": "Run",
+    "fr": "Courir",
+    "es": "Correr",
+    "de": "Laufen",
+    "it": "Correre",
+    "pt": "Correr",
+    "nl": "Rennen",
+    "pl": "Bieg",
+    "ru": "Бег",
+    "tr": "Koşma",
+    "ja": "走る",
+    "ko": "달리기",
+    "zh": "跑步"
+  },
+  "category": "locomotion",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Courir",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 0.733333,
+  "channels": 42,
+  "moving": 20,
+  "joints": 52,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.5,
+  "keys": 482,
+  "fingerprint": "31b55cf537390537ab515db40f3d71cc40247d03437dc29cc84584f9f550f351",
+  "files": {
+    "motion": {
+      "path": "clips/studio-run.glb",
+      "bytes": 27268,
+      "sha256": "ec195c47fbec22d3a6b7c7b86919be5d64b969fcdb708d6ed80e28f3fb68e2da",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-run.glb"
+    },
+    "model": {
+      "path": "models/studio-run.glb",
+      "bytes": 1246316,
+      "sha256": "20d880e561dde70de7f803a1b23ea6cd85f4eebd35a599156f378e6552ddd256",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-run.glb"
+    },
+    "poster": {
+      "path": "posters/studio-run.webp",
+      "bytes": 10336,
+      "sha256": "a776ec943059974184e013ee31021326a7fbfd240a03434af58b5081ec179685",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-run.webp"
+    },
+    "preview": {
+      "path": "previews/studio-run.mp4",
+      "bytes": 79789,
+      "sha256": "5fcfa5ee11879dd351314af0425dbdda7e164ed48114143070813ea22a60707f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 18,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-run.mp4"
+    },
+    "hd": {
+      "path": "samples/studio-run.mp4",
+      "bytes": 214022,
+      "sha256": "355e8ee9cd6c7659eac3ab02df774a6b8b9c7dc91cc0fd498b5bd1d3d63fa2bf",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 22,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/studio-run.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04565,
+      0.84139,
+      0.03124
+    ],
+    "height": 2.0815,
+    "floor": -0.00174,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Run (studio-run) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-run",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

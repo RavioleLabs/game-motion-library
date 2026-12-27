@@ -1,0 +1,97 @@
+{
+  "id": "ual-slide-loop",
+  "label": {
+    "en": "Slide",
+    "fr": "Glissade",
+    "es": "Deslizarse",
+    "de": "Rutschen",
+    "it": "Scivolata",
+    "pt": "Deslizar",
+    "nl": "Glijden",
+    "pl": "Ślizg",
+    "ru": "Скольжение",
+    "tr": "Kayma",
+    "ja": "スライディング",
+    "ko": "슬라이딩",
+    "zh": "滑行"
+  },
+  "category": "agility",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Slide_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.04,
+  "duration": 2,
+  "channels": 51,
+  "moving": 33,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 9.3,
+  "keys": 2031,
+  "fingerprint": "0549a3e6ad5a40b7677e884f7c335e7de3669289faa443cfe79a7c99a1ffde3a",
+  "files": {
+    "motion": {
+      "path": "clips/ual-slide-loop.glb",
+      "bytes": 58616,
+      "sha256": "6bfa16e601016ee27559d82f2b3fb49fd119587494e0e74607efc5e3fd13c997",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-slide-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-slide-loop.glb",
+      "bytes": 1274896,
+      "sha256": "98340d8ca9e152907e88a23d406cb5254760658dcdbe0eea5daa04ae21b7e725",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-slide-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-slide-loop.webp",
+      "bytes": 11322,
+      "sha256": "c7944d030f9a1e013dc380bf44914af90f86bd26ca89e6a3214409e2ecee45e6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-slide-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-slide-loop.mp4",
+      "bytes": 131406,
+      "sha256": "5640ab7ea9704d2596c43914e3d46aacfcf080c62605c1b5dbd604843bda02e4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-slide-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.0849,
+      0.35211,
+      0.19021
+    ],
+    "height": 1.73808,
+    "floor": -0.04736,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Slide (ual-slide-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-slide-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

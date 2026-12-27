@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-idle",
+  "label": {
+    "en": "White horse · Idle",
+    "fr": "Cheval blanc · Repos",
+    "es": "Caballo blanco · Reposo",
+    "de": "Weißes Pferd · Ruhe",
+    "it": "Cavallo bianco · Riposo",
+    "pt": "Cavalo branco · Repouso",
+    "nl": "Wit paard · Rust",
+    "pl": "Biały koń · Spoczynek",
+    "ru": "Белая лошадь · Покой",
+    "tr": "Beyaz at · Bekleme",
+    "ja": "白馬 · 待機",
+    "ko": "백마 · 대기",
+    "zh": "白马 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 27,
+  "moving": 27,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 24.3,
+  "keys": 2187,
+  "fingerprint": "e11ae8d490b448cff9b765328243688d2d37c5fa97cd21f90d73b888271fcc8a",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-idle.glb",
+      "bytes": 55480,
+      "sha256": "c62b435268140ff1947d08fda7a959f158d620c8a9d1bb06a479358994175311",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-idle.glb",
+      "bytes": 290836,
+      "sha256": "575a2e5cdbdfd585f82e7c266c600f7223828f7112a653ba9625c3a3073e86ce",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-idle.webp",
+      "bytes": 8694,
+      "sha256": "11fe9b0b5ee678537541846f486389343d5c2fe129ed96c496926e088f7477e8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-idle.mp4",
+      "bytes": 80349,
+      "sha256": "14662989502e16734225e29d1c2a229346d222a7d989091499166e6d6c8d418c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-idle.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      -0.10054,
+      2.18716,
+      0.30565
+    ],
+    "height": 6.52758,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Idle (wild-white-horse-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

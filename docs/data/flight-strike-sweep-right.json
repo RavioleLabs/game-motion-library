@@ -1,0 +1,97 @@
+{
+  "id": "flight-strike-sweep-right",
+  "label": {
+    "en": "Attack · Wide sweep · Right",
+    "fr": "Attaquer · Balayage large · Droite",
+    "es": "Atacar · Barrido amplio · Derecha",
+    "de": "Angriff · Weiter Schwung · Rechts",
+    "it": "Attacco · Spazzata ampia · Destra",
+    "pt": "Ataque · Varredura ampla · Direita",
+    "nl": "Aanval · Brede zwaai · Rechts",
+    "pl": "Atak · Szeroki zamach · Prawo",
+    "ru": "Атака · Широкий взмах · Вправо",
+    "tr": "Saldırı · Geniş savurma · Sağ",
+    "ja": "攻撃 · 薙ぎ払い · 右",
+    "ko": "공격 · 크게 휘두르기 · 오른쪽",
+    "zh": "攻击 · 横扫 · 右"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "strike-sweep-right",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 0.88,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 11.675554,
+    "translation": 0.056955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 22.9,
+  "keys": 688,
+  "fingerprint": "c4b9c0e26cb150623df4af41b6bc5fbd1fcd467d9ed013710bf7dd58db6a76d2",
+  "files": {
+    "motion": {
+      "path": "clips/flight-strike-sweep-right.glb",
+      "bytes": 15772,
+      "sha256": "e00732dfa9543110fc3f8de23c015796bcc1b0f51e9db6c3b80192eb5cf55a19",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-strike-sweep-right.glb"
+    },
+    "model": {
+      "path": "models/flight-strike-sweep-right.glb",
+      "bytes": 1249324,
+      "sha256": "69f1f2e43b825d49667fd653ea81bee432ad8fb2954caa203f885cbe7012c2d9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-strike-sweep-right.glb"
+    },
+    "poster": {
+      "path": "posters/flight-strike-sweep-right.webp",
+      "bytes": 8002,
+      "sha256": "beeeaaa6b807e9adfdbfe952a5c4baeee16d043ef939b68313435a59047d5adb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-strike-sweep-right.webp"
+    },
+    "preview": {
+      "path": "previews/flight-strike-sweep-right.mp4",
+      "bytes": 102474,
+      "sha256": "bacb4ad9edef97d69f25ffe6dfe079bf72d030d365f53a91ca1297c265c2a98b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 21,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-strike-sweep-right.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.14155,
+      0.86719,
+      0.12054
+    ],
+    "height": 2.27111,
+    "floor": -0.11202,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Attack · Wide sweep · Right (flight-strike-sweep-right) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-strike-sweep-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

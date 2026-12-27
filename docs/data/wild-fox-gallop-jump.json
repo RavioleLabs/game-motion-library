@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-gallop-jump",
+  "label": {
+    "en": "Fox · Gallop · Jump",
+    "fr": "Renard · Galoper · Sauter",
+    "es": "Zorro · Galopar · Saltar",
+    "de": "Fuchs · Galopp · Springen",
+    "it": "Volpe · Galoppo · Saltare",
+    "pt": "Raposa · Galope · Pular",
+    "nl": "Vos · Galop · Springen",
+    "pl": "Lis · Galop · Skok",
+    "ru": "Лиса · Галоп · Прыжок",
+    "tr": "Tilki · Dörtnala · Zıplama",
+    "ja": "キツネ · ギャロップ · ジャンプ",
+    "ko": "여우 · 전력 질주 · 점프",
+    "zh": "狐狸 · 疾驰 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop_Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.916667,
+  "channels": 49,
+  "moving": 45,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 14,
+    "rotationDegrees": 8.50541,
+    "translation": 0.001863,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 72.5,
+  "keys": 1039,
+  "fingerprint": "6effaf66491adf5e3253d80afd860c29c92939d3a97fcf82d4e9b051497f1258",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-gallop-jump.glb",
+      "bytes": 42624,
+      "sha256": "17c068c9d92402dc301746c5680bb0357140acffe9b161e706712c130b07a349",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-gallop-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-gallop-jump.glb",
+      "bytes": 242876,
+      "sha256": "db4892cd3f5040663aa8ada33601a528d5df854bd70c5c3b1a7d366deceb4263",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-gallop-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-gallop-jump.webp",
+      "bytes": 9098,
+      "sha256": "6a9166fe9ac05b3124b8aa7101b4854cb842b063bd7069dc162e5fc14635ba4b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-gallop-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-gallop-jump.mp4",
+      "bytes": 100414,
+      "sha256": "38ba2364f71f16da38263aade52b683ce6c1cb8a53922013fc0c3168ed972025",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 22,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-gallop-jump.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.1056,
+      2.02246,
+      0.02019
+    ],
+    "height": 5.9567,
+    "floor": -0.11103,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Gallop · Jump (wild-fox-gallop-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-gallop-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

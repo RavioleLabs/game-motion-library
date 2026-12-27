@@ -1,0 +1,97 @@
+{
+  "id": "strike-maul-side",
+  "label": {
+    "en": "Maul · Side",
+    "fr": "Masse · Latéral",
+    "es": "Maza · Lateral",
+    "de": "Vorschlaghammer · Seitlich",
+    "it": "Mazza · Laterale",
+    "pt": "Marreta · Lateral",
+    "nl": "Voorhamer · Zijwaarts",
+    "pl": "Młot · Boczny",
+    "ru": "Кувалда · Сбоку",
+    "tr": "Balyoz · Yana",
+    "ja": "大槌 · 横",
+    "ko": "대형 망치 · 측면",
+    "zh": "大锤 · 侧向"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "maul-side",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.92,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 63.502686,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 28.4,
+  "keys": 896,
+  "fingerprint": "628f696a9a18505a31391b4e841c64f8a268ed3fbfeff7eaa91333ff6ac4e782",
+  "files": {
+    "motion": {
+      "path": "clips/strike-maul-side.glb",
+      "bytes": 19056,
+      "sha256": "83cf7d79324de3e4c7a0d2e17339d87f1bc09ae7fb113d722b32a4baea815fbc",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-maul-side.glb"
+    },
+    "model": {
+      "path": "models/strike-maul-side.glb",
+      "bytes": 1249912,
+      "sha256": "895127181361717a6d59d643b13eb9d1760a78b5a71ef85d05d2035023e4a96f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-maul-side.glb"
+    },
+    "poster": {
+      "path": "posters/strike-maul-side.webp",
+      "bytes": 8624,
+      "sha256": "8ac76df41be94444d1925a4cd6327913a19105221e0d894ea0f5baa9685e6ab6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-maul-side.webp"
+    },
+    "preview": {
+      "path": "previews/strike-maul-side.mp4",
+      "bytes": 75371,
+      "sha256": "dede423d53ff5792e0e5505408ff1ddc0156270031556b38866f2109107195ec",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 22,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-maul-side.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02308,
+      0.87139,
+      0.11421
+    ],
+    "height": 2.10468,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Maul · Side (strike-maul-side) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-maul-side",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

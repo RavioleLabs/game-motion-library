@@ -1,0 +1,97 @@
+{
+  "id": "dance-facepalm",
+  "label": {
+    "en": "Facepalm",
+    "fr": "Main sur le visage",
+    "es": "Mano en la cara",
+    "de": "Hand vors Gesicht",
+    "it": "Mano sul viso",
+    "pt": "Mão no rosto",
+    "nl": "Hand voor gezicht",
+    "pl": "Dłoń na twarzy",
+    "ru": "Рука на лице",
+    "tr": "Elini yüzüne kapatma",
+    "ja": "顔を手で覆う",
+    "ko": "얼굴 감싸기",
+    "zh": "捂脸"
+  },
+  "category": "dance",
+  "collection": "dance",
+  "author": "RavioleLabs",
+  "sourceTitle": "Dance",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "facepalm",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 1.7,
+  "channels": 14,
+  "moving": 14,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 14,
+    "rotationDegrees": 100.525226,
+    "translation": 0.02,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 11.2,
+  "keys": 1162,
+  "fingerprint": "5a42c728f7335588b128dd2cd2e43f73c3e7fd068c1b10f691acc644f5381c3c",
+  "files": {
+    "motion": {
+      "path": "clips/dance-facepalm.glb",
+      "bytes": 22896,
+      "sha256": "98d82e68ae38fc479c2c0f2d56a49597b3446ff7d8ecc59754eabd12f7ea4c7d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/dance-facepalm.glb"
+    },
+    "model": {
+      "path": "models/dance-facepalm.glb",
+      "bytes": 1255032,
+      "sha256": "5b39988031af727d4b79ea8a9d44f63a6b0c8db654fbfe13b55a9bf86ce596fc",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/dance-facepalm.glb"
+    },
+    "poster": {
+      "path": "posters/dance-facepalm.webp",
+      "bytes": 9950,
+      "sha256": "3e94d857202e7dc170632f5ea770699fdac3a9c27d9f4aa34198e42540abcd4a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/dance-facepalm.webp"
+    },
+    "preview": {
+      "path": "previews/dance-facepalm.mp4",
+      "bytes": 52078,
+      "sha256": "70eb91ff50d7fc5ee1048a24ff8d12a3cca702a84d03b8c036c63642f3dfa5b9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 41,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-facepalm.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.06237,
+      0.89769,
+      0.03253
+    ],
+    "height": 2.14741,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Facepalm (dance-facepalm) · RavioleLabs, Dance, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=dance-facepalm",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

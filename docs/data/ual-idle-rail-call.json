@@ -1,0 +1,97 @@
+{
+  "id": "ual-idle-rail-call",
+  "label": {
+    "en": "Lean on railing · Call out",
+    "fr": "Accoudé à la rambarde · Appeler",
+    "es": "Apoyado en baranda · Llamar",
+    "de": "Am Geländer lehnen · Rufen",
+    "it": "Appoggiarsi alla ringhiera · Chiamare",
+    "pt": "Apoiar no corrimão · Chamar",
+    "nl": "Tegen reling leunen · Roepen",
+    "pl": "Oparcie o barierkę · Wołanie",
+    "ru": "На перилах · Позвать",
+    "tr": "Korkuluğa yaslanma · Seslenme",
+    "ja": "手すりにもたれる · 呼びかけ",
+    "ko": "난간에 기대기 · 부르기",
+    "zh": "倚靠栏杆 · 呼喊"
+  },
+  "category": "social",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Idle_Rail_Call",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.5,
+  "channels": 51,
+  "moving": 29,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.859507,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 9.9,
+  "keys": 3276,
+  "fingerprint": "aec622c1a8418b87f30aa89cbc653cfa24d910635f42be085694513eb35d2561",
+  "files": {
+    "motion": {
+      "path": "clips/ual-idle-rail-call.glb",
+      "bytes": 78620,
+      "sha256": "d32c97ebc715819f294b44a4da468e99f6d90d5d0755b97375dd06d437d947d2",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-idle-rail-call.glb"
+    },
+    "model": {
+      "path": "models/ual-idle-rail-call.glb",
+      "bytes": 1294888,
+      "sha256": "544acaaf973abc30fd0705fd08dd9242c8d67eaf1b8cbbfca5c03d823faa1a3c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-idle-rail-call.glb"
+    },
+    "poster": {
+      "path": "posters/ual-idle-rail-call.webp",
+      "bytes": 10276,
+      "sha256": "c3532bb0526f1a8115ef6089dd3490d3b64fbce07de96273df0262eb5fad07ee",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-idle-rail-call.webp"
+    },
+    "preview": {
+      "path": "previews/ual-idle-rail-call.mp4",
+      "bytes": 96662,
+      "sha256": "955d7751caba1331ea393f110d4e577fab594e06d9a00faa28ea570a4058d6f3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-idle-rail-call.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.10908,
+      0.7824,
+      -0.08689
+    ],
+    "height": 1.91928,
+    "floor": -0.01487,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Lean on railing · Call out (ual-idle-rail-call) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-idle-rail-call",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

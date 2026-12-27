@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-walk",
+  "label": {
+    "en": "Alpaca · Walk",
+    "fr": "Alpaga · Marcher",
+    "es": "Alpaca · Caminar",
+    "de": "Alpaka · Gehen",
+    "it": "Alpaca · Camminare",
+    "pt": "Alpaca · Caminhar",
+    "nl": "Alpaca · Lopen",
+    "pl": "Alpaka · Chód",
+    "ru": "Альпака · Ходьба",
+    "tr": "Alpaka · Yürüme",
+    "ja": "アルパカ · 歩く",
+    "ko": "알파카 · 걷기",
+    "zh": "羊驼 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.458333,
+  "channels": 34,
+  "moving": 33,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 39.8,
+  "keys": 1189,
+  "fingerprint": "7b61e939948acbf95e3bec3ad0d02de353f2b266c36b1d0982cb7fcd75b8f1b9",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-walk.glb",
+      "bytes": 39600,
+      "sha256": "da0ee32818c7d7b64373fa9519a6d43d7f42e037f043db2032df0a0c09c0609b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-walk.glb",
+      "bytes": 262240,
+      "sha256": "7f9ef541a93c40e00b715e1277fcb0fc2e48a6d506ec6aa6545b97faeaef6491",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-walk.webp",
+      "bytes": 10768,
+      "sha256": "115b1192a968381f1a6d0b916a80f1c0e39d0df3e5c2a3ef4de5e463372d3f3f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-walk.mp4",
+      "bytes": 128441,
+      "sha256": "57d0b3e033b597f48ac8ad438cc4dac81b1279b0afc1ecc7b7c365f3ee401f55",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 35,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-walk.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      -0.09332,
+      2.46192,
+      0.07802
+    ],
+    "height": 6.24539,
+    "floor": -0.02236,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Walk (wild-alpaca-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

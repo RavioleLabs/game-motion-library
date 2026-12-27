@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-jump-to-idle",
+  "label": {
+    "en": "Fox · Jump → Idle",
+    "fr": "Renard · Sauter → Repos",
+    "es": "Zorro · Saltar → Reposo",
+    "de": "Fuchs · Springen → Ruhe",
+    "it": "Volpe · Saltare → Riposo",
+    "pt": "Raposa · Pular → Repouso",
+    "nl": "Vos · Springen → Rust",
+    "pl": "Lis · Skok → Spoczynek",
+    "ru": "Лиса · Прыжок → Покой",
+    "tr": "Tilki · Zıplama → Bekleme",
+    "ja": "キツネ · ジャンプ → 待機",
+    "ko": "여우 · 점프 → 대기",
+    "zh": "狐狸 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_ToIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 49,
+  "moving": 49,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 32,
+    "rotationDegrees": 97.001152,
+    "translation": 0.009949,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 72.5,
+  "keys": 1617,
+  "fingerprint": "b3d655b69f1b7cd49ef5a325c6b4eb276af1006224647694d406fe7d84707fd2",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-jump-to-idle.glb",
+      "bytes": 51272,
+      "sha256": "9f6c4eb80f6de421c54a8629f7b39fc8c16922f8445b111b1c18b89238868de0",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-jump-to-idle.glb",
+      "bytes": 251512,
+      "sha256": "16ef993da7452a1ea0db3fc464b8a945f150fceb5a39bfecaf824e9418290669",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-jump-to-idle.webp",
+      "bytes": 10652,
+      "sha256": "9a89857955e83854f3d5d7769311d91fe33b9326998e78b63e437ae68c32b95d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-jump-to-idle.mp4",
+      "bytes": 135191,
+      "sha256": "970441c437c7b64c373c04d5e708791b72a6edc650bde634ab2538cb8188447a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.0998,
+      2.01569,
+      0.05293
+    ],
+    "height": 5.88456,
+    "floor": -0.06582,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Jump → Idle (wild-fox-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

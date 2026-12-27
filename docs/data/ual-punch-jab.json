@@ -1,0 +1,97 @@
+{
+  "id": "ual-punch-jab",
+  "label": {
+    "en": "Jab",
+    "fr": "Direct du bras avant",
+    "es": "Jab",
+    "de": "Führhand",
+    "it": "Jab",
+    "pt": "Jab",
+    "nl": "Jab",
+    "pl": "Lewy prosty",
+    "ru": "Джеб",
+    "tr": "Ön direkt",
+    "ja": "ジャブ",
+    "ko": "잽",
+    "zh": "刺拳"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Punch_Jab",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -0.89,
+  "duration": 0.866667,
+  "channels": 50,
+  "moving": 17,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 63.6,
+  "keys": 830,
+  "fingerprint": "eeb58854007cd2d0581d067ec183c2c275dad0fccf53223a099d6a669ae177fb",
+  "files": {
+    "motion": {
+      "path": "clips/ual-punch-jab.glb",
+      "bytes": 39180,
+      "sha256": "2a6f48b34ab4028dd3da5e57139b8ff7eaba4c2374d78e22140d55fa3cd15da9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-punch-jab.glb"
+    },
+    "model": {
+      "path": "models/ual-punch-jab.glb",
+      "bytes": 1255472,
+      "sha256": "67db6e89f08283dd8aa740d3f602bbcba39bc5d57d7bc9591e2df6c75b488c2c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-punch-jab.glb"
+    },
+    "poster": {
+      "path": "posters/ual-punch-jab.webp",
+      "bytes": 10830,
+      "sha256": "f33784a503d4d4b513e869f69476497bb3c7b7d9df8712d40efe31e022baeceb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-punch-jab.webp"
+    },
+    "preview": {
+      "path": "previews/ual-punch-jab.mp4",
+      "bytes": 64045,
+      "sha256": "d092b044b82a68871e9afb8cacfd663eff3bc1c6e2fb34017b0e811d8d6c747c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 21,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-punch-jab.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.05245,
+      0.84901,
+      0.24529
+    ],
+    "height": 2.00647,
+    "floor": -0.00288,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Jab (ual-punch-jab) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-punch-jab",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

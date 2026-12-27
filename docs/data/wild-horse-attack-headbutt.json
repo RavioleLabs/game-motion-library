@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-attack-headbutt",
+  "label": {
+    "en": "Horse · Headbutt",
+    "fr": "Cheval · Coup de tête",
+    "es": "Caballo · Cabezazo",
+    "de": "Pferd · Kopfstoß",
+    "it": "Cavallo · Testata",
+    "pt": "Cavalo · Cabeçada",
+    "nl": "Paard · Kopstoot",
+    "pl": "Koń · Uderzenie głową",
+    "ru": "Лошадь · Удар головой",
+    "tr": "At · Kafa vuruşu",
+    "ja": "馬 · 頭突き",
+    "ko": "말 · 박치기",
+    "zh": "马 · 头撞"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Headbutt",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 28,
+  "moving": 28,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.74339,
+    "translation": 0.000018,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 32.2,
+  "keys": 700,
+  "fingerprint": "5d6e5f99b56081c804c5a373286c4a812fa4f8968c173407cbeb0fff5f5f0b04",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-attack-headbutt.glb",
+      "bytes": 32176,
+      "sha256": "6a53670599e8ccd49f411eaa021830c795ac557705a7485fe1a8714828dcb668",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-attack-headbutt.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-attack-headbutt.glb",
+      "bytes": 268632,
+      "sha256": "06691d97180af277298ad8199b5a7fe806c383e4a7162593abf45bd24f8dc130",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-attack-headbutt.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-attack-headbutt.webp",
+      "bytes": 12898,
+      "sha256": "e992c95dcb4637ad348356d26628b85ed7f6c2b9ef232cfc0e213a10098f5229",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-attack-headbutt.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-attack-headbutt.mp4",
+      "bytes": 90004,
+      "sha256": "7ff6dbad66980fe3eea8a32e01418bc797958f76f9e823caa2d59a5f897cd02a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-attack-headbutt.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      0.13631,
+      2.27792,
+      0.63747
+    ],
+    "height": 6.67312,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Headbutt (wild-horse-attack-headbutt) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-attack-headbutt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "craft-forge",
+  "label": {
+    "en": "Forge",
+    "fr": "Forger",
+    "es": "Forjar",
+    "de": "Schmieden",
+    "it": "Forgiare",
+    "pt": "Forjar",
+    "nl": "Smeden",
+    "pl": "Kucie",
+    "ru": "Ковать",
+    "tr": "Demir dövme",
+    "ja": "鍛冶",
+    "ko": "단조하기",
+    "zh": "锻造"
+  },
+  "category": "work",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Forger",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.7,
+  "channels": 13,
+  "moving": 12,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.912794,
+    "translation": 0.000897,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 31.6,
+  "keys": 1345,
+  "fingerprint": "3a74febccf290d860b0398b16d76928213491a1fcf1c9514b8414cae896bccc5",
+  "files": {
+    "motion": {
+      "path": "clips/craft-forge.glb",
+      "bytes": 25768,
+      "sha256": "2dd2d46b3f4eb631f50dd4ba3098d4dedf9374f1882591d0dac652f5a6616ba3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-forge.glb"
+    },
+    "model": {
+      "path": "models/craft-forge.glb",
+      "bytes": 1267352,
+      "sha256": "8a22d0a9acecfa845d614dd34e9cad7348b8b25c011926635fee40c354c1d72e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-forge.glb"
+    },
+    "poster": {
+      "path": "posters/craft-forge.webp",
+      "bytes": 9056,
+      "sha256": "05a1bee69364791e43221e35b41b234e902c55df20395232ed151482bec720fe",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-forge.webp"
+    },
+    "preview": {
+      "path": "previews/craft-forge.mp4",
+      "bytes": 185464,
+      "sha256": "041a87c39b3235d3033587ca1315551beebef70c96d0c40935f4113a992ac7a4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 89,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-forge.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04152,
+      0.89119,
+      0.11093
+    ],
+    "height": 2.14968,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Forge (craft-forge) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-forge",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

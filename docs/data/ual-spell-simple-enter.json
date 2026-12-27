@@ -1,0 +1,97 @@
+{
+  "id": "ual-spell-simple-enter",
+  "label": {
+    "en": "Cast a spell · Start",
+    "fr": "Lancer un sort · Début",
+    "es": "Lanzar hechizo · Inicio",
+    "de": "Zaubern · Start",
+    "it": "Lanciare un incantesimo · Inizio",
+    "pt": "Lançar feitiço · Início",
+    "nl": "Spreuk uitspreken · Start",
+    "pl": "Rzucanie zaklęcia · Początek",
+    "ru": "Заклинание · Начало",
+    "tr": "Büyü yapma · Başlangıç",
+    "ja": "詠唱 · 開始",
+    "ko": "주문 시전 · 시작",
+    "zh": "施法 · 开始"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Spell_Simple_Enter",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.533333,
+  "channels": 50,
+  "moving": 48,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 48,
+    "rotationDegrees": 115.758444,
+    "translation": 0.025103,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 17.1,
+  "keys": 818,
+  "fingerprint": "15e92a96cd7b365650b8cc3263a2996709a4da76a6c697e76bd495ed4c633c21",
+  "files": {
+    "motion": {
+      "path": "clips/ual-spell-simple-enter.glb",
+      "bytes": 39036,
+      "sha256": "636caeaa50e7ecb75c301604cc9ca21bfcc6710deb10202fcc917cf35d0729a9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-spell-simple-enter.glb"
+    },
+    "model": {
+      "path": "models/ual-spell-simple-enter.glb",
+      "bytes": 1255332,
+      "sha256": "83a110d22faea54a0348fafb40c9bd8bf34e828e14e789c36bc701161ad825bd",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-spell-simple-enter.glb"
+    },
+    "poster": {
+      "path": "posters/ual-spell-simple-enter.webp",
+      "bytes": 7790,
+      "sha256": "6e3641f84d63e4584b274cb26964b17518b9569b6506988df311b71fd19c2ae9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-spell-simple-enter.webp"
+    },
+    "preview": {
+      "path": "previews/ual-spell-simple-enter.mp4",
+      "bytes": 33173,
+      "sha256": "036e95ea3f669c729005e7607b4e7c640c4fd42d0c20d8c309c0bc8473d001db",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-spell-simple-enter.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05807,
+      0.87828,
+      0.16708
+    ],
+    "height": 2.12821,
+    "floor": -0.00289,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cast a spell · Start (ual-spell-simple-enter) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-spell-simple-enter",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

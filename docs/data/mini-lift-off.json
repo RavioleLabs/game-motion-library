@@ -1,0 +1,97 @@
+{
+  "id": "mini-lift-off",
+  "label": {
+    "en": "Take off",
+    "fr": "Décoller",
+    "es": "Despegar",
+    "de": "Abheben",
+    "it": "Decollare",
+    "pt": "Decolar",
+    "nl": "Opstijgen",
+    "pl": "Start",
+    "ru": "Взлёт",
+    "tr": "Kalkış",
+    "ja": "離陸",
+    "ko": "이륙",
+    "zh": "起飞"
+  },
+  "category": "flight",
+  "collection": "mini",
+  "author": "RavioleLabs",
+  "sourceTitle": "Mini",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "lift-off",
+  "license": "CC-BY-4.0",
+  "rig": "mini-16",
+  "rigHash": "48f12d9ae23eadad",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.3,
+  "channels": 16,
+  "moving": 14,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 14,
+    "rotationDegrees": 55.274104,
+    "translation": 0.139222,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 4,
+  "keys": 1556,
+  "fingerprint": "8c2243f88f4b04c048aaf7fb99618c306fa6cc5ea5da228fd7585eafbbbb5389",
+  "files": {
+    "motion": {
+      "path": "clips/mini-lift-off.glb",
+      "bytes": 29824,
+      "sha256": "952b8fc65715d4c35d20d77ed9d7134db9f44e9125c00722f7a49ac79ba98a2b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/mini-lift-off.glb"
+    },
+    "model": {
+      "path": "models/mini-lift-off.glb",
+      "bytes": 1260172,
+      "sha256": "c7b63c8e3885abf1bff12a46f7fd045c9a87b269ac9f448310e4497fc7e2b310",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/mini-lift-off.glb"
+    },
+    "poster": {
+      "path": "posters/mini-lift-off.webp",
+      "bytes": 9984,
+      "sha256": "d5f61fb09035e8ed45a23d26d85246a22196ac65664e619f5612b9df7799351d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/mini-lift-off.webp"
+    },
+    "preview": {
+      "path": "previews/mini-lift-off.mp4",
+      "bytes": 154293,
+      "sha256": "735743b018fc44e255aa4ba667cd671f6d76b06a37e3acbf478014a80a36c1b5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 55,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/mini-lift-off.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01375,
+      0.85248,
+      -0.15441
+    ],
+    "height": 2.12285,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Take off (mini-lift-off) · RavioleLabs, Mini, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=mini-lift-off",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

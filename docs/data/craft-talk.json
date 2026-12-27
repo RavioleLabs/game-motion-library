@@ -1,0 +1,97 @@
+{
+  "id": "craft-talk",
+  "label": {
+    "en": "Talk",
+    "fr": "Parler",
+    "es": "Hablar",
+    "de": "Sprechen",
+    "it": "Parlare",
+    "pt": "Falar",
+    "nl": "Praten",
+    "pl": "Rozmowa",
+    "ru": "Разговор",
+    "tr": "Konuşma",
+    "ja": "話す",
+    "ko": "말하기",
+    "zh": "交谈"
+  },
+  "category": "social",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Parler",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 7.4,
+  "channels": 9,
+  "moving": 9,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 4.002612,
+    "translation": 0.000525,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 6.4,
+  "keys": 2007,
+  "fingerprint": "f5804862d5be2e06ff2213ddc917aacba42b9d403fae330822d9235d6e4c6c4d",
+  "files": {
+    "motion": {
+      "path": "clips/craft-talk.glb",
+      "bytes": 35360,
+      "sha256": "5c91401293aea39a0db4078f2588a58820bea2378c10dce5a0a9822f76428596",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-talk.glb"
+    },
+    "model": {
+      "path": "models/craft-talk.glb",
+      "bytes": 1282624,
+      "sha256": "b7e375b0bbd5f84585cae6484e92397db1bad5eecddbc31692ad39f2f4055c3a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-talk.glb"
+    },
+    "poster": {
+      "path": "posters/craft-talk.webp",
+      "bytes": 8994,
+      "sha256": "cf7f247155afcf1b3d5fc6166d73115149e14122f3f220d76a6f183bb1ad3725",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-talk.webp"
+    },
+    "preview": {
+      "path": "previews/craft-talk.mp4",
+      "bytes": 243624,
+      "sha256": "064349ab47342c3fcaa83bb42c1231cb9e31ab498e165de259967e560b7f1a8b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 178,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-talk.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00873,
+      0.94367,
+      0.28407
+    ],
+    "height": 2.21869,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Talk (craft-talk) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-talk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

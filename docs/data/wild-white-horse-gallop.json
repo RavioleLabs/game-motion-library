@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-gallop",
+  "label": {
+    "en": "White horse · Gallop",
+    "fr": "Cheval blanc · Galoper",
+    "es": "Caballo blanco · Galopar",
+    "de": "Weißes Pferd · Galopp",
+    "it": "Cavallo bianco · Galoppo",
+    "pt": "Cavalo branco · Galope",
+    "nl": "Wit paard · Galop",
+    "pl": "Biały koń · Galop",
+    "ru": "Белая лошадь · Галоп",
+    "tr": "Beyaz at · Dörtnala",
+    "ja": "白馬 · ギャロップ",
+    "ko": "백마 · 전력 질주",
+    "zh": "白马 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.583333,
+  "channels": 43,
+  "moving": 40,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 18,
+    "rotationDegrees": 20.253889,
+    "translation": 0.00263,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.3,
+  "keys": 603,
+  "fingerprint": "62e33be64ae990ab46af021fcfb3931d76b644621dad9bd7948ba7ab4ac41fb3",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-gallop.glb",
+      "bytes": 33784,
+      "sha256": "9c3c21573a3d4290ca5f08631463a8092b0502c8371391711e048c1d9fa42cd8",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-gallop.glb",
+      "bytes": 269216,
+      "sha256": "33f706095c3ecd5ebb32de1948c95e998e36a3013b690d19240bedff738da11c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-gallop.webp",
+      "bytes": 7428,
+      "sha256": "8396af7d7e47f3edf5402ccaf6bf67198c4c41eb9df660977cb6a3c5622868d1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-gallop.mp4",
+      "bytes": 51923,
+      "sha256": "cfbcb610ba123887e11b2d05d816aff45a5c979898cec638e4fa9a25fa9112e9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 14,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      -0.02349,
+      1.99293,
+      0.23093
+    ],
+    "height": 7.95068,
+    "floor": -0.06055,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Gallop (wild-white-horse-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

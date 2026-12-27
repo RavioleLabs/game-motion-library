@@ -1,0 +1,108 @@
+{
+  "id": "ual-idle-fold-arms-loop",
+  "label": {
+    "en": "Fold arms",
+    "fr": "Croiser les bras",
+    "es": "Cruzar los brazos",
+    "de": "Arme verschränken",
+    "it": "Incrociare le braccia",
+    "pt": "Cruzar os braços",
+    "nl": "Armen kruisen",
+    "pl": "Skrzyżować ręce",
+    "ru": "Скрестить руки",
+    "tr": "Kolları kavuşturma",
+    "ja": "腕を組む",
+    "ko": "팔짱 끼기",
+    "zh": "抱臂"
+  },
+  "category": "social",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Idle_FoldArms_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 2.5,
+  "channels": 51,
+  "moving": 15,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.526256,
+    "translation": 0.000118,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3.6,
+  "keys": 2826,
+  "fingerprint": "9ea5705ecd4ea358f69332138b3fced314ad2878628975805039dd4abbcde6bb",
+  "files": {
+    "motion": {
+      "path": "clips/ual-idle-fold-arms-loop.glb",
+      "bytes": 71404,
+      "sha256": "a6b907b07d812898a4f43b67ccc295f32d6b40f5fb9d69bc5b75d3ba65ef1c02",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-idle-fold-arms-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-idle-fold-arms-loop.glb",
+      "bytes": 1287680,
+      "sha256": "33569ddf4960b5422710585e19c89e22231296a7d9240cd82c58ad55e6ed8aef",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-idle-fold-arms-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-idle-fold-arms-loop.webp",
+      "bytes": 8638,
+      "sha256": "8b1dfefd17357b4072b7d77ad7561341dfe13b96fbd72d1e1dd3857b49a5b0d7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-idle-fold-arms-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-idle-fold-arms-loop.mp4",
+      "bytes": 94011,
+      "sha256": "9df8bd3b4208286947131201299fa98774376e0602c1056d06529007731f535f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-idle-fold-arms-loop.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-idle-fold-arms-loop.mp4",
+      "bytes": 265535,
+      "sha256": "425d02a3c1adf9d079949b1c1c013861bcf82fa0b5ca6f139c3752bf8ed4e5ae",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 75,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-idle-fold-arms-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02315,
+      0.85181,
+      -0.04868
+    ],
+    "height": 2.14146,
+    "floor": -0.0156,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fold arms (ual-idle-fold-arms-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-idle-fold-arms-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

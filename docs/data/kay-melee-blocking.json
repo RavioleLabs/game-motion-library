@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-blocking",
+  "label": {
+    "en": "Block · Hold",
+    "fr": "Parer · Tenir",
+    "es": "Bloquear · Sujetar",
+    "de": "Blocken · Halten",
+    "it": "Parare · Tenere",
+    "pt": "Bloquear · Segurar",
+    "nl": "Blokkeren · Vasthouden",
+    "pl": "Blok · Trzymanie",
+    "ru": "Блок · Держать",
+    "tr": "Engelleme · Tutma",
+    "ja": "防御 · 持つ",
+    "ko": "방어 · 잡기",
+    "zh": "格挡 · 握持"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Blocking",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.041667,
+  "channels": 29,
+  "moving": 18,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.742015,
+    "translation": 0.000122,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3.3,
+  "keys": 479,
+  "fingerprint": "92d502e85bb406f493f47289c7c19c72d90955912e59f0b4b11f4890af2860c5",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-blocking.glb",
+      "bytes": 19284,
+      "sha256": "aed719c7c2deab1ba7438735d7c6be31fb2f041472028f883806d2008f97186d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-blocking.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-blocking.glb",
+      "bytes": 1250096,
+      "sha256": "b9749c24ea226bec9886e7ac55f6776491a703e4a3adb56e034d3c8304aac737",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-blocking.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-blocking.webp",
+      "bytes": 9728,
+      "sha256": "a2337d3e91f0bb5cffec61a3c07fec364d5d17499d1310cf2666c24ef6be0391",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-blocking.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-blocking.mp4",
+      "bytes": 55093,
+      "sha256": "9293f63cf0e3310d41ddcfc495df81b2975aeae5983de2c47201c12577a01f46",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-blocking.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02604,
+      0.85869,
+      0.22796
+    ],
+    "height": 2.05616,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Block · Hold (kay-melee-blocking) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-blocking",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

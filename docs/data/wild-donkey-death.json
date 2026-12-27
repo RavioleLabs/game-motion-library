@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-death",
+  "label": {
+    "en": "Donkey · Death",
+    "fr": "Âne · Mort",
+    "es": "Burro · Muerte",
+    "de": "Esel · Tod",
+    "it": "Asino · Morte",
+    "pt": "Burro · Morte",
+    "nl": "Ezel · Dood",
+    "pl": "Osioł · Śmierć",
+    "ru": "Осёл · Смерть",
+    "tr": "Eşek · Ölüm",
+    "ja": "ロバ · 死亡",
+    "ko": "당나귀 · 사망",
+    "zh": "驴 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.833333,
+  "channels": 35,
+  "moving": 34,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 33,
+    "rotationDegrees": 131.724901,
+    "translation": 0.012479,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 32.7,
+  "keys": 715,
+  "fingerprint": "20440070fe81c5648427d9753ea8862ae0e756cd58dc1fee228c879c4b58e35a",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-death.glb",
+      "bytes": 34020,
+      "sha256": "4419069bc56bde90e0b5d813edf8a9ed371a1a9e4212d6aec3842822bcc8cfab",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-death.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-death.glb",
+      "bytes": 252276,
+      "sha256": "79c1f8619dcaad0d9236b9b8c5d3791d5848ad5e827f6b7823bb5b2fa3770fc4",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-death.webp",
+      "bytes": 5592,
+      "sha256": "5ba21f76f143a236e3a3a9aa778b58d3654569692d3732298068a120e527cc96",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-death.mp4",
+      "bytes": 78930,
+      "sha256": "dc7d541b6601c0220943327527a4e8a832a860e07211d3247164edb2880385f6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-death.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      1.08713,
+      1.62282,
+      0.61123
+    ],
+    "height": 6.20561,
+    "floor": -0.21659,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Death (wild-donkey-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

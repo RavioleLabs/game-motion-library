@@ -1,0 +1,108 @@
+{
+  "id": "dance-robot",
+  "label": {
+    "en": "Robot dance",
+    "fr": "Danse du robot",
+    "es": "Baile del robot",
+    "de": "Robotertanz",
+    "it": "Ballo del robot",
+    "pt": "Dança do robô",
+    "nl": "Robotdans",
+    "pl": "Taniec robota",
+    "ru": "Танец робота",
+    "tr": "Robot dansı",
+    "ja": "ロボットダンス",
+    "ko": "로봇 춤",
+    "zh": "机械舞"
+  },
+  "category": "dance",
+  "collection": "dance",
+  "author": "RavioleLabs",
+  "sourceTitle": "Dance",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "robot",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 4,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 44.6,
+  "keys": 3088,
+  "fingerprint": "772d7b58f95f3da35cbbeb1b56c27c4998df6591dfecc146714b7b7efa5a8eae",
+  "files": {
+    "motion": {
+      "path": "clips/dance-robot.glb",
+      "bytes": 54148,
+      "sha256": "b90c8c93938bbdc1439db890084c31c4f4c6eb356727a7e95d00c251ebd5c5d3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/dance-robot.glb"
+    },
+    "model": {
+      "path": "models/dance-robot.glb",
+      "bytes": 1277892,
+      "sha256": "f3ba2abbe80044864efc78381ab2589e960647b1ae4537c4722743b40c9363d0",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/dance-robot.glb"
+    },
+    "poster": {
+      "path": "posters/dance-robot.webp",
+      "bytes": 9680,
+      "sha256": "bf60ba7c50105c5f1444cceede565e12aa2fe64b3222b50076a8e7860f17648c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/dance-robot.webp"
+    },
+    "preview": {
+      "path": "previews/dance-robot.mp4",
+      "bytes": 145839,
+      "sha256": "04e087154a091e29dfa0364796f5bdf069d7eb733b33d0c682383c51047312eb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 96,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-robot.mp4"
+    },
+    "hd": {
+      "path": "samples/dance-robot.mp4",
+      "bytes": 418131,
+      "sha256": "f0ca0b16a9a2741ced9079124263a0ecd17f501ac5fe8ee9bcebf4e4c92c9a05",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 120,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/dance-robot.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03825,
+      0.96952,
+      0.14786
+    ],
+    "height": 2.29862,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Robot dance (dance-robot) · RavioleLabs, Dance, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=dance-robot",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

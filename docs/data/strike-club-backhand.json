@@ -1,0 +1,97 @@
+{
+  "id": "strike-club-backhand",
+  "label": {
+    "en": "Club · Backhand",
+    "fr": "Club · Revers",
+    "es": "Palo · Revés",
+    "de": "Schläger · Rückhand",
+    "it": "Mazza · Rovescio",
+    "pt": "Taco · Revés",
+    "nl": "Knuppel · Backhand",
+    "pl": "Kij · Bekhend",
+    "ru": "Клюшка · Удар слева",
+    "tr": "Sopa · Ters vuruş",
+    "ja": "クラブ · バックハンド",
+    "ko": "클럽 · 백핸드",
+    "zh": "球杆 · 反手击"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "club-backhand",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.7,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 66.617015,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 36.4,
+  "keys": 688,
+  "fingerprint": "40cb381ca31dbdafc76473238cf3dc4a75443f7ff308b1fc8941ec884a4134b6",
+  "files": {
+    "motion": {
+      "path": "clips/strike-club-backhand.glb",
+      "bytes": 15728,
+      "sha256": "74df6821aa2c092ec3f447dd042023b7d41a1d564b94feeb757b1a4c55143f19",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-club-backhand.glb"
+    },
+    "model": {
+      "path": "models/strike-club-backhand.glb",
+      "bytes": 1247792,
+      "sha256": "ec8254ba331a8133085d4dd90736e8045dd93186383f96b09ea221975bf55830",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-club-backhand.glb"
+    },
+    "poster": {
+      "path": "posters/strike-club-backhand.webp",
+      "bytes": 8762,
+      "sha256": "52b7d4e52527538fbb01b345cf62617e01435c7bca3f433ddc53c2946a2c2a7b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-club-backhand.webp"
+    },
+    "preview": {
+      "path": "previews/strike-club-backhand.mp4",
+      "bytes": 61309,
+      "sha256": "fc134e8fd33a706ffc7f942798bdd047bb6e26ba7045214849b8b47f691c92a7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 17,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-club-backhand.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03704,
+      0.87017,
+      0.08829
+    ],
+    "height": 2.1049,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Club · Backhand (strike-club-backhand) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-club-backhand",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

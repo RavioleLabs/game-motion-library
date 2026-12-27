@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-gallop",
+  "label": {
+    "en": "Deer · Gallop",
+    "fr": "Biche · Galoper",
+    "es": "Cierva · Galopar",
+    "de": "Hirschkuh · Galopp",
+    "it": "Cerva · Galoppo",
+    "pt": "Corça · Galope",
+    "nl": "Hinde · Galop",
+    "pl": "Łania · Galop",
+    "ru": "Лань · Галоп",
+    "tr": "Dişi geyik · Dörtnala",
+    "ja": "雌鹿 · ギャロップ",
+    "ko": "암사슴 · 전력 질주",
+    "zh": "母鹿 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.5,
+  "channels": 39,
+  "moving": 36,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 19,
+    "rotationDegrees": 30.803657,
+    "translation": 0.005423,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 43.8,
+  "keys": 471,
+  "fingerprint": "9af95d5bbec4c6c6538f096917d501d6459a739765c36d48b25c38445f6bffb1",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-gallop.glb",
+      "bytes": 29588,
+      "sha256": "9cf8b8b2e832bb70fac9498eb37d094543fb6172aad5d055769636a1ac2f7238",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-gallop.glb",
+      "bytes": 327696,
+      "sha256": "3f5fb9fbd0a5c6e657dbdf54886563496028e2e159b599724aa174a1b7eea32f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-gallop.webp",
+      "bytes": 10772,
+      "sha256": "f9b4c5a0335dcc4b72cd09f8aa003a7d2b1c9463224d64c9901d71aa95658293",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-gallop.mp4",
+      "bytes": 60128,
+      "sha256": "13fc7a97165752d60e3a97154f1c29546f0a0e8725aceb5db0a13fb2a4a350fe",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 12,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      0.02584,
+      1.82556,
+      0.1721
+    ],
+    "height": 6.402,
+    "floor": -0.11746,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Gallop (wild-deer-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f9fd" />
+    <meta
+      name="description"
+      content="Explore 533 game animations in 3D. Download motion tracks, animated GLB models and video previews, or search the collection from an AI assistant."
+    />
+    <title>Raviole Motion · Game animation library</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a href="#viewer" class="skip" data-t="skip">Skip to viewer</a>
+    <header class="top">
+      <a class="brand" href="./"
+        ><img src="mark.svg" alt="" width="34" height="34" /><b>Raviole <em>Motion</em></b></a
+      >
+      <nav>
+        <button class="nav active" id="browse" data-t="library">Library</button>
+        <button class="nav" data-open="connect">
+          <i data-icon="code"></i><span data-t="connect">Connect AI</span>
+        </button>
+        <button class="nav" data-open="license" data-t="rights">Licenses</button>
+      </nav>
+      <div class="tools">
+        <label class="lang"
+          ><i data-icon="globe"></i
+          ><select id="lang" aria-label="Language"></select
+        ></label>
+        <a
+          class="github"
+          href="https://github.com/RavioleLabs/game-motion-library"
+          rel="noopener"
+          target="_blank"
+          ><i data-icon="github"></i><span>GitHub</span><i data-icon="external"></i
+        ></a>
+      </div>
+    </header>
+    <main>
+      <section id="library" aria-labelledby="library-title">
+        <div class="lib-header">
+          <div class="title-row">
+            <h1 id="library-title" data-t="title">Motion library</h1>
+            <span id="total" class="count">533</span>
+            <button class="icon" id="saved" data-tip="saved" aria-pressed="false">
+              <i data-icon="bookmark"></i>
+            </button>
+          </div>
+          <div class="query-row">
+            <label class="query"
+              ><i data-icon="search"></i
+              ><input
+                id="query"
+                type="search"
+                autocomplete="off"
+                placeholder="Search any motion or character"
+                aria-label="Search"
+              /><kbd>/</kbd></label
+            >
+            <button
+              class="icon filter"
+              id="filters"
+              aria-expanded="false"
+              aria-controls="extra"
+              data-tip="filters"
+            >
+              <i data-icon="filter"></i>
+            </button>
+          </div>
+          <div id="extra" hidden>
+            <label
+              ><span data-t="rig">Rig</span
+              ><select id="rig"></select
+            ></label>
+            <label
+              ><span data-t="author">Author</span
+              ><select id="author"></select
+            ></label>
+            <label
+              ><span data-t="license">Motion license</span
+              ><select id="license"></select
+            ></label>
+            <label
+              ><span data-t="duration">Duration</span
+              ><select id="duration"></select
+            ></label>
+            <label class="check"
+              ><input type="checkbox" id="seam" /><span data-t="match">Matching endpoints</span></label
+            >
+            <label class="check"
+              ><input type="checkbox" id="hd" /><span data-t="onlyHd">1080p samples</span></label
+            >
+            <label class="check"
+              ><input type="checkbox" id="props" /><span data-t="withProps">With props</span></label
+            >
+            <button id="clear" class="flat" data-t="clear">Clear filters</button>
+          </div>
+          <div class="rail">
+            <div id="categories" role="group"></div>
+            <button id="next-tags" class="icon" data-tip="categories">
+              <i data-icon="chevron"></i>
+            </button>
+          </div>
+          <div class="summary">
+            <span id="results" role="status"></span
+            ><label class="sorting"
+              ><i data-icon="sort"></i
+              ><select id="sort" aria-label="Sort"></select
+            ></label>
+          </div>
+        </div>
+        <div id="list" tabindex="-1">
+          <div class="grid" id="grid" aria-busy="true"></div>
+          <div id="empty" hidden>
+            <i data-icon="search"></i>
+            <h2 data-t="empty">No results</h2>
+            <p data-t="hint"></p>
+            <button class="primary" data-reset data-t="clear">Clear filters</button>
+          </div>
+          <button id="more" class="secondary" hidden data-t="more">Show more</button>
+          <div id="error" role="alert" hidden></div>
+          <noscript
+            >JavaScript powers the 3D viewer. Download the <a href="catalog.csv">CSV</a> or
+            <a href="catalog.json">JSON catalog</a>.</noscript
+          >
+        </div>
+      </section>
+      <section id="viewer" tabindex="-1" aria-labelledby="clip-name">
+        <div class="viewport" id="view">
+          <div id="scene">
+            <img id="fallback" alt="" />
+            <canvas id="canvas" tabindex="0" aria-label="3D"></canvas>
+            <video id="video" playsinline muted loop hidden></video>
+          </div>
+          <div class="hud">
+            <div class="hud-title">
+              <button data-back class="back icon" data-tip="back"><i data-icon="back"></i></button>
+              <div>
+                <div class="overline"><span class="dot"></span><span id="collection"></span></div>
+                <h2 id="clip-name"></h2>
+              </div>
+            </div>
+            <div class="hud-tools">
+              <button class="icon" id="mark" data-tip="bookmark" aria-pressed="false">
+                <i data-icon="bookmark"></i>
+              </button>
+              <button class="icon" id="share" data-tip="share"><i data-icon="link"></i></button>
+              <button class="icon" id="expand" data-tip="expand" aria-pressed="false">
+                <i data-icon="expand"></i>
+              </button>
+            </div>
+          </div>
+          <div class="guide"><i data-icon="rotate"></i><span data-t="orbit">Drag to rotate</span></div>
+          <div class="axes" aria-hidden="true">
+            <svg viewBox="0 0 60 60">
+              <path id="axisX" stroke="#e45659" />
+              <path id="axisY" stroke="#24a47b" />
+              <path id="axisZ" stroke="#3450ed" />
+              <circle cx="30" cy="30" r="3.4" fill="#42516a" />
+              <text id="aX" fill="#ac343f">X</text>
+              <text id="aY" fill="#127959">Y</text>
+              <text id="aZ" fill="#304bc9">Z</text>
+            </svg>
+          </div>
+          <div class="view-tools">
+            <button id="bones" data-tip="bones" class="icon" aria-pressed="false">
+              <i data-icon="bones"></i>
+            </button>
+            <button id="plus" data-tip="plus" class="icon"><i data-icon="plus"></i></button>
+            <button id="minus" data-tip="minus" class="icon"><i data-icon="minus"></i></button>
+            <button id="home" data-tip="home" class="icon"><i data-icon="home"></i></button>
+          </div>
+          <div id="status" role="status" hidden></div>
+        </div>
+        <div class="player">
+          <div class="playbar">
+            <button class="transport" id="play" data-tip="pause"><i data-icon="pause"></i></button>
+            <button id="prev" class="icon" data-tip="prev"><i data-icon="prev"></i></button>
+            <button id="next" class="icon" data-tip="next"><i data-icon="next"></i></button>
+            <span class="time"
+              ><span id="clock">0.00</span>
+              <span class="muted">/ <span id="end">0.00</span> s</span></span
+            >
+            <div class="right">
+              <button id="loop" class="icon" data-tip="loop" aria-pressed="true">
+                <i data-icon="loop"></i>
+              </button>
+              <select id="speed" aria-label="Playback speed">
+                <option value=".25">0.25×</option>
+                <option value=".5">0.5×</option>
+                <option value="1" selected>1×</option>
+                <option value="1.5">1.5×</option>
+                <option value="2">2×</option>
+              </select>
+            </div>
+          </div>
+          <div id="timeline">
+            <img id="strip" alt="" />
+            <div class="gaps"></div>
+            <div class="needle"></div>
+            <input type="range" min="0" max="1000" value="0" step="1" aria-label="Timeline" id="scrub" />
+          </div>
+        </div>
+        <div class="inspector">
+          <div class="info" id="info"></div>
+          <div class="actions">
+            <button class="secondary" id="details" data-open="detail">
+              <i data-icon="info"></i><span data-t="details">Details</span>
+            </button>
+            <button class="primary" id="download" data-open="files">
+              <i data-icon="download"></i><span data-t="download">Download</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <div class="modal-head">
+        <h2 id="dialog-title"></h2>
+        <button class="icon" id="close" data-tip="close"><i data-icon="close"></i></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

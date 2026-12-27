@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-jump-to-idle",
+  "label": {
+    "en": "Shiba Inu · Jump → Idle",
+    "fr": "Shiba inu · Sauter → Repos",
+    "es": "Shiba inu · Saltar → Reposo",
+    "de": "Shiba Inu · Springen → Ruhe",
+    "it": "Shiba inu · Saltare → Riposo",
+    "pt": "Shiba inu · Pular → Repouso",
+    "nl": "Shiba inu · Springen → Rust",
+    "pl": "Shiba inu · Skok → Spoczynek",
+    "ru": "Сиба-ину · Прыжок → Покой",
+    "tr": "Shiba Inu · Zıplama → Bekleme",
+    "ja": "柴犬 · ジャンプ → 待機",
+    "ko": "시바견 · 점프 → 대기",
+    "zh": "柴犬 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_ToIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 44,
+  "moving": 44,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 28,
+    "rotationDegrees": 110.807315,
+    "translation": 0.008208,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 72.2,
+  "keys": 1452,
+  "fingerprint": "c4c66cc2c381a526e6e818065e4750e561b5b583264c82c071bb22722459d19b",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-jump-to-idle.glb",
+      "bytes": 45968,
+      "sha256": "ece0cf04baffc006e77b8a4d86e2ae630d7a42c824f6361ea7b489bef0a4fc92",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-jump-to-idle.glb",
+      "bytes": 257812,
+      "sha256": "03a1fd840c85c66338f5a69bf978c0a054c92b0489ab1ce322e259bd7101ac0f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-jump-to-idle.webp",
+      "bytes": 11872,
+      "sha256": "e26f623354b873cce0ac926ced7891eb4f20f36fe903c66c3abb9878d77c2058",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-jump-to-idle.mp4",
+      "bytes": 162822,
+      "sha256": "b54d492dde92f2fe8877f353bfbee905ee1369330aa22a6d8e22a2e5cdd83b87",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      -0.115,
+      1.71031,
+      0.49936
+    ],
+    "height": 4.63878,
+    "floor": -0.16106,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Jump → Idle (wild-shiba-inu-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

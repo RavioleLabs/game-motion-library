@@ -1,0 +1,97 @@
+{
+  "id": "kay-fishing-tug",
+  "label": {
+    "en": "Fish · Tug",
+    "fr": "Pêcher · Tirer d’un coup",
+    "es": "Pescar · Dar un tirón",
+    "de": "Angeln · Ruck",
+    "it": "Pescare · Strattone",
+    "pt": "Pescar · Puxão",
+    "nl": "Vissen · Ruk",
+    "pl": "Łowienie ryb · Szarpnięcie",
+    "ru": "Рыбачить · Рывок",
+    "tr": "Balık tutma · Çekme",
+    "ja": "釣り · 引っ張る",
+    "ko": "낚시 · 당기기",
+    "zh": "钓鱼 · 猛拉"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Fishing_Tug",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.875,
+  "channels": 22,
+  "moving": 8,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.02095,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 4.3,
+  "keys": 382,
+  "fingerprint": "5569959e17e17acbf6fe342cef94c416ed02c0eaee7593b95a06c3748614e85e",
+  "files": {
+    "motion": {
+      "path": "clips/kay-fishing-tug.glb",
+      "bytes": 16400,
+      "sha256": "d145598b8e5662893a365bbe91a5610cb901b2e1892b78482753ae46c0ab4cc7",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-fishing-tug.glb"
+    },
+    "model": {
+      "path": "models/kay-fishing-tug.glb",
+      "bytes": 1249420,
+      "sha256": "2c1e65b33aed56f14df143e47e33ffeedd6bebfeb788182e4af5dcc0e620c6e5",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-fishing-tug.glb"
+    },
+    "poster": {
+      "path": "posters/kay-fishing-tug.webp",
+      "bytes": 9684,
+      "sha256": "e0d7fa91ce498816ee11c8f516237401d9c28212551a5d5ca88642c6acf15a3a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-fishing-tug.webp"
+    },
+    "preview": {
+      "path": "previews/kay-fishing-tug.mp4",
+      "bytes": 58135,
+      "sha256": "3a8f843cb0eb1dd577fb3e117e56203775adea234ee2ef7e9214d357bf62c979",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 45,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-fishing-tug.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05524,
+      0.90066,
+      0.15093
+    ],
+    "height": 2.13523,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fish · Tug (kay-fishing-tug) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-fishing-tug",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

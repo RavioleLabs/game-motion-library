@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-attack-kick",
+  "label": {
+    "en": "Deer · Kick",
+    "fr": "Biche · Coup de pied",
+    "es": "Cierva · Patada",
+    "de": "Hirschkuh · Tritt",
+    "it": "Cerva · Calcio",
+    "pt": "Corça · Chute",
+    "nl": "Hinde · Trap",
+    "pl": "Łania · Kopnięcie",
+    "ru": "Лань · Удар ногой",
+    "tr": "Dişi geyik · Tekme",
+    "ja": "雌鹿 · キック",
+    "ko": "암사슴 · 발차기",
+    "zh": "母鹿 · 踢腿"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Kick",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.791667,
+  "channels": 32,
+  "moving": 32,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 14,
+    "rotationDegrees": 7.883422,
+    "translation": 0.0004,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 69.8,
+  "keys": 640,
+  "fingerprint": "27da0a70fd02fc004e92c0017cf8c269e5125e447feb2d86b790c082333b3dc1",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-attack-kick.glb",
+      "bytes": 30812,
+      "sha256": "42dbf8acccdbf43f9fe7e90f870f385fce9f0d9dfc93a5c1d7f74486549a0f18",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-attack-kick.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-attack-kick.glb",
+      "bytes": 328904,
+      "sha256": "932bbf3568b8cbe80987dc65ec1281841a60ee6886f9aa414edf5ce77585fbef",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-attack-kick.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-attack-kick.webp",
+      "bytes": 9446,
+      "sha256": "77d6a5b54d4700ffa94a02c5460a3c9db7ba83cb0ab53ad5960e2d9d5d3b431e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-attack-kick.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-attack-kick.mp4",
+      "bytes": 70423,
+      "sha256": "eb89e56e0ca0f99f2cef194ad8ac12c840c6ad1a4f4f5590811da907f14d50fd",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-attack-kick.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      0.14804,
+      2.01767,
+      -0.055
+    ],
+    "height": 7.19225,
+    "floor": -0.01311,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Kick (wild-deer-attack-kick) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-attack-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

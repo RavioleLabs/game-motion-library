@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-eating",
+  "label": {
+    "en": "Alpaca · Eat",
+    "fr": "Alpaga · Manger",
+    "es": "Alpaca · Comer",
+    "de": "Alpaka · Essen",
+    "it": "Alpaca · Mangiare",
+    "pt": "Alpaca · Comer",
+    "nl": "Alpaca · Eten",
+    "pl": "Alpaka · Jedzenie",
+    "ru": "Альпака · Есть",
+    "tr": "Alpaka · Yeme",
+    "ja": "アルパカ · 食べる",
+    "ko": "알파카 · 먹기",
+    "zh": "羊驼 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 7.5,
+  "channels": 23,
+  "moving": 22,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.8,
+  "keys": 3983,
+  "fingerprint": "889b9b949e9ee66d61ffb282aa86ce3d2c356b24b702977f927b173418dd58bc",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-eating.glb",
+      "bytes": 81528,
+      "sha256": "577ce78968acfe36fd830bd68f63953e1d8b9b1ab58590833972ba58489e13db",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-eating.glb",
+      "bytes": 304128,
+      "sha256": "a15bd606df758aee2d51cd8d8f03d59e89c34231864c11b48723e04937127862",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-eating.webp",
+      "bytes": 11454,
+      "sha256": "03acc5edaca8753b1279f5b1a451d2bf3e7718258ea459094a5f856c2c570275",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-eating.mp4",
+      "bytes": 271181,
+      "sha256": "4f50a0a1b9aa4ec3f80793fcfa380922e31fff6753f09bacc8e6a24bc77e2693",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 180,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-eating.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      -0.17015,
+      2.60175,
+      1.07379
+    ],
+    "height": 6.23853,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Eat (wild-alpaca-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

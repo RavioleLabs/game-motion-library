@@ -1,0 +1,97 @@
+{
+  "id": "kay-throw",
+  "label": {
+    "en": "Throw",
+    "fr": "Lancer",
+    "es": "Lanzar",
+    "de": "Werfen",
+    "it": "Lanciare",
+    "pt": "Arremessar",
+    "nl": "Gooien",
+    "pl": "Rzut",
+    "ru": "Бросок",
+    "tr": "Fırlatma",
+    "ja": "投げる",
+    "ko": "던지기",
+    "zh": "投掷"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Throw",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.333333,
+  "channels": 27,
+  "moving": 24,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 3,
+    "rotationDegrees": 1.146986,
+    "translation": 0.001025,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 63.8,
+  "keys": 795,
+  "fingerprint": "dc441a6a9a1910121eec9b194650b1672f1ef8f49e7d9547561d927c6768233f",
+  "files": {
+    "motion": {
+      "path": "clips/kay-throw.glb",
+      "bytes": 23452,
+      "sha256": "f284caeac4276b8767de57ba3093ca16d3e5b0a22b59c24db3134ad8b0ccb2d1",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-throw.glb"
+    },
+    "model": {
+      "path": "models/kay-throw.glb",
+      "bytes": 1253544,
+      "sha256": "dda7eb3992879eef4320870bfe1edfd02940063d3095742ddd94e687c9ebe9b3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-throw.glb"
+    },
+    "poster": {
+      "path": "posters/kay-throw.webp",
+      "bytes": 8064,
+      "sha256": "aabe8a130d154393ebf8a25f9f2c421051661519b86c9985a8d9f02751ef2060",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-throw.webp"
+    },
+    "preview": {
+      "path": "previews/kay-throw.mp4",
+      "bytes": 115190,
+      "sha256": "6e09c84c91f8145a65861dd53bce46eb446e18ae1cc868b54fd102f37640612f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-throw.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.12913,
+      0.90049,
+      -0.10285
+    ],
+    "height": 2.19801,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Throw (kay-throw) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-throw",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

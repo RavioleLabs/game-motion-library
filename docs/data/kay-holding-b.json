@@ -1,0 +1,97 @@
+{
+  "id": "kay-holding-b",
+  "label": {
+    "en": "Hold · B",
+    "fr": "Tenir · B",
+    "es": "Sujetar · B",
+    "de": "Halten · B",
+    "it": "Tenere · B",
+    "pt": "Segurar · B",
+    "nl": "Vasthouden · B",
+    "pl": "Trzymanie · B",
+    "ru": "Держать · B",
+    "tr": "Tutma · B",
+    "ja": "持つ · B",
+    "ko": "잡기 · B",
+    "zh": "握持 · B"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Holding_B",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1,
+  "channels": 25,
+  "moving": 15,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.1,
+  "keys": 385,
+  "fingerprint": "023cb98a30542c3fd37cb4965c32322aadb396b49272efc3d5a4764b531ebb74",
+  "files": {
+    "motion": {
+      "path": "clips/kay-holding-b.glb",
+      "bytes": 16908,
+      "sha256": "2f43989a132eb109a2445bbd31cdb8b1647aa1e0118156a215b1258fe1024769",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-holding-b.glb"
+    },
+    "model": {
+      "path": "models/kay-holding-b.glb",
+      "bytes": 1247604,
+      "sha256": "752ca93343cc764949ade64eaf49d60ca3779254db47771a1399e00b4fda466b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-holding-b.glb"
+    },
+    "poster": {
+      "path": "posters/kay-holding-b.webp",
+      "bytes": 10126,
+      "sha256": "2b3a90e1ab30197f54a4a2c2229acdca39f6f2ec6a0ad426b811ef0588c4258c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-holding-b.webp"
+    },
+    "preview": {
+      "path": "previews/kay-holding-b.mp4",
+      "bytes": 49833,
+      "sha256": "3f628ea41bcbfd4d42c1f3ddebe33ae45fce9b065e402d680232deeb264cb67e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-holding-b.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00049,
+      0.88633,
+      0.13381
+    ],
+    "height": 2.10463,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Hold · B (kay-holding-b) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-holding-b",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

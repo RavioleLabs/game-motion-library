@@ -1,0 +1,97 @@
+{
+  "id": "ual-overhand-throw",
+  "label": {
+    "en": "Throw · Overhead",
+    "fr": "Lancer · Au-dessus de la tête",
+    "es": "Lanzar · Por encima",
+    "de": "Werfen · Über Kopf",
+    "it": "Lanciare · Dall’alto",
+    "pt": "Arremessar · Por cima",
+    "nl": "Gooien · Bovenhands",
+    "pl": "Rzut · Z góry",
+    "ru": "Бросок · Сверху",
+    "tr": "Fırlatma · Baş üstü",
+    "ja": "投げる · 頭上",
+    "ko": "던지기 · 머리 위",
+    "zh": "投掷 · 过顶"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "OverhandThrow",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.333333,
+  "channels": 51,
+  "moving": 51,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 15,
+    "rotationDegrees": 59.852583,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 53,
+  "keys": 2091,
+  "fingerprint": "81bf44dcbb2de61e92e3be295af1979e1c7c55a365ac12cd158fcc0eb3827492",
+  "files": {
+    "motion": {
+      "path": "clips/ual-overhand-throw.glb",
+      "bytes": 59508,
+      "sha256": "cb4393f2d5808a198b37afb06d30e71aecd1a40357385385835d80eb6f7c83ad",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-overhand-throw.glb"
+    },
+    "model": {
+      "path": "models/ual-overhand-throw.glb",
+      "bytes": 1275780,
+      "sha256": "6752cb1bd325e4885e6498a4fe6fea245d02e11da05e757e7a742e16b12f8747",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-overhand-throw.glb"
+    },
+    "poster": {
+      "path": "posters/ual-overhand-throw.webp",
+      "bytes": 7940,
+      "sha256": "6ba14a9aa3e66285bd2aafb647f7baa5cc0558f317f0a470b9a3e73251fbf7f9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-overhand-throw.webp"
+    },
+    "preview": {
+      "path": "previews/ual-overhand-throw.mp4",
+      "bytes": 113806,
+      "sha256": "162e9cbeceaa5ee7d462b0865086a998064289dc2f3a370d6bc34a0d3049d5b0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-overhand-throw.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00216,
+      0.88718,
+      0.22276
+    ],
+    "height": 2.19777,
+    "floor": -0.03005,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Throw · Overhead (ual-overhand-throw) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-overhand-throw",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

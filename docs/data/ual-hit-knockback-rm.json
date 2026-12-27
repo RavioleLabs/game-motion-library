@@ -1,0 +1,97 @@
+{
+  "id": "ual-hit-knockback-rm",
+  "label": {
+    "en": "Knockback",
+    "fr": "Recul après un choc",
+    "es": "Retroceso por golpe",
+    "de": "Rückstoß",
+    "it": "Contraccolpo",
+    "pt": "Recuo",
+    "nl": "Terugslag",
+    "pl": "Odrzut",
+    "ru": "Отбрасывание",
+    "tr": "Geri savrulma",
+    "ja": "ノックバック",
+    "ko": "밀려남",
+    "zh": "击退"
+  },
+  "category": "reactions",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Hit_Knockback_RM",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.833333,
+  "channels": 53,
+  "moving": 50,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 17,
+    "rotationDegrees": 164.483378,
+    "translation": 3,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 55,
+  "keys": 1328,
+  "fingerprint": "19761d050346fe940a08c251b88560b2930e70667f19901372e5b2a5b6363b8c",
+  "files": {
+    "motion": {
+      "path": "clips/ual-hit-knockback-rm.glb",
+      "bytes": 47648,
+      "sha256": "5daeaa12ae2f5b336b1d9a90f7f81075719632d3b1b7d25975af59ffb4471013",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-hit-knockback-rm.glb"
+    },
+    "model": {
+      "path": "models/ual-hit-knockback-rm.glb",
+      "bytes": 1263940,
+      "sha256": "320efd4677bf091156a2d856875d7b200d3b64a898db91f7e71a7f28b8d8e22a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-hit-knockback-rm.glb"
+    },
+    "poster": {
+      "path": "posters/ual-hit-knockback-rm.webp",
+      "bytes": 5284,
+      "sha256": "d4ce5d113ead506e969ba9e27ef210ece5499b75b96498f9e322082ee2dbb854",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-hit-knockback-rm.webp"
+    },
+    "preview": {
+      "path": "previews/ual-hit-knockback-rm.mp4",
+      "bytes": 48126,
+      "sha256": "0bce3b35b99303949addcaabb20e1544176c374c402d233a90f43b7ae46060e9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-hit-knockback-rm.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00088,
+      0.70935,
+      -1.62942
+    ],
+    "height": 3.5551,
+    "floor": -0.07667,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Knockback (ual-hit-knockback-rm) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-hit-knockback-rm",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

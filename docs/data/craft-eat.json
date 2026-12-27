@@ -1,0 +1,97 @@
+{
+  "id": "craft-eat",
+  "label": {
+    "en": "Eat",
+    "fr": "Manger",
+    "es": "Comer",
+    "de": "Essen",
+    "it": "Mangiare",
+    "pt": "Comer",
+    "nl": "Eten",
+    "pl": "Jedzenie",
+    "ru": "Есть",
+    "tr": "Yeme",
+    "ja": "食べる",
+    "ko": "먹기",
+    "zh": "进食"
+  },
+  "category": "daily",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Manger",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 4.8,
+  "channels": 8,
+  "moving": 8,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0.000906,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 4.1,
+  "keys": 1160,
+  "fingerprint": "37027d0a09f21e9b329000b90441118158b6ac5eb8a6a6174376bd8371599130",
+  "files": {
+    "motion": {
+      "path": "clips/craft-eat.glb",
+      "bytes": 21592,
+      "sha256": "30d497e12beb16a803676cd4b837cc7eee7c5917e43abbfd1e56a798a39d21d8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-eat.glb"
+    },
+    "model": {
+      "path": "models/craft-eat.glb",
+      "bytes": 1263140,
+      "sha256": "58d4f29edb3dc8189ba2ca9c1699a2e188d820052407f2833fdc49cc7bb79467",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-eat.glb"
+    },
+    "poster": {
+      "path": "posters/craft-eat.webp",
+      "bytes": 9934,
+      "sha256": "39bdef1509d7ab9f35fb88c7696598e4f55f39e998573799a27f849c11e73fe9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-eat.webp"
+    },
+    "preview": {
+      "path": "previews/craft-eat.mp4",
+      "bytes": 78100,
+      "sha256": "3e48acb33ed0a60c31d34e881e6e644a2c2bafc5d76c30c561d88df73f42acd0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 115,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-eat.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.03775,
+      0.90498,
+      0.1503
+    ],
+    "height": 2.15502,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Eat (craft-eat) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-eat",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

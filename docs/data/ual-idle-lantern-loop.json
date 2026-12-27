@@ -1,0 +1,97 @@
+{
+  "id": "ual-idle-lantern-loop",
+  "label": {
+    "en": "Idle · Lantern",
+    "fr": "Repos · Lanterne",
+    "es": "Reposo · Farol",
+    "de": "Ruhe · Laterne",
+    "it": "Riposo · Lanterna",
+    "pt": "Repouso · Lanterna",
+    "nl": "Rust · Lantaarn",
+    "pl": "Spoczynek · Latarnia",
+    "ru": "Покой · Фонарь",
+    "tr": "Bekleme · Fener",
+    "ja": "待機 · ランタン",
+    "ko": "대기 · 등불",
+    "zh": "待机 · 提灯"
+  },
+  "category": "daily",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Idle_Lantern_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.5,
+  "channels": 50,
+  "moving": 17,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.248019,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.7,
+  "keys": 2375,
+  "fingerprint": "3257a1e8e4d47ac77db8470efac7a8c39a5082e75526f2e7497ac2948abb39ac",
+  "files": {
+    "motion": {
+      "path": "clips/ual-idle-lantern-loop.glb",
+      "bytes": 63980,
+      "sha256": "4efc1dc872a542386a72ce03e6ec315b2d10a8fc1af313b63cde786431280f6d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-idle-lantern-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-idle-lantern-loop.glb",
+      "bytes": 1280224,
+      "sha256": "f340f2073c753712bf21f106995389c55a12e82575c4981c64ea046e20b97153",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-idle-lantern-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-idle-lantern-loop.webp",
+      "bytes": 9600,
+      "sha256": "8fcae20da246b72cd8ac0f13252e3002b85c4c3d8cc09f23b68a31596a05e251",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-idle-lantern-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-idle-lantern-loop.mp4",
+      "bytes": 107501,
+      "sha256": "44dc2aec732d3e18491a99403e65c3423cf21b128da570758c3fd6706ea029d5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-idle-lantern-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.10652,
+      0.85113,
+      0.01117
+    ],
+    "height": 2.141,
+    "floor": -0.01575,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Idle · Lantern (ual-idle-lantern-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-idle-lantern-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

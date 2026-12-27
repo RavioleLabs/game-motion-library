@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-gallop",
+  "label": {
+    "en": "Donkey · Gallop",
+    "fr": "Âne · Galoper",
+    "es": "Burro · Galopar",
+    "de": "Esel · Galopp",
+    "it": "Asino · Galoppo",
+    "pt": "Burro · Galope",
+    "nl": "Ezel · Galop",
+    "pl": "Osioł · Galop",
+    "ru": "Осёл · Галоп",
+    "tr": "Eşek · Dörtnala",
+    "ja": "ロバ · ギャロップ",
+    "ko": "당나귀 · 전력 질주",
+    "zh": "驴 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.5,
+  "channels": 43,
+  "moving": 40,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 24,
+    "rotationDegrees": 37.586251,
+    "translation": 0.005351,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 51.9,
+  "keys": 523,
+  "fingerprint": "1eac0d958041499cc1d22480c1825997e8567cbdea76115dcb8f2e476efc4138",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-gallop.glb",
+      "bytes": 32608,
+      "sha256": "f947246165cec0ff880e2ebc67ad0b550dd5186c862197fcba5f97b5f8665497",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-gallop.glb",
+      "bytes": 250896,
+      "sha256": "7cca766fd27c6f0cfdf363645811352db73a00ff1e71ee43f24e66f129b2139e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-gallop.webp",
+      "bytes": 9114,
+      "sha256": "2996cefe16b5a2e63b374ddbae151e0640abefbaa38a81012c0edcb389686a01",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-gallop.mp4",
+      "bytes": 58386,
+      "sha256": "05a34a8abd1cf845c7c06efade5374c1cdb47dc8a691e30ba9f0c81b15cd24f9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 12,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      -0.02855,
+      1.56703,
+      0.20187
+    ],
+    "height": 6.56447,
+    "floor": -0.09089,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Gallop (wild-donkey-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

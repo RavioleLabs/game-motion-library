@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-attack",
+  "label": {
+    "en": "Shiba Inu · Attack",
+    "fr": "Shiba inu · Attaquer",
+    "es": "Shiba inu · Atacar",
+    "de": "Shiba Inu · Angriff",
+    "it": "Shiba inu · Attacco",
+    "pt": "Shiba inu · Ataque",
+    "nl": "Shiba inu · Aanval",
+    "pl": "Shiba inu · Atak",
+    "ru": "Сиба-ину · Атака",
+    "tr": "Shiba Inu · Saldırı",
+    "ja": "柴犬 · 攻撃",
+    "ko": "시바견 · 공격",
+    "zh": "柴犬 · 攻击"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 27,
+  "moving": 26,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 48.5,
+  "keys": 859,
+  "fingerprint": "5e2e0eb5277b52ef81c0c47a3b672860af0bb5fcd71c5a3487046aa6936a558e",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-attack.glb",
+      "bytes": 33840,
+      "sha256": "7f46cdeb64ced7cf444653ae431be828fdd29ec4f2dcc5d4413946ac40953811",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-attack.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-attack.glb",
+      "bytes": 245644,
+      "sha256": "8680c8787fa5887361bfc763c2ca2802ed806273378a25a81161e8b687209187",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-attack.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-attack.webp",
+      "bytes": 10330,
+      "sha256": "c9b3cf817cba42e53880a1523ea54c5fd903300d6d1c34fab07e680ccfc0826c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-attack.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-attack.mp4",
+      "bytes": 112211,
+      "sha256": "166458c3f8db1ae97f231336587cbaabecbcf44e02ff60098fefe44d505898b7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-attack.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      -0.00496,
+      1.39308,
+      0.52992
+    ],
+    "height": 5.44419,
+    "floor": -0.07048,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Attack (wild-shiba-inu-attack) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-attack",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

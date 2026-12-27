@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-attack",
+  "label": {
+    "en": "Wolf · Attack",
+    "fr": "Loup · Attaquer",
+    "es": "Lobo · Atacar",
+    "de": "Wolf · Angriff",
+    "it": "Lupo · Attacco",
+    "pt": "Lobo · Ataque",
+    "nl": "Wolf · Aanval",
+    "pl": "Wilk · Atak",
+    "ru": "Волк · Атака",
+    "tr": "Kurt · Saldırı",
+    "ja": "オオカミ · 攻撃",
+    "ko": "늑대 · 공격",
+    "zh": "狼 · 攻击"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 33,
+  "moving": 26,
+  "joints": 51,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 49.1,
+  "keys": 865,
+  "fingerprint": "18e3aaccbf3e914cfc09c45986ac1643d2ccaa7d0c4d8a0f90f6bce0e71cab73",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-attack.glb",
+      "bytes": 36532,
+      "sha256": "6257166f53795e421fce6a2d19850a12edccccf06bb562d8793454b251f1db6b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-attack.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-attack.glb",
+      "bytes": 247976,
+      "sha256": "8c27084ac1a3f532d6f46d73f0c897f2ac6c935ccbb45e60bcc29094e80f174d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-attack.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-attack.webp",
+      "bytes": 7606,
+      "sha256": "c873cd779ae4bfa7b301a255c85ef94466b211cd9180ceed41fca3aaad21766e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-attack.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-attack.mp4",
+      "bytes": 98504,
+      "sha256": "cbc1f045387f91766953b966a2b30bdf7214b797929e7bcf118687b80c33a053",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-attack.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.01247,
+      1.13408,
+      -0.04422
+    ],
+    "height": 6.00467,
+    "floor": -0.02955,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Attack (wild-wolf-attack) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-attack",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-unarmed-attack-punch-a",
+  "label": {
+    "en": "Unarmed · Punch · A",
+    "fr": "À mains nues · Coup de poing · A",
+    "es": "Sin armas · Puñetazo · A",
+    "de": "Unbewaffnet · Faustschlag · A",
+    "it": "A mani nude · Pugno · A",
+    "pt": "Sem armas · Soco · A",
+    "nl": "Ongewapend · Vuistslag · A",
+    "pl": "Bez broni · Cios pięścią · A",
+    "ru": "Без оружия · Удар кулаком · A",
+    "tr": "Silahsız · Yumruk · A",
+    "ja": "素手 · パンチ · A",
+    "ko": "맨손 · 주먹질 · A",
+    "zh": "徒手 · 出拳 · A"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Unarmed_Attack_Punch_A",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.166667,
+  "channels": 23,
+  "moving": 20,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 50.6,
+  "keys": 583,
+  "fingerprint": "0bf6077ad4128610f3df308bf05523239f2dce86562cc3aff06582b06f25ef26",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-unarmed-attack-punch-a.glb",
+      "bytes": 19628,
+      "sha256": "99b04fa9f90d23e5912fe27bef7acd539f3d0b9a04b49c4eacc310c564984631",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-unarmed-attack-punch-a.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-unarmed-attack-punch-a.glb",
+      "bytes": 1252072,
+      "sha256": "a37a7fbcd60940a0e11e983d103b7a56e8731ad5d7562e81df3726ec9130a94d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-unarmed-attack-punch-a.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-unarmed-attack-punch-a.webp",
+      "bytes": 9086,
+      "sha256": "4275fadcb28194233c932f01fc9930ffd2910528330f659b3e67024a8de89bcb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-unarmed-attack-punch-a.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-unarmed-attack-punch-a.mp4",
+      "bytes": 113420,
+      "sha256": "62112eef05d5a054792ce18eae1f0858e6f65d922b8422345d5019b84d661c12",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-unarmed-attack-punch-a.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.16986,
+      0.83662,
+      0.37857
+    ],
+    "height": 2.05672,
+    "floor": -0.00888,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Unarmed · Punch · A (kay-melee-unarmed-attack-punch-a) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-unarmed-attack-punch-a",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

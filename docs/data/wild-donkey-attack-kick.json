@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-attack-kick",
+  "label": {
+    "en": "Donkey · Kick",
+    "fr": "Âne · Coup de pied",
+    "es": "Burro · Patada",
+    "de": "Esel · Tritt",
+    "it": "Asino · Calcio",
+    "pt": "Burro · Chute",
+    "nl": "Ezel · Trap",
+    "pl": "Osioł · Kopnięcie",
+    "ru": "Осёл · Удар ногой",
+    "tr": "Eşek · Tekme",
+    "ja": "ロバ · キック",
+    "ko": "당나귀 · 발차기",
+    "zh": "驴 · 踢腿"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Kick",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.791667,
+  "channels": 36,
+  "moving": 35,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 14,
+    "rotationDegrees": 9.442552,
+    "translation": 0.0004,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 86,
+  "keys": 701,
+  "fingerprint": "3931c6c912789b59ebb74f3bdda4394cf0eb9c4214a243a74ef57d35ae4eff76",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-attack-kick.glb",
+      "bytes": 34112,
+      "sha256": "2ba2f722654b82c48e6a1ad3d34415d75dde23f11251bba42f4728e3f034188f",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-attack-kick.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-attack-kick.glb",
+      "bytes": 252380,
+      "sha256": "4490005b15e3678b5999a10791107c2cfb3e5a5ad46ce955fd12221489753f7e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-attack-kick.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-attack-kick.webp",
+      "bytes": 7968,
+      "sha256": "7c0c2183c4fc6d2e020c4ff152dd0798ba9459510a1cee38181fce7025943f3d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-attack-kick.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-attack-kick.mp4",
+      "bytes": 70759,
+      "sha256": "73e74bfb49ad1748f72ba44aaafe64bfd3fae85444cd713a9463e1cb45d9412e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-attack-kick.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      0.09598,
+      1.81242,
+      -0.15596
+    ],
+    "height": 7.0988,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Kick (wild-donkey-attack-kick) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-attack-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

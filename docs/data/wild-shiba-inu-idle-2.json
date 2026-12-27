@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-idle-2",
+  "label": {
+    "en": "Shiba Inu · Idle · 2",
+    "fr": "Shiba inu · Repos · 2",
+    "es": "Shiba inu · Reposo · 2",
+    "de": "Shiba Inu · Ruhe · 2",
+    "it": "Shiba inu · Riposo · 2",
+    "pt": "Shiba inu · Repouso · 2",
+    "nl": "Shiba inu · Rust · 2",
+    "pl": "Shiba inu · Spoczynek · 2",
+    "ru": "Сиба-ину · Покой · 2",
+    "tr": "Shiba Inu · Bekleme · 2",
+    "ja": "柴犬 · 待機 · 2",
+    "ko": "시바견 · 대기 · 2",
+    "zh": "柴犬 · 待机 · 2"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 22,
+  "moving": 22,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.1,
+  "keys": 1782,
+  "fingerprint": "786599d48735f8c14f8b9b7c1a03bbe103e6c981e7ff1115f82888c6a4db0139",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-idle-2.glb",
+      "bytes": 47496,
+      "sha256": "9449c79917f0ed1fc4cf24a1f5662c6d316c4702f85eb70348817df3dc79d7e8",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-idle-2.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-idle-2.glb",
+      "bytes": 259276,
+      "sha256": "0ccb83fa9274b318bd04180d499fdeb51f4f89474334c0802a9fa22ee49063e0",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-idle-2.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-idle-2.webp",
+      "bytes": 12898,
+      "sha256": "b79a4be8c8722d738324970cbbb165c262840d57a3238ce37fee3332c1116276",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-idle-2.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-idle-2.mp4",
+      "bytes": 129016,
+      "sha256": "4bc9c000949d70f36659f9136907a3000323e3f4186c0c6b843dad4a9d7dc8d7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-idle-2.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      0.0608,
+      1.43226,
+      0.48431
+    ],
+    "height": 4.28237,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Idle · 2 (wild-shiba-inu-idle-2) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-idle-2",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "studio-play-flute",
+  "label": {
+    "en": "Play flute",
+    "fr": "Jouer de la flûte",
+    "es": "Tocar la flauta",
+    "de": "Flöte spielen",
+    "it": "Suonare il flauto",
+    "pt": "Tocar flauta",
+    "nl": "Fluitspelen",
+    "pl": "Gra na flecie",
+    "ru": "Играть на флейте",
+    "tr": "Flüt çalma",
+    "ja": "フルートを吹く",
+    "ko": "플루트 연주",
+    "zh": "吹长笛"
+  },
+  "category": "social",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Jouer de la flûte",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "flute"
+  ],
+  "angle": 0.62,
+  "duration": 4,
+  "channels": 46,
+  "moving": 36,
+  "joints": 52,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 9.2,
+  "keys": 4366,
+  "fingerprint": "a5f0869dc8a27905a478a6656e7c291ba41f5627181f9fd4888f990f0f750ea2",
+  "files": {
+    "motion": {
+      "path": "clips/studio-play-flute.glb",
+      "bytes": 89652,
+      "sha256": "07741dcdf93c0ed0846babde0172cdd6dfa4431b8024da51bc9427b124066e8c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-play-flute.glb"
+    },
+    "model": {
+      "path": "models/studio-play-flute.glb",
+      "bytes": 1302840,
+      "sha256": "2bca81a00f050e25dd3e9c5143cc8f8d740640d66bd7054af449b5e0d342efe1",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-play-flute.glb"
+    },
+    "poster": {
+      "path": "posters/studio-play-flute.webp",
+      "bytes": 10438,
+      "sha256": "02a6666a397f43cb36497878994d43ecf17708c4afdd87b0821b138b16e1af35",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-play-flute.webp"
+    },
+    "preview": {
+      "path": "previews/studio-play-flute.mp4",
+      "bytes": 68390,
+      "sha256": "045bb36a60b353e605324e308316f11b5ca538571b20a921708150f8b3d5ea79",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 96,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-play-flute.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0049,
+      0.90793,
+      0.10234
+    ],
+    "height": 2.12921,
+    "floor": 0,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Play flute (studio-play-flute) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-play-flute",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

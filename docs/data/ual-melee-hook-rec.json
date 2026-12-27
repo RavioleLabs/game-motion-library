@@ -1,0 +1,97 @@
+{
+  "id": "ual-melee-hook-rec",
+  "label": {
+    "en": "Hook punch · Recovery",
+    "fr": "Crochet · Retour en garde",
+    "es": "Gancho · Recuperación",
+    "de": "Haken · Erholung",
+    "it": "Gancio · Recupero",
+    "pt": "Gancho · Recuperação",
+    "nl": "Hoekstoot · Herstel",
+    "pl": "Sierpowy · Powrót",
+    "ru": "Хук · Возврат",
+    "tr": "Kroşe · Toparlanma",
+    "ja": "フック · 復帰",
+    "ko": "훅 · 회복",
+    "zh": "摆拳 · 收招"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Melee_Hook_Rec",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -0.89,
+  "duration": 0.6,
+  "channels": 51,
+  "moving": 18,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 18,
+    "rotationDegrees": 108.487172,
+    "translation": 0.430555,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 9.9,
+  "keys": 501,
+  "fingerprint": "e3da9cfca8bb16cb2819e10360e6782fe577853632e157c456ad7e1ffb671785",
+  "files": {
+    "motion": {
+      "path": "clips/ual-melee-hook-rec.glb",
+      "bytes": 34136,
+      "sha256": "99c008e49862f2d1de6433b66f863cba37816f234b3524c7068aac1ac0144ebc",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-melee-hook-rec.glb"
+    },
+    "model": {
+      "path": "models/ual-melee-hook-rec.glb",
+      "bytes": 1250424,
+      "sha256": "357d0ff8521e5bd1b12edcced9997e4a59b0206d0b957d0472c382343efdc814",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-melee-hook-rec.glb"
+    },
+    "poster": {
+      "path": "posters/ual-melee-hook-rec.webp",
+      "bytes": 8842,
+      "sha256": "b4811cd01f8873a1bfcc3cfbf191829152e9b538f3e58445038de1334887efa3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-melee-hook-rec.webp"
+    },
+    "preview": {
+      "path": "previews/ual-melee-hook-rec.mp4",
+      "bytes": 59811,
+      "sha256": "3b3738b6a061a83c3ef6e1f6dce08a570927ee5b168de89bf72c9d7f4d5c4b04",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 14,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-melee-hook-rec.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00865,
+      0.82206,
+      0.29803
+    ],
+    "height": 2.05575,
+    "floor": -0.02993,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Hook punch · Recovery (ual-melee-hook-rec) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-melee-hook-rec",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

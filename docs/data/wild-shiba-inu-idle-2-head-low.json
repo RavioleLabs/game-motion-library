@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-idle-2-head-low",
+  "label": {
+    "en": "Shiba Inu · Idle · 2 · Head lowered",
+    "fr": "Shiba inu · Repos · 2 · Tête baissée",
+    "es": "Shiba inu · Reposo · 2 · Cabeza baja",
+    "de": "Shiba Inu · Ruhe · 2 · Kopf gesenkt",
+    "it": "Shiba inu · Riposo · 2 · Testa bassa",
+    "pt": "Shiba inu · Repouso · 2 · Cabeça baixa",
+    "nl": "Shiba inu · Rust · 2 · Kop omlaag",
+    "pl": "Shiba inu · Spoczynek · 2 · Głowa w dół",
+    "ru": "Сиба-ину · Покой · 2 · Голова опущена",
+    "tr": "Shiba Inu · Bekleme · 2 · Baş aşağı",
+    "ja": "柴犬 · 待機 · 2 · 頭を下げる",
+    "ko": "시바견 · 대기 · 2 · 머리 숙임",
+    "zh": "柴犬 · 待机 · 2 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2_HeadLow",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 4,
+  "channels": 21,
+  "moving": 21,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.7,
+  "keys": 2037,
+  "fingerprint": "f08b7afb0d440c8256147e358fd782f62cf29785d9cce0f66b68b2bbd080c23e",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-idle-2-head-low.glb",
+      "bytes": 51676,
+      "sha256": "16b37f8ae2133ae14299aa406059978c3c07b5f70b60ffb5437da825d052a9a8",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-idle-2-head-low.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-idle-2-head-low.glb",
+      "bytes": 263464,
+      "sha256": "700f8c1dbcf0f58eba4d002148ffc45bea1a9a52ffa716dd2994b3db44aa35d3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-idle-2-head-low.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-idle-2-head-low.webp",
+      "bytes": 13028,
+      "sha256": "2a3b1fdd1f6739b43d7f58c3aae04859d0017a701a05500919052b15ce03cca0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-idle-2-head-low.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-idle-2-head-low.mp4",
+      "bytes": 126148,
+      "sha256": "25509a5b8eceb14b651de1cf7351e630fb2e47d468b47b60057e3e5ee657952d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 96,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-idle-2-head-low.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      0.01994,
+      1.4288,
+      0.60404
+    ],
+    "height": 4.53323,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Idle · 2 · Head lowered (wild-shiba-inu-idle-2-head-low) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-idle-2-head-low",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "craft-dine",
+  "label": {
+    "en": "Dine at a table",
+    "fr": "Manger à table",
+    "es": "Comer a la mesa",
+    "de": "Am Tisch essen",
+    "it": "Mangiare a tavola",
+    "pt": "Comer à mesa",
+    "nl": "Aan tafel eten",
+    "pl": "Posiłek przy stole",
+    "ru": "Есть за столом",
+    "tr": "Masada yemek",
+    "ja": "食卓で食べる",
+    "ko": "식탁에서 먹기",
+    "zh": "用餐"
+  },
+  "category": "daily",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "À table",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.4,
+  "channels": 11,
+  "moving": 7,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 0.000004,
+    "translation": 0.003983,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 2.7,
+  "keys": 725,
+  "fingerprint": "53d4a7b209e422ab70a7166e075e7b9da881e92f93408154b52f252f9f21da00",
+  "files": {
+    "motion": {
+      "path": "clips/craft-dine.glb",
+      "bytes": 15400,
+      "sha256": "e17dd5565ae9771aa65afde818e535b8592cc694d96b27f57d9252b55a81996d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-dine.glb"
+    },
+    "model": {
+      "path": "models/craft-dine.glb",
+      "bytes": 1255552,
+      "sha256": "b91251066c40874e06e33af854a678f792f216580764dd99517a272e899a6eb8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-dine.glb"
+    },
+    "poster": {
+      "path": "posters/craft-dine.webp",
+      "bytes": 12378,
+      "sha256": "f0bdadca234de287b15fb9bedcb85b45431b273d5d5e254adf71da01e24c2bf7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-dine.webp"
+    },
+    "preview": {
+      "path": "previews/craft-dine.mp4",
+      "bytes": 132984,
+      "sha256": "5e9290ac2c4f9b5bf0421ffd8c3d801897ae5b3eef049b09ece118b7a41c6bb9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 82,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-dine.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.03705,
+      0.70355,
+      0.29122
+    ],
+    "height": 1.72692,
+    "floor": -0.00388,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dine at a table (craft-dine) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-dine",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

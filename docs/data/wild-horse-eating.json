@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-eating",
+  "label": {
+    "en": "Horse · Eat",
+    "fr": "Cheval · Manger",
+    "es": "Caballo · Comer",
+    "de": "Pferd · Essen",
+    "it": "Cavallo · Mangiare",
+    "pt": "Cavalo · Comer",
+    "nl": "Paard · Eten",
+    "pl": "Koń · Jedzenie",
+    "ru": "Лошадь · Есть",
+    "tr": "At · Yeme",
+    "ja": "馬 · 食べる",
+    "ko": "말 · 먹기",
+    "zh": "马 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6,
+  "channels": 27,
+  "moving": 26,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 23.564168,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.2,
+  "keys": 3771,
+  "fingerprint": "3f47bb085ca6f4105817a663e7c40ac1223ff252150736b50c8401bd8fb26b74",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-eating.glb",
+      "bytes": 80528,
+      "sha256": "16b93af76dfa6d96e43079ea0e9a1253fd49482b8a72d8c8da61c55cab4d857b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-eating.glb",
+      "bytes": 316952,
+      "sha256": "641bac45938cc83041bced7c4f82065602d415124b5dd90ae12f802bf83fa8aa",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-eating.webp",
+      "bytes": 12306,
+      "sha256": "89659f9c8f2fe221e4e1e46ee277c9853209722514ddb417759cc21a74ba62d9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-eating.mp4",
+      "bytes": 252709,
+      "sha256": "138893d7c3ebc4c5d974a486d8b3e97a88c9bb0d9476aefab14330edba94bea0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 144,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-eating.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      -0.16146,
+      2.17139,
+      0.39909
+    ],
+    "height": 6.83717,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Eat (wild-horse-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

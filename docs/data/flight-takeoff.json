@@ -1,0 +1,97 @@
+{
+  "id": "flight-takeoff",
+  "label": {
+    "en": "Take off",
+    "fr": "Décoller",
+    "es": "Despegar",
+    "de": "Abheben",
+    "it": "Decollare",
+    "pt": "Decolar",
+    "nl": "Opstijgen",
+    "pl": "Start",
+    "ru": "Взлёт",
+    "tr": "Kalkış",
+    "ja": "離陸",
+    "ko": "이륙",
+    "zh": "起飞"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "takeoff",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.2,
+  "channels": 17,
+  "moving": 17,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 17,
+    "rotationDegrees": 44.668573,
+    "translation": 0.75,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 6.9,
+  "keys": 1003,
+  "fingerprint": "42dde410d7225ff2a3ba81c1bb31ccf034d3e0d51624a97ddf29a3eacf3d6698",
+  "files": {
+    "motion": {
+      "path": "clips/flight-takeoff.glb",
+      "bytes": 20788,
+      "sha256": "48be731a79bb016a0958308f401e78f5f75d75172770aa8049d2a189ac651969",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-takeoff.glb"
+    },
+    "model": {
+      "path": "models/flight-takeoff.glb",
+      "bytes": 1252340,
+      "sha256": "5dec27c3ec0888e5059e09dc40d9d76c9c66a2e291ae1af628a11f72f490df5a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-takeoff.glb"
+    },
+    "poster": {
+      "path": "posters/flight-takeoff.webp",
+      "bytes": 8924,
+      "sha256": "4b8e24ecfb0f8a6e71be6e66bee67fc0cfbf74e0069d7536236e0a1755a7a694",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-takeoff.webp"
+    },
+    "preview": {
+      "path": "previews/flight-takeoff.mp4",
+      "bytes": 85406,
+      "sha256": "4dc0b205b98e82dfba2fcbdd4ad6fbc1b2c6e58a191432554cd385ba02958b89",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 29,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-takeoff.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03747,
+      1.05671,
+      -0.12818
+    ],
+    "height": 2.55372,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Take off (flight-takeoff) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-takeoff",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-2h-attack-spinning",
+  "label": {
+    "en": "Two hands · Spin attack · Repeated",
+    "fr": "Deux mains · Attaque tournante · Répété",
+    "es": "Dos manos · Ataque giratorio · Repetido",
+    "de": "Beidhändig · Drehangriff · Wiederholt",
+    "it": "Due mani · Attacco rotante · Ripetuto",
+    "pt": "Duas mãos · Ataque giratório · Repetido",
+    "nl": "Tweehandig · Draaiende aanval · Herhaald",
+    "pl": "Dwie ręce · Atak obrotowy · Powtarzane",
+    "ru": "Двумя руками · Атака с разворотом · Повтор",
+    "tr": "Çift el · Dönerek saldırı · Tekrarlı",
+    "ja": "両手 · 回転攻撃 · 反復",
+    "ko": "두 손 · 회전 공격 · 반복",
+    "zh": "双手 · 旋转攻击 · 重复"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_2H_Attack_Spinning",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.666667,
+  "channels": 24,
+  "moving": 19,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 24.7,
+  "keys": 328,
+  "fingerprint": "2749ac4ec7a43eabb0f21da8e4600bfd74860e3eed19ebc9d594a3edb908fe12",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-2h-attack-spinning.glb",
+      "bytes": 15868,
+      "sha256": "2f324547bdb755ca2989daa39fe5b0dcfe651987fe0e0effd37d50859b463c5e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-2h-attack-spinning.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-2h-attack-spinning.glb",
+      "bytes": 1247504,
+      "sha256": "7023a16d1bf2160dd8b667270345dfd862f76ff7e50dea3613ae15e654c336f2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-2h-attack-spinning.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-2h-attack-spinning.webp",
+      "bytes": 8096,
+      "sha256": "b0137238e942e63cc535646522cd686ae68d1360995d7171da188093e4ddf553",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-2h-attack-spinning.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-2h-attack-spinning.mp4",
+      "bytes": 77065,
+      "sha256": "385cf5b6014ad1c74c9de4cfad3ff5e537f58182ee0a764b058bbc5c9d13502e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-2h-attack-spinning.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01883,
+      0.85012,
+      -0.06486
+    ],
+    "height": 2.06718,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Two hands · Spin attack · Repeated (kay-melee-2h-attack-spinning) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-2h-attack-spinning",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

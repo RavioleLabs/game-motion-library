@@ -1,0 +1,99 @@
+{
+  "id": "studio-drink",
+  "label": {
+    "en": "Drink",
+    "fr": "Boire",
+    "es": "Beber",
+    "de": "Trinken",
+    "it": "Bere",
+    "pt": "Beber",
+    "nl": "Drinken",
+    "pl": "Picie",
+    "ru": "Пить",
+    "tr": "İçme",
+    "ja": "飲む",
+    "ko": "마시기",
+    "zh": "喝水"
+  },
+  "category": "daily",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Boire",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "mug"
+  ],
+  "angle": 0.62,
+  "duration": 5.2,
+  "channels": 42,
+  "moving": 13,
+  "joints": 52,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 7.2,
+  "keys": 2070,
+  "fingerprint": "f55aefdae86fd1706d155c3e37f87c4258e32e4c2549b627c6ad41a5669374cc",
+  "files": {
+    "motion": {
+      "path": "clips/studio-drink.glb",
+      "bytes": 52260,
+      "sha256": "30d31bc41b2f9feaeb441189da29db6b524a1a4430756eb1f6b21df3b3cd81d5",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-drink.glb"
+    },
+    "model": {
+      "path": "models/studio-drink.glb",
+      "bytes": 1279016,
+      "sha256": "26c28d7489f83826ef171073d29b76e54520e1716258d00e0d563e2af30a32ff",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-drink.glb"
+    },
+    "poster": {
+      "path": "posters/studio-drink.webp",
+      "bytes": 9788,
+      "sha256": "1545ce92ccd9260ba5cb0dce129528054275b3d48ce208ab961059b6abfb16e3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-drink.webp"
+    },
+    "preview": {
+      "path": "previews/studio-drink.mp4",
+      "bytes": 94146,
+      "sha256": "6eaf65546bee42b796d794ade34dbf7e2ee0f976fcca5dac8d120ac6b7265925",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 125,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-drink.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0317,
+      0.90512,
+      0.1252
+    ],
+    "height": 2.14958,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Drink (studio-drink) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-drink",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

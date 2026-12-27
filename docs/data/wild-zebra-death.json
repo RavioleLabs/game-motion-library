@@ -1,0 +1,97 @@
+{
+  "id": "wild-zebra-death",
+  "label": {
+    "en": "Zebra · Death",
+    "fr": "Zèbre · Mort",
+    "es": "Cebra · Muerte",
+    "de": "Zebra · Tod",
+    "it": "Zebra · Morte",
+    "pt": "Zebra · Morte",
+    "nl": "Zebra · Dood",
+    "pl": "Zebra · Śmierć",
+    "ru": "Зебра · Смерть",
+    "tr": "Zebra · Ölüm",
+    "ja": "シマウマ · 死亡",
+    "ko": "얼룩말 · 사망",
+    "zh": "斑马 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-zebra",
+  "rigHash": "143b87a66b9a411f",
+  "species": "zebra",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.083333,
+  "channels": 31,
+  "moving": 31,
+  "joints": 28,
+  "endpoints": {
+    "match": false,
+    "failing": 29,
+    "rotationDegrees": 113.297955,
+    "translation": 0.018857,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.6,
+  "keys": 837,
+  "fingerprint": "388fd751f5445fc41f124eda59efce03cc62a583ed349d11db65f9136765b129",
+  "files": {
+    "motion": {
+      "path": "clips/wild-zebra-death.glb",
+      "bytes": 28424,
+      "sha256": "16e858e0f605146e7d7e08010749e22e191d6f24929bed6ff8ba0b94c61f8427",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-zebra-death.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-zebra-death.glb",
+      "bytes": 218804,
+      "sha256": "708f5bdd257a75995e3e5a8b14e7c83d12e9bdde8fba5e10d328d4f80afac0ac",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-zebra-death.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-zebra-death.webp",
+      "bytes": 11268,
+      "sha256": "73fc0393a4bd99e37a38d665b096bb74abaee0f3b74a3cecf7f6eb36e6b69f57",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-zebra-death.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-zebra-death.mp4",
+      "bytes": 135942,
+      "sha256": "8898d980ebb785141ccd0753b5ddb12c766297791e02ed90fe3c5f637f27202d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 26,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-zebra-death.mp4"
+    }
+  },
+  "previewRig": "wild-zebra",
+  "display": {
+    "center": [
+      2.13019,
+      3.52452,
+      1.00958
+    ],
+    "height": 11.57353,
+    "floor": -0.45921,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Zebra · Death (wild-zebra-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-zebra-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

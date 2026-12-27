@@ -1,0 +1,97 @@
+{
+  "id": "wild-husky-gallop",
+  "label": {
+    "en": "Husky · Gallop",
+    "fr": "Husky · Galoper",
+    "es": "Husky · Galopar",
+    "de": "Husky · Galopp",
+    "it": "Husky · Galoppo",
+    "pt": "Husky · Galope",
+    "nl": "Husky · Galop",
+    "pl": "Husky · Galop",
+    "ru": "Хаски · Галоп",
+    "tr": "Husky · Dörtnala",
+    "ja": "ハスキー · ギャロップ",
+    "ko": "허스키 · 전력 질주",
+    "zh": "哈士奇 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-husky",
+  "rigHash": "e19266f3f9cc1c76",
+  "species": "husky",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.541667,
+  "channels": 43,
+  "moving": 40,
+  "joints": 49,
+  "endpoints": {
+    "match": false,
+    "failing": 17,
+    "rotationDegrees": 18.776578,
+    "translation": 0.001775,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 86.2,
+  "keys": 563,
+  "fingerprint": "df97b81e35527380ff6a4e0455150ae27083d9f62137df65c4bb8af13f51fd6e",
+  "files": {
+    "motion": {
+      "path": "clips/wild-husky-gallop.glb",
+      "bytes": 33704,
+      "sha256": "4c115984cdf96c6ba2a287ff58f51704ee62331abf10be8b4c430d68bae6a972",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-husky-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-husky-gallop.glb",
+      "bytes": 241372,
+      "sha256": "d8015dd3172ec4cf1194bfe6acd86d592a0d12bf18945483bf005ad7d2685be5",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-husky-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-husky-gallop.webp",
+      "bytes": 9852,
+      "sha256": "1cf3346ebbaf94c3af361b7fb54ae83eff498a5db25dcb30b79fa953220a071c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-husky-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-husky-gallop.mp4",
+      "bytes": 72383,
+      "sha256": "71d8ed88e1d5c829d079740f66097df9bc0a6edf8cafb861510fd8f42fc0c43c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-husky-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-husky",
+  "display": {
+    "center": [
+      -0.1102,
+      1.61219,
+      0.33112
+    ],
+    "height": 4.88037,
+    "floor": -0.06709,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Husky · Gallop (wild-husky-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-husky-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

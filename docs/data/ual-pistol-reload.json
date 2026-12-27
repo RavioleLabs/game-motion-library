@@ -1,0 +1,97 @@
+{
+  "id": "ual-pistol-reload",
+  "label": {
+    "en": "Pistol · Reload",
+    "fr": "Pistolet · Recharger",
+    "es": "Pistola · Recargar",
+    "de": "Pistole · Nachladen",
+    "it": "Pistola · Ricaricare",
+    "pt": "Pistola · Recarregar",
+    "nl": "Pistool · Herladen",
+    "pl": "Pistolet · Przeładowanie",
+    "ru": "Пистолет · Перезарядка",
+    "tr": "Tabanca · Şarjör değiştirme",
+    "ja": "拳銃 · リロード",
+    "ko": "권총 · 재장전",
+    "zh": "手枪 · 装填"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Pistol_Reload",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.666667,
+  "channels": 50,
+  "moving": 35,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 16.7,
+  "keys": 2400,
+  "fingerprint": "5129c68dd3152c231fac71b2977e4f18e55b8fc222cd260b477ae21fc4956521",
+  "files": {
+    "motion": {
+      "path": "clips/ual-pistol-reload.glb",
+      "bytes": 64372,
+      "sha256": "d4198a59073e76b7fe1d9e8560510028b1c35eb075f495ea902011a00c335b0e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-pistol-reload.glb"
+    },
+    "model": {
+      "path": "models/ual-pistol-reload.glb",
+      "bytes": 1280636,
+      "sha256": "b1db53db5e1b711da7ab625f5c0beb89a5f45144ec29c841df26a2567d0568f2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-pistol-reload.glb"
+    },
+    "poster": {
+      "path": "posters/ual-pistol-reload.webp",
+      "bytes": 9840,
+      "sha256": "a69fe5c8712a50cdb58bbff0f79ad3f9af1d3e4b145efa41f0f8ac1605bea2dc",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-pistol-reload.webp"
+    },
+    "preview": {
+      "path": "previews/ual-pistol-reload.mp4",
+      "bytes": 81698,
+      "sha256": "8e143f8efc143dba15e1150cbdc077350ae5fd24dcad9b5c4f73d01803becf39",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-pistol-reload.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.04422,
+      0.86058,
+      0.03828
+    ],
+    "height": 2.1201,
+    "floor": -0.00285,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pistol · Reload (ual-pistol-reload) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-pistol-reload",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

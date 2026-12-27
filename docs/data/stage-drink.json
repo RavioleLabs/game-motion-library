@@ -1,0 +1,97 @@
+{
+  "id": "stage-drink",
+  "label": {
+    "en": "Drink",
+    "fr": "Boire",
+    "es": "Beber",
+    "de": "Trinken",
+    "it": "Bere",
+    "pt": "Beber",
+    "nl": "Drinken",
+    "pl": "Picie",
+    "ru": "Пить",
+    "tr": "İçme",
+    "ja": "飲む",
+    "ko": "마시기",
+    "zh": "喝水"
+  },
+  "category": "daily",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Boire",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 5.8,
+  "channels": 9,
+  "moving": 5,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3,
+  "keys": 879,
+  "fingerprint": "c5160945a7c331c3bc48822e5f952723c5cf8fd0cc9b2be2ef062634a20f1375",
+  "files": {
+    "motion": {
+      "path": "clips/stage-drink.glb",
+      "bytes": 17432,
+      "sha256": "beb07dacfdd2375b2c12393a155f1bb0730eed2dc30ffd3ffc7de195dcec3755",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-drink.glb"
+    },
+    "model": {
+      "path": "models/stage-drink.glb",
+      "bytes": 1253892,
+      "sha256": "84eba35ad019e280fb746038b0cd70dcc36f1509d94c26a414e6fb6318ff7c85",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-drink.glb"
+    },
+    "poster": {
+      "path": "posters/stage-drink.webp",
+      "bytes": 9978,
+      "sha256": "9db5cf553544e6a8d67a175e6df4d865b93110948af4be628a6aaf8cc6b03060",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-drink.webp"
+    },
+    "preview": {
+      "path": "previews/stage-drink.mp4",
+      "bytes": 83784,
+      "sha256": "84daca5f667589a444670cbcb5bdc1b07b99c96530c056a4363cd7438af62330",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 139,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-drink.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.08735,
+      0.9164,
+      0.2043
+    ],
+    "height": 2.16097,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Drink (stage-drink) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-drink",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

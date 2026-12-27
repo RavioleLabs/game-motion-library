@@ -1,0 +1,108 @@
+{
+  "id": "ual-roll",
+  "label": {
+    "en": "Roll",
+    "fr": "Roulade",
+    "es": "Rodar",
+    "de": "Rolle",
+    "it": "Capriola",
+    "pt": "Rolamento",
+    "nl": "Koprol",
+    "pl": "Przewrót",
+    "ru": "Кувырок",
+    "tr": "Takla",
+    "ja": "ローリング",
+    "ko": "구르기",
+    "zh": "翻滚"
+  },
+  "category": "agility",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Roll",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.466667,
+  "channels": 52,
+  "moving": 50,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 32,
+    "rotationDegrees": 104.35262,
+    "translation": 0.38067,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 73.8,
+  "keys": 2252,
+  "fingerprint": "21d45907d786a83b6374a058e1bda11941dd7cef873fd59697867e906822a5b7",
+  "files": {
+    "motion": {
+      "path": "clips/ual-roll.glb",
+      "bytes": 62424,
+      "sha256": "df4a1ddc1980821be97b1b68292f243d2807d233284623076eddf6630db34e77",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-roll.glb"
+    },
+    "model": {
+      "path": "models/ual-roll.glb",
+      "bytes": 1278688,
+      "sha256": "6ae8a1de0419b5678ffa36f1f47a8df7844f3472b06e3932d6a2c4932d39b117",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-roll.glb"
+    },
+    "poster": {
+      "path": "posters/ual-roll.webp",
+      "bytes": 8672,
+      "sha256": "3dde18a933c3c8b4ba3b2c46fb35a1fc3e7a3f67b3f756fa47dd3e14e6c58507",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-roll.webp"
+    },
+    "preview": {
+      "path": "previews/ual-roll.mp4",
+      "bytes": 153600,
+      "sha256": "c75eb3104c45143258c927df905835c35cf0d1e4f43636cb69937e90595be2f2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 35,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-roll.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-roll.mp4",
+      "bytes": 434183,
+      "sha256": "4f050dd96c7d1e856bc72ae493ed85c455bff7cdf3b0cbeb089ba7cb310413be",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 44,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-roll.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00471,
+      0.85783,
+      -0.04253
+    ],
+    "height": 2.13904,
+    "floor": -0.01426,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Roll (ual-roll) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-roll",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

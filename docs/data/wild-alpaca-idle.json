@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-idle",
+  "label": {
+    "en": "Alpaca · Idle",
+    "fr": "Alpaga · Repos",
+    "es": "Alpaca · Reposo",
+    "de": "Alpaka · Ruhe",
+    "it": "Alpaca · Riposo",
+    "pt": "Alpaca · Repouso",
+    "nl": "Alpaca · Rust",
+    "pl": "Alpaka · Spoczynek",
+    "ru": "Альпака · Покой",
+    "tr": "Alpaka · Bekleme",
+    "ja": "アルパカ · 待機",
+    "ko": "알파카 · 대기",
+    "zh": "羊驼 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 4.166667,
+  "channels": 23,
+  "moving": 23,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.5,
+  "keys": 2323,
+  "fingerprint": "7f71d3acf7743eaebbdb290adabee8a080071d7522ad46032ab8d339a4ad764f",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-idle.glb",
+      "bytes": 55484,
+      "sha256": "08106f9c99e9e89648eb26ce46a704a601e80044691f9aa3288bd30ce037c590",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-idle.glb",
+      "bytes": 278084,
+      "sha256": "8ad296e77d3bec5bffdaaf8c47c126020822bdbcfe831ee9050f0d3d4ec85e8e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-idle.webp",
+      "bytes": 10496,
+      "sha256": "c4b2eec781bcad7b117ce9ebc4b60508af824f5f902b31853d5550db7d2f568d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-idle.mp4",
+      "bytes": 116758,
+      "sha256": "892a60923963fe85b7588beb01ded69034333202043bb5bffd8bc7ffdfb16a92",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 100,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-idle.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      -0.02977,
+      2.55621,
+      0.34636
+    ],
+    "height": 6.23996,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Idle (wild-alpaca-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

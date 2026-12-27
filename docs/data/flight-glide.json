@@ -1,0 +1,97 @@
+{
+  "id": "flight-glide",
+  "label": {
+    "en": "Glide",
+    "fr": "Planer",
+    "es": "Planear",
+    "de": "Gleiten",
+    "it": "Planare",
+    "pt": "Planar",
+    "nl": "Zweven",
+    "pl": "Szybowanie",
+    "ru": "Планировать",
+    "tr": "Süzülme",
+    "ja": "滑空",
+    "ko": "활공",
+    "zh": "滑翔"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "glide",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.4,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 17.704692,
+    "translation": 0.054099,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.9,
+  "keys": 1856,
+  "fingerprint": "02cfb94f3376a8b00683a8927fa9b187bd1f87bcfa1cc100e9da9a2e9387012e",
+  "files": {
+    "motion": {
+      "path": "clips/flight-glide.glb",
+      "bytes": 34492,
+      "sha256": "ab666e6d334100ebd91d6f2986f1d19deb0c8d7aaa6cc5c443201bcba39b7156",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-glide.glb"
+    },
+    "model": {
+      "path": "models/flight-glide.glb",
+      "bytes": 1263300,
+      "sha256": "ee15e370bac0e26accb2acabb604f03222b492912e94d5294b5b132981e3774e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-glide.glb"
+    },
+    "poster": {
+      "path": "posters/flight-glide.webp",
+      "bytes": 10858,
+      "sha256": "172b01bf2e049b4df3ade1efafa65750602b0c63c606bb1c4108be0a3a973ba4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-glide.webp"
+    },
+    "preview": {
+      "path": "previews/flight-glide.mp4",
+      "bytes": 204209,
+      "sha256": "98c318ff65c2a4c34b5633943ad5deaee85e059554e3fcda20be3a3bc3ae0610",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 58,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-glide.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02997,
+      0.7717,
+      -0.18412
+    ],
+    "height": 1.9923,
+    "floor": -0.0826,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Glide (flight-glide) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-glide",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

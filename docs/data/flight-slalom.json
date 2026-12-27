@@ -1,0 +1,97 @@
+{
+  "id": "flight-slalom",
+  "label": {
+    "en": "Slalom",
+    "fr": "Slalom",
+    "es": "Eslalon",
+    "de": "Slalom",
+    "it": "Slalom",
+    "pt": "Slalom",
+    "nl": "Slalom",
+    "pl": "Slalom",
+    "ru": "Слалом",
+    "tr": "Slalom",
+    "ja": "スラローム",
+    "ko": "지그재그",
+    "zh": "蛇形飞行"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "slalom",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.3,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 14.300878,
+    "translation": 0.049929,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3,
+  "keys": 1776,
+  "fingerprint": "4b08e2091581de8c3baf2dfa00c99fec36c7a86fde2cb16f3a370d7554afa66a",
+  "files": {
+    "motion": {
+      "path": "clips/flight-slalom.glb",
+      "bytes": 33212,
+      "sha256": "bd056a5528c598d820627f3030ac84e07c08e34a8e3d691741f8896e2000bcdd",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-slalom.glb"
+    },
+    "model": {
+      "path": "models/flight-slalom.glb",
+      "bytes": 1262388,
+      "sha256": "c5418ee276cce9981f26496ab68dd1a1b543bb0b11d5f0cc53723d131b85adc7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-slalom.glb"
+    },
+    "poster": {
+      "path": "posters/flight-slalom.webp",
+      "bytes": 10716,
+      "sha256": "4347ab68c24ff8f8afc1bd8edbc9f90baa5cb74db3e1a75415a31f1d37d9bbe2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-slalom.webp"
+    },
+    "preview": {
+      "path": "previews/flight-slalom.mp4",
+      "bytes": 230703,
+      "sha256": "56cc5cc00f823e81e6c3cc6deef14cf58111a76a1e917e0e925846951c145034",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 55,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-slalom.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.06591,
+      0.70542,
+      -0.14461
+    ],
+    "height": 1.88019,
+    "floor": -0.08045,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Slalom (flight-slalom) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-slalom",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

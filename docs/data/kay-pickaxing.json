@@ -1,0 +1,97 @@
+{
+  "id": "kay-pickaxing",
+  "label": {
+    "en": "Pickaxe · Repeated",
+    "fr": "Pioche · Répété",
+    "es": "Pico · Repetido",
+    "de": "Spitzhacke · Wiederholt",
+    "it": "Piccone · Ripetuto",
+    "pt": "Picareta · Repetido",
+    "nl": "Houweel · Herhaald",
+    "pl": "Kilof · Powtarzane",
+    "ru": "Кирка · Повтор",
+    "tr": "Kazma · Tekrarlı",
+    "ja": "つるはし · 反復",
+    "ko": "곡괭이 · 반복",
+    "zh": "镐 · 重复"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Pickaxing",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.708333,
+  "channels": 20,
+  "moving": 16,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.204553,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 27.2,
+  "keys": 1444,
+  "fingerprint": "af570fa3ac40f1a7993bf67343b7eab644bfda62998f6e13858ef2088b67fd5b",
+  "files": {
+    "motion": {
+      "path": "clips/kay-pickaxing.glb",
+      "bytes": 33244,
+      "sha256": "59853b3623de76648806c1e90b26e5d8029abd9c6e8ce4e3df322b365f777c28",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-pickaxing.glb"
+    },
+    "model": {
+      "path": "models/kay-pickaxing.glb",
+      "bytes": 1271616,
+      "sha256": "ab814519422c410fdc7553107c885f719b610a36b393894624bf1c38ac0f6fbb",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-pickaxing.glb"
+    },
+    "poster": {
+      "path": "posters/kay-pickaxing.webp",
+      "bytes": 9546,
+      "sha256": "c2752c0a85a24cc8b6df0c999b3d919180ab44e447abc29c0ddfee6e667af8b3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-pickaxing.webp"
+    },
+    "preview": {
+      "path": "previews/kay-pickaxing.mp4",
+      "bytes": 212407,
+      "sha256": "ec8804535aaad0f1ceb3d4a1513edb3679e9bd7f08632614c5f51d342cb88184",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 89,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-pickaxing.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.019,
+      0.89822,
+      0.09606
+    ],
+    "height": 2.10904,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pickaxe · Repeated (kay-pickaxing) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-pickaxing",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

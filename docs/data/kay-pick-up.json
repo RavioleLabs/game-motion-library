@@ -1,0 +1,97 @@
+{
+  "id": "kay-pick-up",
+  "label": {
+    "en": "Pick up",
+    "fr": "Ramasser",
+    "es": "Recoger",
+    "de": "Aufheben",
+    "it": "Raccogliere",
+    "pt": "Pegar",
+    "nl": "Oppakken",
+    "pl": "Podnoszenie",
+    "ru": "Поднять",
+    "tr": "Yerden alma",
+    "ja": "拾う",
+    "ko": "줍기",
+    "zh": "拾取"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "PickUp",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.291667,
+  "channels": 25,
+  "moving": 21,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.203893,
+    "translation": 0.000157,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 13.7,
+  "keys": 676,
+  "fingerprint": "b72b636203968cb0c13590477a54e4d20949248f74cd5224e1ed7f09ebcb30c8",
+  "files": {
+    "motion": {
+      "path": "clips/kay-pick-up.glb",
+      "bytes": 21500,
+      "sha256": "d160e40e18904670c8d564ea02575ff88e957ba363cf2594c32b0fb211045a91",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-pick-up.glb"
+    },
+    "model": {
+      "path": "models/kay-pick-up.glb",
+      "bytes": 1253244,
+      "sha256": "814d8768b7eddc3be34286c324d6f3968880923b41c2b94a85a566f15e5a75a8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-pick-up.glb"
+    },
+    "poster": {
+      "path": "posters/kay-pick-up.webp",
+      "bytes": 10626,
+      "sha256": "bcf4c0a9343e706f66b017096c216e4586a1c4c467f2738f194e2f0ef4376688",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-pick-up.webp"
+    },
+    "preview": {
+      "path": "previews/kay-pick-up.mp4",
+      "bytes": 106506,
+      "sha256": "7295ac40d9d3a1457ea89e99053d188c1a1c47dd338bcddfe2d8fd5e9e7d982d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 31,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-pick-up.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.07558,
+      0.88505,
+      -0.05277
+    ],
+    "height": 2.13195,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pick up (kay-pick-up) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-pick-up",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "studio-flatten",
+  "label": {
+    "en": "Get flattened",
+    "fr": "Se faire écraser",
+    "es": "Ser aplastado",
+    "de": "Plattgedrückt werden",
+    "it": "Essere schiacciato",
+    "pt": "Ser esmagado",
+    "nl": "Platgedrukt worden",
+    "pl": "Zgniecenie",
+    "ru": "Быть раздавленным",
+    "tr": "Ezilme",
+    "ja": "押し潰される",
+    "ko": "납작해지기",
+    "zh": "被压扁"
+  },
+  "category": "reactions",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Écrasé",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.8,
+  "channels": 42,
+  "moving": 21,
+  "joints": 52,
+  "endpoints": {
+    "match": false,
+    "failing": 18,
+    "rotationDegrees": 90.02292,
+    "translation": 0.35,
+    "scale": 0.96
+  },
+  "maxRotationStepDegrees": 8.7,
+  "keys": 1554,
+  "fingerprint": "d3504b2bc6a079d949be08d972728508bfd50189b797fde852b42bb1d822bfe3",
+  "files": {
+    "motion": {
+      "path": "r2/clips/studio-flatten.glb",
+      "bytes": 44108,
+      "sha256": "644b421caa888666515cc15bb25e9bfb32d4fa007641a5aac7d9b5302c0ccff9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/clips/studio-flatten.glb"
+    },
+    "model": {
+      "path": "r2/models/studio-flatten.glb",
+      "bytes": 1257812,
+      "sha256": "cbe3d95b41df1d30e9c72d1c50cd6233d194458923c4dfb85c71abd0c6b59d0e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/studio-flatten.glb"
+    },
+    "poster": {
+      "path": "r2/posters/studio-flatten.webp",
+      "bytes": 10034,
+      "sha256": "b7abf775f23c1e60e70e9783a6594065d3c7c5c6ef18c998003154356e917ab7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/studio-flatten.webp"
+    },
+    "preview": {
+      "path": "r2/previews/studio-flatten.mp4",
+      "bytes": 118334,
+      "sha256": "18f808dab2607c94ecf5cfb324bfbabfffebf438de16fb5d8abfd0316aed651b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 43,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/studio-flatten.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02923,
+      0.85505,
+      -0.60152
+    ],
+    "height": 2.31992,
+    "floor": 0,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Get flattened (studio-flatten) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-flatten",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

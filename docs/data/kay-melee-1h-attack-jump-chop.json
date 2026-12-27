@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-1h-attack-jump-chop",
+  "label": {
+    "en": "One hand · Jump · Chop",
+    "fr": "Une main · Sauter · Coup de hache",
+    "es": "Una mano · Saltar · Hachazo",
+    "de": "Einhändig · Springen · Axthieb",
+    "it": "Una mano · Saltare · Colpo d’ascia",
+    "pt": "Uma mão · Pular · Machadada",
+    "nl": "Eenhandig · Springen · Bijlslag",
+    "pl": "Jedna ręka · Skok · Cięcie siekierą",
+    "ru": "Одной рукой · Прыжок · Удар топором",
+    "tr": "Tek el · Zıplama · Balta darbesi",
+    "ja": "片手 · ジャンプ · 斧で切る",
+    "ko": "한 손 · 점프 · 도끼질",
+    "zh": "单手 · 跳跃 · 斧劈"
+  },
+  "category": "agility",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_1H_Attack_Jump_Chop",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.333333,
+  "channels": 28,
+  "moving": 22,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 65.3,
+  "keys": 732,
+  "fingerprint": "da59167592f83256bf90837204a9e3a4c6315c0c184a5481b8f59cc671dc5654",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-1h-attack-jump-chop.glb",
+      "bytes": 23036,
+      "sha256": "424744fdd70dd6cca6be34201ac6dff30f28e1bf032d9800743ac8c81a58a04a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-1h-attack-jump-chop.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-1h-attack-jump-chop.glb",
+      "bytes": 1253584,
+      "sha256": "a4eec4e9ee3fdd324e8b2a5ae2a5f9f85565899cbd7d176d69f435416bedebce",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-1h-attack-jump-chop.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-1h-attack-jump-chop.webp",
+      "bytes": 6628,
+      "sha256": "0a8504cb893830d5af1ae0e6dc4e9c095d5d0f2bcb1395ccdcef661b0310e4e0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-1h-attack-jump-chop.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-1h-attack-jump-chop.mp4",
+      "bytes": 94284,
+      "sha256": "f094c4497bdfb50756109778b84fa35a03f032654627b849252881e357c99bee",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-1h-attack-jump-chop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.12995,
+      1.25552,
+      0.37998
+    ],
+    "height": 3.08434,
+    "floor": -0.00846,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "One hand · Jump · Chop (kay-melee-1h-attack-jump-chop) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-1h-attack-jump-chop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

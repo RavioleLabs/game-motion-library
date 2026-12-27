@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-walk",
+  "label": {
+    "en": "Wolf · Walk",
+    "fr": "Loup · Marcher",
+    "es": "Lobo · Caminar",
+    "de": "Wolf · Gehen",
+    "it": "Lupo · Camminare",
+    "pt": "Lobo · Caminhar",
+    "nl": "Wolf · Lopen",
+    "pl": "Wilk · Chód",
+    "ru": "Волк · Ходьба",
+    "tr": "Kurt · Yürüme",
+    "ja": "オオカミ · 歩く",
+    "ko": "늑대 · 걷기",
+    "zh": "狼 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 41,
+  "moving": 39,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 9,
+    "rotationDegrees": 8.437239,
+    "translation": 0.000957,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 19.4,
+  "keys": 1016,
+  "fingerprint": "a0a6e51bca2add2f6306da9409237155d0e526412afd9942d13c250e68d91bfb",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-walk.glb",
+      "bytes": 40552,
+      "sha256": "a405f65db0fb0ef6e172a0849a2f681307935a782cda5b9200ff0aa26bf5321e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-walk.glb",
+      "bytes": 252028,
+      "sha256": "f3d6835511c2c9a34db6713e3069a695ef8b9604f71659e273d308b7a2bb1d70",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-walk.webp",
+      "bytes": 9646,
+      "sha256": "133fcbbd8d8774b0b61f41e77e1463d90da339f40e9a3aaa321804f11d3d70a1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-walk.mp4",
+      "bytes": 88919,
+      "sha256": "a4e368f73ccd247bf84878e40cb2aa92ac463d1bfdafd3d66e2e3e28398ee1ce",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-walk.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.12057,
+      1.04936,
+      -0.07781
+    ],
+    "height": 5.4551,
+    "floor": -0.04954,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Walk (wild-wolf-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

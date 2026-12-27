@@ -1,0 +1,97 @@
+{
+  "id": "stage-walk",
+  "label": {
+    "en": "Walk",
+    "fr": "Marcher",
+    "es": "Caminar",
+    "de": "Gehen",
+    "it": "Camminare",
+    "pt": "Caminhar",
+    "nl": "Lopen",
+    "pl": "Chód",
+    "ru": "Ходьба",
+    "tr": "Yürüme",
+    "ja": "歩く",
+    "ko": "걷기",
+    "zh": "行走"
+  },
+  "category": "locomotion",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Marcher",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 1.18,
+  "channels": 12,
+  "moving": 12,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.5,
+  "keys": 432,
+  "fingerprint": "401778f740a5813fed81549b999df8268b48ac51dbb9e81597c12e96b498d976",
+  "files": {
+    "motion": {
+      "path": "clips/stage-walk.glb",
+      "bytes": 10636,
+      "sha256": "dde9b0ce7dc53f62e8c8d2b03fd92f9dcc363143eb0527371fa6d792ed8b3f02",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-walk.glb"
+    },
+    "model": {
+      "path": "models/stage-walk.glb",
+      "bytes": 1248288,
+      "sha256": "ab36016f666f566c809212c9dd419c8056945e420f5cd164f9b1367079198aa9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-walk.glb"
+    },
+    "poster": {
+      "path": "posters/stage-walk.webp",
+      "bytes": 9010,
+      "sha256": "6862de8c7e6bd0e0250f5119c1d28ccbd48a95542f77667beea0753e4d3a5639",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-walk.webp"
+    },
+    "preview": {
+      "path": "previews/stage-walk.mp4",
+      "bytes": 102405,
+      "sha256": "ebd83038cb93aeca863e6658bee8ecc544be25e85062f4e1d757870d412d1410",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-walk.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01897,
+      0.91109,
+      -0.02957
+    ],
+    "height": 2.1876,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Walk (stage-walk) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

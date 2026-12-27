@@ -1,0 +1,97 @@
+{
+  "id": "flight-dodge",
+  "label": {
+    "en": "Dodge",
+    "fr": "Esquiver",
+    "es": "Esquivar",
+    "de": "Ausweichen",
+    "it": "Schivare",
+    "pt": "Esquivar",
+    "nl": "Ontwijken",
+    "pl": "Unik",
+    "ru": "Уклонение",
+    "tr": "Kaçınma",
+    "ja": "回避",
+    "ko": "회피",
+    "zh": "闪避"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "dodge",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.86,
+  "channels": 18,
+  "moving": 18,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 13.086724,
+    "translation": 0.057,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 16.7,
+  "keys": 756,
+  "fingerprint": "88bfd874a60cb74d95ca575e8a25ee2e30da7f9c221779d9e288b96db4c9cd74",
+  "files": {
+    "motion": {
+      "path": "clips/flight-dodge.glb",
+      "bytes": 17112,
+      "sha256": "e8e6308b6b46ef3a1c5d812f302fe16015967bb998e0e172abd12fb0636987bd",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-dodge.glb"
+    },
+    "model": {
+      "path": "models/flight-dodge.glb",
+      "bytes": 1249296,
+      "sha256": "9e56ef6c7aea21208f688643834ef69783b1d0f8f23653e0508682e02b3abf3e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-dodge.glb"
+    },
+    "poster": {
+      "path": "posters/flight-dodge.webp",
+      "bytes": 9314,
+      "sha256": "a241a14b5ecf1ca114b40ead1d957ae4f8fd42650ec7e9a14b4b911172af600b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-dodge.webp"
+    },
+    "preview": {
+      "path": "previews/flight-dodge.mp4",
+      "bytes": 130475,
+      "sha256": "c3b47290989600fa804eff292c3a0c134cd0c1e144728588a219f60fa8105ce1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 21,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-dodge.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02115,
+      0.79392,
+      0.03453
+    ],
+    "height": 1.89059,
+    "floor": -0.03712,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dodge (flight-dodge) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-dodge",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

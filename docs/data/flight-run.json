@@ -1,0 +1,97 @@
+{
+  "id": "flight-run",
+  "label": {
+    "en": "Run",
+    "fr": "Courir",
+    "es": "Correr",
+    "de": "Laufen",
+    "it": "Correre",
+    "pt": "Correr",
+    "nl": "Rennen",
+    "pl": "Bieg",
+    "ru": "Бег",
+    "tr": "Koşma",
+    "ja": "走る",
+    "ko": "달리기",
+    "zh": "跑步"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "run",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 0.78,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 13.7,
+  "keys": 608,
+  "fingerprint": "5159098855bdb6b1209ecf034a16932611f8b994568635e18d2da592ac23ab5a",
+  "files": {
+    "motion": {
+      "path": "clips/flight-run.glb",
+      "bytes": 14476,
+      "sha256": "0f160d4dd556cf9486969adb304733565794f11a930ec033c2f35bc7ec674d1e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-run.glb"
+    },
+    "model": {
+      "path": "models/flight-run.glb",
+      "bytes": 1248380,
+      "sha256": "a11c984b3e6471fd8c27ec38d367e42354a15b33f8dda1e1de4b1c67be3d2d20",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-run.glb"
+    },
+    "poster": {
+      "path": "posters/flight-run.webp",
+      "bytes": 9876,
+      "sha256": "d1a7dd24826bb47d915b77a9185ee456097001a2c6a971868632506cd890189e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-run.webp"
+    },
+    "preview": {
+      "path": "previews/flight-run.mp4",
+      "bytes": 98534,
+      "sha256": "394838520580b35e9698f2fd84e8f14be63ee4bf6c2eb65a77d2b6494bc218df",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-run.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01826,
+      0.83601,
+      -0.12511
+    ],
+    "height": 2.10493,
+    "floor": -0.03195,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Run (flight-run) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-run",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

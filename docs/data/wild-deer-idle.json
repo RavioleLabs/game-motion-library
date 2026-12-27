@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-idle",
+  "label": {
+    "en": "Deer · Idle",
+    "fr": "Biche · Repos",
+    "es": "Cierva · Reposo",
+    "de": "Hirschkuh · Ruhe",
+    "it": "Cerva · Riposo",
+    "pt": "Corça · Repouso",
+    "nl": "Hinde · Rust",
+    "pl": "Łania · Spoczynek",
+    "ru": "Лань · Покой",
+    "tr": "Dişi geyik · Bekleme",
+    "ja": "雌鹿 · 待機",
+    "ko": "암사슴 · 대기",
+    "zh": "母鹿 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 23,
+  "moving": 23,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 24.6,
+  "keys": 1863,
+  "fingerprint": "4c1532154426b539c8a85a7cd5553ca0f39c980e3006f888838588be1fbeb837",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-idle.glb",
+      "bytes": 48148,
+      "sha256": "f984e0f50a4a0150199b7030cd4dbe64260a1a3aa871ff7e5f6a728dc66f710b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-idle.glb",
+      "bytes": 346184,
+      "sha256": "072062fe37355189f88837270180e766e8196007061f2725595f99f5b0207bf6",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-idle.webp",
+      "bytes": 13372,
+      "sha256": "1528bed36416cc611e4923b13467810e1f73545c33e1e6e4f55decd62ab382d4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-idle.mp4",
+      "bytes": 102532,
+      "sha256": "92bc492355729f46f2aa68933069fb774b4f9ef5de693104f6ae90c3cf55cfba",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-idle.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      -0.0297,
+      2.04715,
+      0.48105
+    ],
+    "height": 5.08536,
+    "floor": -0.01311,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Idle (wild-deer-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

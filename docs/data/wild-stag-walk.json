@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-walk",
+  "label": {
+    "en": "Stag · Walk",
+    "fr": "Cerf · Marcher",
+    "es": "Ciervo · Caminar",
+    "de": "Hirsch · Gehen",
+    "it": "Cervo · Camminare",
+    "pt": "Veado · Caminhar",
+    "nl": "Hert · Lopen",
+    "pl": "Jeleń · Chód",
+    "ru": "Олень · Ходьба",
+    "tr": "Geyik · Yürüme",
+    "ja": "雄鹿 · 歩く",
+    "ko": "수사슴 · 걷기",
+    "zh": "雄鹿 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.166667,
+  "channels": 31,
+  "moving": 29,
+  "joints": 38,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.3,
+  "keys": 843,
+  "fingerprint": "41e8717a912bdc4f47cfe3d3ae667f5c958ed8a3a2c3f5adba29feb7be0f6259",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-walk.glb",
+      "bytes": 31660,
+      "sha256": "24b65be80f74d029b0a030b5c8ef21139cb9649447a2934f0358cee8f38b467b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-walk.glb",
+      "bytes": 342012,
+      "sha256": "1b4a80d10bdf7bfae55af0d9efe013992a67b987063374cecd48a9ec9d4a380a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-walk.webp",
+      "bytes": 14564,
+      "sha256": "dd8d07f78fed0878b59c2a2adc83a1b2dcba252beeb7d0c65095754d2b91a001",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-walk.mp4",
+      "bytes": 128891,
+      "sha256": "b7663b6493ba36857fa94df5943b16b9f203891b75290c58774ce5fc83ee5b5d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-walk.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.04134,
+      2.6196,
+      0.34266
+    ],
+    "height": 6.53255,
+    "floor": -0.03467,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Walk (wild-stag-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

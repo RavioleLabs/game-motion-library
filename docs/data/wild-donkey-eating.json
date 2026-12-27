@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-eating",
+  "label": {
+    "en": "Donkey · Eat",
+    "fr": "Âne · Manger",
+    "es": "Burro · Comer",
+    "de": "Esel · Essen",
+    "it": "Asino · Mangiare",
+    "pt": "Burro · Comer",
+    "nl": "Ezel · Eten",
+    "pl": "Osioł · Jedzenie",
+    "ru": "Осёл · Есть",
+    "tr": "Eşek · Yeme",
+    "ja": "ロバ · 食べる",
+    "ko": "당나귀 · 먹기",
+    "zh": "驴 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6,
+  "channels": 27,
+  "moving": 26,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 23.564169,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.2,
+  "keys": 3771,
+  "fingerprint": "4c5aadc381799722e85acae87b5895e11cc21bc10d769f0a32e1a77a4a0d8949",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-eating.glb",
+      "bytes": 80508,
+      "sha256": "2a43e6ebc86998b4c3725c6563db090e9322ffc5ae64cb04c972963fcbd2d03b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-eating.glb",
+      "bytes": 298720,
+      "sha256": "efac448b75ddde1369c701a48b8e7c40592d63f792a6b176f4ba8e6ccb7010be",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-eating.webp",
+      "bytes": 10176,
+      "sha256": "e437e97477621774d4fb91735a3b1f7189843e523a9c3de047f3842568b3882d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-eating.mp4",
+      "bytes": 251946,
+      "sha256": "187df0ff010b676931ec11dec97f79575223076a9569d10be82f3031c8284bdd",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 144,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-eating.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      -0.08608,
+      1.8171,
+      0.51259
+    ],
+    "height": 5.50852,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Eat (wild-donkey-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

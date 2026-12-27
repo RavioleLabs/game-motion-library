@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-gallop-jump",
+  "label": {
+    "en": "White horse · Gallop · Jump",
+    "fr": "Cheval blanc · Galoper · Sauter",
+    "es": "Caballo blanco · Galopar · Saltar",
+    "de": "Weißes Pferd · Galopp · Springen",
+    "it": "Cavallo bianco · Galoppo · Saltare",
+    "pt": "Cavalo branco · Galope · Pular",
+    "nl": "Wit paard · Galop · Springen",
+    "pl": "Biały koń · Galop · Skok",
+    "ru": "Белая лошадь · Галоп · Прыжок",
+    "tr": "Beyaz at · Dörtnala · Zıplama",
+    "ja": "白馬 · ギャロップ · ジャンプ",
+    "ko": "백마 · 전력 질주 · 점프",
+    "zh": "白马 · 疾驰 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop_Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.458333,
+  "channels": 45,
+  "moving": 45,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 7,
+    "rotationDegrees": 3.669579,
+    "translation": 0.000437,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.7,
+  "keys": 1620,
+  "fingerprint": "80d8de07a8f92f1476f80fc403a6688acf7e6ad9487e55722f26dff234ec6251",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-gallop-jump.glb",
+      "bytes": 49356,
+      "sha256": "944a5dc723d94511c28abfc9830d980be9a0738cc9a2bb53bae67bf4e6bd4207",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-gallop-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-gallop-jump.glb",
+      "bytes": 284768,
+      "sha256": "dd63547df274e6df3c7eeb8be191688cf64751558977f58acc9544ffdd5770df",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-gallop-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-gallop-jump.webp",
+      "bytes": 7340,
+      "sha256": "312dc2249c3c388632cc16c38affc209c2b94a8483197ead82aa4310dfa6b14b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-gallop-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-gallop-jump.mp4",
+      "bytes": 117916,
+      "sha256": "3a55740aa01ff162e88be77d24e65c4e719a949d9202f14d737daf66da2e5a10",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 35,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-gallop-jump.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      0.03648,
+      2.78229,
+      0.26853
+    ],
+    "height": 8.02371,
+    "floor": -0.1427,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Gallop · Jump (wild-white-horse-gallop-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-gallop-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

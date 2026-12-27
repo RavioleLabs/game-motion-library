@@ -1,0 +1,97 @@
+{
+  "id": "ual-spell-simple-shoot",
+  "label": {
+    "en": "Cast a spell · Shoot",
+    "fr": "Lancer un sort · Tirer",
+    "es": "Lanzar hechizo · Disparar",
+    "de": "Zaubern · Schießen",
+    "it": "Lanciare un incantesimo · Sparare",
+    "pt": "Lançar feitiço · Atirar",
+    "nl": "Spreuk uitspreken · Schieten",
+    "pl": "Rzucanie zaklęcia · Strzał",
+    "ru": "Заклинание · Выстрел",
+    "tr": "Büyü yapma · Ateş etme",
+    "ja": "詠唱 · 射撃",
+    "ko": "주문 시전 · 사격",
+    "zh": "施法 · 射击"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Spell_Simple_Shoot",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.5,
+  "channels": 50,
+  "moving": 39,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 17.8,
+  "keys": 680,
+  "fingerprint": "0b9ba45198c964325322046c324de7541dc368a651b9ec2c0e6dada2761badab",
+  "files": {
+    "motion": {
+      "path": "clips/ual-spell-simple-shoot.glb",
+      "bytes": 36788,
+      "sha256": "b8469e178ceadb5aec381e05e29c6ab6e74a2718c57d789589fc7643dc815487",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-spell-simple-shoot.glb"
+    },
+    "model": {
+      "path": "models/ual-spell-simple-shoot.glb",
+      "bytes": 1253100,
+      "sha256": "c0e2acfc346fdda2386a315ae63fd48935dd7e419d4161416654370ed1cf30f5",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-spell-simple-shoot.glb"
+    },
+    "poster": {
+      "path": "posters/ual-spell-simple-shoot.webp",
+      "bytes": 8022,
+      "sha256": "ea5268a5e2a007cae92d04d4628404f34034f6d4892af263b5afa0671716660a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-spell-simple-shoot.webp"
+    },
+    "preview": {
+      "path": "previews/ual-spell-simple-shoot.mp4",
+      "bytes": 25303,
+      "sha256": "aee0ae83b5886e2073b27a727c7a737220f225de781c7b0a73eed61628913b85",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 12,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-spell-simple-shoot.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01017,
+      0.8779,
+      0.19682
+    ],
+    "height": 2.12799,
+    "floor": -0.00286,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cast a spell · Shoot (ual-spell-simple-shoot) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-spell-simple-shoot",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

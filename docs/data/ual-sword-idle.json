@@ -1,0 +1,97 @@
+{
+  "id": "ual-sword-idle",
+  "label": {
+    "en": "Sword · Idle",
+    "fr": "Épée · Repos",
+    "es": "Espada · Reposo",
+    "de": "Schwert · Ruhe",
+    "it": "Spada · Riposo",
+    "pt": "Espada · Repouso",
+    "nl": "Zwaard · Rust",
+    "pl": "Miecz · Spoczynek",
+    "ru": "Меч · Покой",
+    "tr": "Kılıç · Bekleme",
+    "ja": "剣 · 待機",
+    "ko": "검 · 대기",
+    "zh": "剑 · 待机"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Sword_Idle",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.666667,
+  "channels": 49,
+  "moving": 30,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.00004,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.3,
+  "keys": 1599,
+  "fingerprint": "eaae5ace25d3dc23d6e072c548419fbf01f893b1d6fb718a649d67e7e25a0e56",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sword-idle.glb",
+      "bytes": 51300,
+      "sha256": "116df2bedcc649e432348c321f0de3850e64872e2bc82fe60ab87fee80631ffb",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sword-idle.glb"
+    },
+    "model": {
+      "path": "models/ual-sword-idle.glb",
+      "bytes": 1267564,
+      "sha256": "023d6f81154f3b3409df2a326586650da5318733b910b5407ada97eb997b1d62",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sword-idle.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sword-idle.webp",
+      "bytes": 9056,
+      "sha256": "2b6e8a4982d7dae5f345607e7abc3a26c3b83c70f54fbffb17a7bc29c2f6cbfd",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sword-idle.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sword-idle.mp4",
+      "bytes": 69657,
+      "sha256": "a1141690d083de9871236ecff144fbbcd2a3c598dbf470426a95329551c29b3d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sword-idle.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01867,
+      0.77712,
+      -0.01144
+    ],
+    "height": 1.92749,
+    "floor": -0.00288,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sword · Idle (ual-sword-idle) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sword-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

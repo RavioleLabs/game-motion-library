@@ -1,0 +1,97 @@
+{
+  "id": "kay-jump-full-short",
+  "label": {
+    "en": "Jump · Short",
+    "fr": "Sauter · Court",
+    "es": "Saltar · Corto",
+    "de": "Springen · Kurz",
+    "it": "Saltare · Breve",
+    "pt": "Pular · Curto",
+    "nl": "Springen · Kort",
+    "pl": "Skok · Krótki",
+    "ru": "Прыжок · Короткий",
+    "tr": "Zıplama · Kısa",
+    "ja": "ジャンプ · 短い",
+    "ko": "점프 · 짧은",
+    "zh": "跳跃 · 短"
+  },
+  "category": "agility",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Jump_Full_Short",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.166667,
+  "channels": 22,
+  "moving": 19,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 31.1,
+  "keys": 554,
+  "fingerprint": "e2b1c360e56e3860a45e646e9770f1a7733ba1f353732218b368c3ba8cf7d652",
+  "files": {
+    "motion": {
+      "path": "clips/kay-jump-full-short.glb",
+      "bytes": 19040,
+      "sha256": "97fe6e96333c932812c19087b765ab26fb692f543cb0b96908bc037eff9139a8",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-jump-full-short.glb"
+    },
+    "model": {
+      "path": "models/kay-jump-full-short.glb",
+      "bytes": 1249664,
+      "sha256": "9147048f40cc261e638e077cfea4afdc821b3215e7a0c863da2b5d01efa80b85",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-jump-full-short.glb"
+    },
+    "poster": {
+      "path": "posters/kay-jump-full-short.webp",
+      "bytes": 9290,
+      "sha256": "4c8113ea0a89898ce48303580bf6849afd94b2d6c50868399d2e3271f71cb693",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-jump-full-short.webp"
+    },
+    "preview": {
+      "path": "previews/kay-jump-full-short.mp4",
+      "bytes": 97751,
+      "sha256": "bafdb2c015c034eccbd017a98ab13518a2a228eaca0e07c6c36288f10a8caaab",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-jump-full-short.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00577,
+      1.00347,
+      0.11459
+    ],
+    "height": 2.38289,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Jump · Short (kay-jump-full-short) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-jump-full-short",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

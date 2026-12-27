@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-death",
+  "label": {
+    "en": "Deer · Death",
+    "fr": "Biche · Mort",
+    "es": "Cierva · Muerte",
+    "de": "Hirschkuh · Tod",
+    "it": "Cerva · Morte",
+    "pt": "Corça · Morte",
+    "nl": "Hinde · Dood",
+    "pl": "Łania · Śmierć",
+    "ru": "Лань · Смерть",
+    "tr": "Dişi geyik · Ölüm",
+    "ja": "雌鹿 · 死亡",
+    "ko": "암사슴 · 사망",
+    "zh": "母鹿 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.833333,
+  "channels": 30,
+  "moving": 30,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 29,
+    "rotationDegrees": 131.724901,
+    "translation": 0.012479,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 26.6,
+  "keys": 630,
+  "fingerprint": "dff009518b2654917dc4c49926bff6272e4ea98e435d00f88a6adceb2f30f017",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-death.glb",
+      "bytes": 30120,
+      "sha256": "b3df3bfa469bb7afd0143b39c8995db94d9bf2370fa6f72fce4ff7247b7971a9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-death.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-death.glb",
+      "bytes": 328196,
+      "sha256": "f2517c58099ef7adb1821cee351364dbddbb1b3f7924ecc2db52de8b6f5c879e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-death.webp",
+      "bytes": 7542,
+      "sha256": "8dd22c103bee73baf8336f77f428b3e333b83790e40e9f825547faec452e6f32",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-death.mp4",
+      "bytes": 77465,
+      "sha256": "a13918822f7677ad176317e9d16061eb2040b3954091fb3261c76489b0219734",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-death.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      1.15513,
+      1.65878,
+      0.65871
+    ],
+    "height": 6.28933,
+    "floor": -0.62837,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Death (wild-deer-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

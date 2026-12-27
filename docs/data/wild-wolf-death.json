@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-death",
+  "label": {
+    "en": "Wolf · Death",
+    "fr": "Loup · Mort",
+    "es": "Lobo · Muerte",
+    "de": "Wolf · Tod",
+    "it": "Lupo · Morte",
+    "pt": "Lobo · Morte",
+    "nl": "Wolf · Dood",
+    "pl": "Wilk · Śmierć",
+    "ru": "Волк · Смерть",
+    "tr": "Kurt · Ölüm",
+    "ja": "オオカミ · 死亡",
+    "ko": "늑대 · 사망",
+    "zh": "狼 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 41,
+  "moving": 40,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 32,
+    "rotationDegrees": 107.50006,
+    "translation": 0.008874,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 33.6,
+  "keys": 1041,
+  "fingerprint": "7cb55d116ce500637ee1661b9306b4c557f134f6ba7451b883d86f076dddcb9a",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-death.glb",
+      "bytes": 40960,
+      "sha256": "7b89a46362a07e8c0b395ffbb9a73cdab2985b61ef3d46814758525619ae13c4",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-death.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-death.glb",
+      "bytes": 252432,
+      "sha256": "c8ca7b70350ac77db4b7d474f6cc581900568a1f26b3802e0d3d6de3b0c25128",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-death.webp",
+      "bytes": 5038,
+      "sha256": "2bdf93f5820829ba8e0c3580e4639ec51c8dbf8ea5fbd3131397fd1d6c526bde",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-death.mp4",
+      "bytes": 66498,
+      "sha256": "68ee7f7a6074484cc428cde4a60a80fc997876ecb100b4a386f454190ee7e531",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-death.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.99788,
+      1.11784,
+      -0.08875
+    ],
+    "height": 6.74308,
+    "floor": -0.19116,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Death (wild-wolf-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

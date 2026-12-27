@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-death",
+  "label": {
+    "en": "Shiba Inu · Death",
+    "fr": "Shiba inu · Mort",
+    "es": "Shiba inu · Muerte",
+    "de": "Shiba Inu · Tod",
+    "it": "Shiba inu · Morte",
+    "pt": "Shiba inu · Morte",
+    "nl": "Shiba inu · Dood",
+    "pl": "Shiba inu · Śmierć",
+    "ru": "Сиба-ину · Смерть",
+    "tr": "Shiba Inu · Ölüm",
+    "ja": "柴犬 · 死亡",
+    "ko": "시바견 · 사망",
+    "zh": "柴犬 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 35,
+  "moving": 35,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 28,
+    "rotationDegrees": 107.50006,
+    "translation": 0.008874,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 29.9,
+  "keys": 910,
+  "fingerprint": "d8ccdb26539b0e9306364b279ef58022488ab5118806f5efe329f7258cc01b52",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-death.glb",
+      "bytes": 36128,
+      "sha256": "56ec06ff5a37f34d5010127c3c5d05daebfe7f95616c3de5a5c313090356313c",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-death.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-death.glb",
+      "bytes": 247952,
+      "sha256": "c147b4ce8390c48312c4f7d79d467ef269ed204f98b3e5d3ad5fb466fca75b95",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-death.webp",
+      "bytes": 7060,
+      "sha256": "328ecdd931a0bf52c84062bf70752a6f4a7235b431cfeebf099bdf0d4ffba753",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-death.mp4",
+      "bytes": 88948,
+      "sha256": "8949c3baa91cc3cda3c4f5457cc4dab079c2d3e0b08814cc6cc482377002b66c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-death.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      0.91651,
+      1.23696,
+      0.5606
+    ],
+    "height": 5.32782,
+    "floor": -0.22378,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Death (wild-shiba-inu-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

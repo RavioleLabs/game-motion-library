@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-idle-2-head-low",
+  "label": {
+    "en": "Fox · Idle · 2 · Head lowered",
+    "fr": "Renard · Repos · 2 · Tête baissée",
+    "es": "Zorro · Reposo · 2 · Cabeza baja",
+    "de": "Fuchs · Ruhe · 2 · Kopf gesenkt",
+    "it": "Volpe · Riposo · 2 · Testa bassa",
+    "pt": "Raposa · Repouso · 2 · Cabeça baixa",
+    "nl": "Vos · Rust · 2 · Kop omlaag",
+    "pl": "Lis · Spoczynek · 2 · Głowa w dół",
+    "ru": "Лиса · Покой · 2 · Голова опущена",
+    "tr": "Tilki · Bekleme · 2 · Baş aşağı",
+    "ja": "キツネ · 待機 · 2 · 頭を下げる",
+    "ko": "여우 · 대기 · 2 · 머리 숙임",
+    "zh": "狐狸 · 待机 · 2 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2_HeadLow",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 4,
+  "channels": 26,
+  "moving": 26,
+  "joints": 51,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.7,
+  "keys": 2522,
+  "fingerprint": "103e6f72ffd068e99315c8b188c59331c0b5b93c81bd34cef96dbcae43242e02",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-idle-2-head-low.glb",
+      "bytes": 62104,
+      "sha256": "807de103b85faefd5b3df75367328ef4d385ded5e129e654b7e00424e0d918d3",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-idle-2-head-low.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-idle-2-head-low.glb",
+      "bytes": 262288,
+      "sha256": "38f462f16e1a0210552e38da3f564d09cc173f2f42c9ae1d029f17fa8a020786",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-idle-2-head-low.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-idle-2-head-low.webp",
+      "bytes": 11502,
+      "sha256": "0b5d0477916f73511277cb005d103a30aa342878fe57181d1a676ab8b11c17c3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-idle-2-head-low.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-idle-2-head-low.mp4",
+      "bytes": 103396,
+      "sha256": "f9289affa9eca1d19ff77fdca6daef78aab0482778b66844acec71560e654e8d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 96,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-idle-2-head-low.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.17234,
+      1.20817,
+      0.08361
+    ],
+    "height": 5.65165,
+    "floor": -0.00193,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Idle · 2 · Head lowered (wild-fox-idle-2-head-low) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-idle-2-head-low",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

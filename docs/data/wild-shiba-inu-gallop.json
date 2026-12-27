@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-gallop",
+  "label": {
+    "en": "Shiba Inu · Gallop",
+    "fr": "Shiba inu · Galoper",
+    "es": "Shiba inu · Galopar",
+    "de": "Shiba Inu · Galopp",
+    "it": "Shiba inu · Galoppo",
+    "pt": "Shiba inu · Galope",
+    "nl": "Shiba inu · Galop",
+    "pl": "Shiba inu · Galop",
+    "ru": "Сиба-ину · Галоп",
+    "tr": "Shiba Inu · Dörtnala",
+    "ja": "柴犬 · ギャロップ",
+    "ko": "시바견 · 전력 질주",
+    "zh": "柴犬 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.541667,
+  "channels": 40,
+  "moving": 37,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 17,
+    "rotationDegrees": 18.776578,
+    "translation": 0.001775,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 86.2,
+  "keys": 521,
+  "fingerprint": "8058c3852dff60857ea316c25f3a08459bc485e408bb85c46b2d5dd92daa3192",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-gallop.glb",
+      "bytes": 31332,
+      "sha256": "e7c1df403a36f6a5964693675f3d8ae1887de3a06662ff85b85a8983088b4a6d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-gallop.glb",
+      "bytes": 243188,
+      "sha256": "884a9955eb43a89dd593fb748839d66af9a0ea9a06ba47866b549f4c7e32bce2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-gallop.webp",
+      "bytes": 11210,
+      "sha256": "071f4cd9891e5d94ce113d8df338b628638527db4ae1b8e99888ba410c26b3db",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-gallop.mp4",
+      "bytes": 74646,
+      "sha256": "78005dfa64dd4ae0e99d76120ce19c319f0ef8b1045e44823aeb8e5b557c93c9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      -0.05212,
+      1.41826,
+      0.40499
+    ],
+    "height": 4.97692,
+    "floor": -0.06939,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Gallop (wild-shiba-inu-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

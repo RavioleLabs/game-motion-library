@@ -1,0 +1,97 @@
+{
+  "id": "wild-cow-idle",
+  "label": {
+    "en": "Cow · Idle",
+    "fr": "Vache · Repos",
+    "es": "Vaca · Reposo",
+    "de": "Kuh · Ruhe",
+    "it": "Mucca · Riposo",
+    "pt": "Vaca · Repouso",
+    "nl": "Koe · Rust",
+    "pl": "Krowa · Spoczynek",
+    "ru": "Корова · Покой",
+    "tr": "İnek · Bekleme",
+    "ja": "牛 · 待機",
+    "ko": "소 · 대기",
+    "zh": "奶牛 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-cow",
+  "rigHash": "11b12caf1bc4ec72",
+  "species": "cow",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6.25,
+  "channels": 15,
+  "moving": 15,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.5,
+  "keys": 2265,
+  "fingerprint": "b709ce21623c04b1c7f68de8c781080aa9b51df328e6e844994624d4b5d55f6a",
+  "files": {
+    "motion": {
+      "path": "clips/wild-cow-idle.glb",
+      "bytes": 48768,
+      "sha256": "71f0dfdfffac00cfe6d54dd965e4aa10c0f1008cefbd76d8badfd66756b951b2",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-cow-idle.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-cow-idle.glb",
+      "bytes": 164468,
+      "sha256": "b73ed0757fba162d1fa3bc275d25d23294ec6131291b2cccc75fa650a1bf37b6",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-cow-idle.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-cow-idle.webp",
+      "bytes": 9438,
+      "sha256": "3f7aac6cf7abcc8c32b4d585e99452d15f025faf6cf3fe72c49d5f5bfcc3eee6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-cow-idle.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-cow-idle.mp4",
+      "bytes": 142695,
+      "sha256": "82c03b0da71aca236666993b3f1c55961415e5c184bfd97e2b4c107fca1d9a35",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 150,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-cow-idle.mp4"
+    }
+  },
+  "previewRig": "wild-cow",
+  "display": {
+    "center": [
+      0.09554,
+      2.35198,
+      0.72538
+    ],
+    "height": 9.82519,
+    "floor": -0.07004,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Cow · Idle (wild-cow-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-cow-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

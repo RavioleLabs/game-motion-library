@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-idle-hit-react-right",
+  "label": {
+    "en": "Fox · Hit reaction · Right",
+    "fr": "Renard · Réaction à un choc · Droite",
+    "es": "Zorro · Reacción al golpe · Derecha",
+    "de": "Fuchs · Trefferreaktion · Rechts",
+    "it": "Volpe · Reazione al colpo · Destra",
+    "pt": "Raposa · Reação ao golpe · Direita",
+    "nl": "Vos · Trefferreactie · Rechts",
+    "pl": "Lis · Reakcja na cios · Prawo",
+    "ru": "Лиса · Реакция на удар · Вправо",
+    "tr": "Tilki · Darbe tepkisi · Sağ",
+    "ja": "キツネ · 被弾 · 右",
+    "ko": "여우 · 피격 · 오른쪽",
+    "zh": "狐狸 · 受击 · 右"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Right",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 31,
+  "moving": 30,
+  "joints": 51,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15,
+  "keys": 511,
+  "fingerprint": "0759552cea023295c0cdbf70c9ada40a5fb1dab28b16179a780e80fcd3d621fa",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-idle-hit-react-right.glb",
+      "bytes": 30976,
+      "sha256": "f77ee33e5991f982a8835dba547623e2416ba40d30ddc0d9687d9b299c820721",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-idle-hit-react-right.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-idle-hit-react-right.glb",
+      "bytes": 231204,
+      "sha256": "511766773256d5f6c462e6160346d47f8a6cc2201a6be181477cad540f07a677",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-idle-hit-react-right.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-idle-hit-react-right.webp",
+      "bytes": 9758,
+      "sha256": "2de7c4833edfa2f7f351afd2e83f41c5498d2b1b35b423ffa7dc0d2ca6514973",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-idle-hit-react-right.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-idle-hit-react-right.mp4",
+      "bytes": 47893,
+      "sha256": "bd8d061c680171e3d5298baa3bd96341f6a047d03faaf40715dadcb24d605163",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-idle-hit-react-right.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.18996,
+      1.38588,
+      -0.04003
+    ],
+    "height": 5.93441,
+    "floor": -0.00193,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Hit reaction · Right (wild-fox-idle-hit-react-right) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-idle-hit-react-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ual-sitting-exit",
+  "label": {
+    "en": "Seated · Exit",
+    "fr": "Assis · Fin",
+    "es": "Sentado · Salida",
+    "de": "Sitzend · Ende",
+    "it": "Seduto · Fine",
+    "pt": "Sentado · Saída",
+    "nl": "Zittend · Einde",
+    "pl": "Na siedząco · Koniec",
+    "ru": "Сидя · Завершение",
+    "tr": "Oturarak · Çıkış",
+    "ja": "座る · 終了",
+    "ko": "앉은 자세 · 종료",
+    "zh": "坐姿 · 结束"
+  },
+  "category": "daily",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Sitting_Exit",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.033333,
+  "channels": 51,
+  "moving": 49,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 48,
+    "rotationDegrees": 98.274956,
+    "translation": 0.415544,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 16.2,
+  "keys": 1570,
+  "fingerprint": "c91b963f6e8b1cd203203aaa82df579669e584efc66bf5be1c455ffc51c6d38d",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sitting-exit.glb",
+      "bytes": 51296,
+      "sha256": "cc3c8adb5ebd93e46decb50d13bc89ab1258fd8b9a0676d914c47a09e47c63b9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sitting-exit.glb"
+    },
+    "model": {
+      "path": "models/ual-sitting-exit.glb",
+      "bytes": 1267572,
+      "sha256": "1cece6a76aedbd693412d70b45c4cc5b0062734114b5b4f4b97c1f2936da8418",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sitting-exit.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sitting-exit.webp",
+      "bytes": 8470,
+      "sha256": "17bbfb1f8929d7ce4787c137ad80e6f560eb1312489517bcf94566f4947430ff",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sitting-exit.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sitting-exit.mp4",
+      "bytes": 83534,
+      "sha256": "ed3f35637298f10c37add8bf33351418666e16f8b524afd649c691bab4bae627",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sitting-exit.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00912,
+      0.86057,
+      -0.01798
+    ],
+    "height": 2.12372,
+    "floor": -0.00307,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Seated · Exit (ual-sitting-exit) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sitting-exit",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

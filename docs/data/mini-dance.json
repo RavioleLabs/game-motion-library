@@ -1,0 +1,97 @@
+{
+  "id": "mini-dance",
+  "label": {
+    "en": "Dance",
+    "fr": "Danser",
+    "es": "Bailar",
+    "de": "Tanzen",
+    "it": "Ballare",
+    "pt": "Dançar",
+    "nl": "Dansen",
+    "pl": "Taniec",
+    "ru": "Танец",
+    "tr": "Dans",
+    "ja": "踊る",
+    "ko": "춤추기",
+    "zh": "跳舞"
+  },
+  "category": "dance",
+  "collection": "mini",
+  "author": "RavioleLabs",
+  "sourceTitle": "Mini",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "dance",
+  "license": "CC-BY-4.0",
+  "rig": "mini-16",
+  "rigHash": "48f12d9ae23eadad",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 5,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 15,
+    "rotationDegrees": 60.385249,
+    "translation": 0.005898,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 41.8,
+  "keys": 3856,
+  "fingerprint": "59a3f503cbd9f728d2b5beb787add1096032eebeadef011452658b270330afc6",
+  "files": {
+    "motion": {
+      "path": "clips/mini-dance.glb",
+      "bytes": 66480,
+      "sha256": "43221476b352e8c6be7142298095810d092be8854dfdc8fcf2e1169ca7ab53fa",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/mini-dance.glb"
+    },
+    "model": {
+      "path": "models/mini-dance.glb",
+      "bytes": 1287012,
+      "sha256": "8fa6f52fddf108dee6914cd950e2ce903cc8ae9322f3f976c5cfe27292cc1662",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/mini-dance.glb"
+    },
+    "poster": {
+      "path": "posters/mini-dance.webp",
+      "bytes": 9154,
+      "sha256": "cbce83667d43acd76854e9fdc94aad779de6f5125e9a158c84c837367b12c2b3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/mini-dance.webp"
+    },
+    "preview": {
+      "path": "previews/mini-dance.mp4",
+      "bytes": 425798,
+      "sha256": "8f9d8b276e801e5a4392de46e38681f8f624e36f787746bbd595304ce4b84077",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 120,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/mini-dance.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01977,
+      0.97518,
+      0.2007
+    ],
+    "height": 2.34013,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dance (mini-dance) · RavioleLabs, Mini, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=mini-dance",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

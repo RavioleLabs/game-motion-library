@@ -1,0 +1,97 @@
+{
+  "id": "ual-zombie-walk-fwd-loop",
+  "label": {
+    "en": "Zombie · Walk · Forward",
+    "fr": "Zombie · Marcher · En avant",
+    "es": "Zombi · Caminar · Adelante",
+    "de": "Zombie · Gehen · Vorwärts",
+    "it": "Zombi · Camminare · Avanti",
+    "pt": "Zumbi · Caminhar · Para frente",
+    "nl": "Zombie · Lopen · Vooruit",
+    "pl": "Zombie · Chód · Do przodu",
+    "ru": "Зомби · Ходьба · Вперёд",
+    "tr": "Zombi · Yürüme · İleri",
+    "ja": "ゾンビ · 歩く · 前進",
+    "ko": "좀비 · 걷기 · 앞으로",
+    "zh": "僵尸 · 行走 · 向前"
+  },
+  "category": "locomotion",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Zombie_Walk_Fwd_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 1.333333,
+  "channels": 52,
+  "moving": 22,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 13.5,
+  "keys": 1052,
+  "fingerprint": "ecc641c337c1a6d7eb681a4a0ce3cf5b74c2758871d8455b36eef776ed229892",
+  "files": {
+    "motion": {
+      "path": "clips/ual-zombie-walk-fwd-loop.glb",
+      "bytes": 43200,
+      "sha256": "504687db31a139f0fc89685b43bd4f5b4c038a3f7aaf69294970783964c8e090",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-zombie-walk-fwd-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-zombie-walk-fwd-loop.glb",
+      "bytes": 1259472,
+      "sha256": "fbdc1e8bc7184492b1250e99ba3ed43795b5b0d0a9a0f5891247350e14882ba7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-zombie-walk-fwd-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-zombie-walk-fwd-loop.webp",
+      "bytes": 11974,
+      "sha256": "f94af46ca1196bfea834195f2bb70c61fa8e568a937ef4bd9dc1844f0cf924ef",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-zombie-walk-fwd-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-zombie-walk-fwd-loop.mp4",
+      "bytes": 143341,
+      "sha256": "1ade2a81321e23b02cacbf5db17c782712c3607e2beb14f580a6c8afc7d75734",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-zombie-walk-fwd-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.05097,
+      0.77077,
+      -0.00322
+    ],
+    "height": 1.8012,
+    "floor": -0.00356,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Zombie · Walk · Forward (ual-zombie-walk-fwd-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-zombie-walk-fwd-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

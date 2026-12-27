@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-attack-headbutt",
+  "label": {
+    "en": "Stag · Headbutt",
+    "fr": "Cerf · Coup de tête",
+    "es": "Ciervo · Cabezazo",
+    "de": "Hirsch · Kopfstoß",
+    "it": "Cervo · Testata",
+    "pt": "Veado · Cabeçada",
+    "nl": "Hert · Kopstoot",
+    "pl": "Jeleń · Uderzenie głową",
+    "ru": "Олень · Удар головой",
+    "tr": "Geyik · Kafa vuruşu",
+    "ja": "雄鹿 · 頭突き",
+    "ko": "수사슴 · 박치기",
+    "zh": "雄鹿 · 头撞"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Headbutt",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.791667,
+  "channels": 22,
+  "moving": 22,
+  "joints": 38,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.176003,
+    "translation": 0.000008,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 33.3,
+  "keys": 440,
+  "fingerprint": "d168bd2ac6fedc2d9aa6cf6c675592977b36cfcdb0f075c365f3ee0e9a5b8de2",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-attack-headbutt.glb",
+      "bytes": 23632,
+      "sha256": "e31e8dc34418c57dc7aaa322c064c2a7ce5fcadb3738e02a7086f9fcadff27cd",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-attack-headbutt.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-attack-headbutt.glb",
+      "bytes": 333976,
+      "sha256": "0957c1f3fc37b07480ae5b1fbe7a32355b9c715787f64bbcb65e621b95b82d2f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-attack-headbutt.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-attack-headbutt.webp",
+      "bytes": 14592,
+      "sha256": "fef0a317461d28c61ee88a5723f42da3bcfc48c1212bcb90074365aafc8d9c0f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-attack-headbutt.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-attack-headbutt.mp4",
+      "bytes": 107607,
+      "sha256": "53fb36f1ac5ec63d53f977bdb962bcc72c5f198031e526eb24952da5519c1838",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-attack-headbutt.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.2924,
+      2.80213,
+      1.07158
+    ],
+    "height": 6.56735,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Headbutt (wild-stag-attack-headbutt) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-attack-headbutt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

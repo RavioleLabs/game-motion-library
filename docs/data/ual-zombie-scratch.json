@@ -1,0 +1,97 @@
+{
+  "id": "ual-zombie-scratch",
+  "label": {
+    "en": "Zombie · Scratch",
+    "fr": "Zombie · Griffer",
+    "es": "Zombi · Arañar",
+    "de": "Zombie · Kratzen",
+    "it": "Zombi · Graffiare",
+    "pt": "Zumbi · Arranhar",
+    "nl": "Zombie · Krabben",
+    "pl": "Zombie · Drapanie",
+    "ru": "Зомби · Царапать",
+    "tr": "Zombi · Tırmalama",
+    "ja": "ゾンビ · 引っかく",
+    "ko": "좀비 · 할퀴기",
+    "zh": "僵尸 · 抓挠"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Zombie_Scratch",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.8,
+  "channels": 52,
+  "moving": 46,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.00004,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 43.4,
+  "keys": 2590,
+  "fingerprint": "5df02cdcc2ca4c0efe4c549611dc67dbdad6e46fde26e08d5592286bcc43dc84",
+  "files": {
+    "motion": {
+      "path": "clips/ual-zombie-scratch.glb",
+      "bytes": 67844,
+      "sha256": "07abc6efed6d45b4a8d894df1caf810635369d8af67f3510a9f053fcd235ec82",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-zombie-scratch.glb"
+    },
+    "model": {
+      "path": "models/ual-zombie-scratch.glb",
+      "bytes": 1284112,
+      "sha256": "2bbb3e8aee39ee92c3348d9963a9d4cfe9d2f6f9c195949119a7e417b425bdda",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-zombie-scratch.glb"
+    },
+    "poster": {
+      "path": "posters/ual-zombie-scratch.webp",
+      "bytes": 11666,
+      "sha256": "59d2b057cc4746386c7d6f580f8c5e441b715e81894de12b495d98ac8b3ccae8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-zombie-scratch.webp"
+    },
+    "preview": {
+      "path": "previews/ual-zombie-scratch.mp4",
+      "bytes": 176731,
+      "sha256": "cf745cf695f8e2dc9026afb9177da096527b01ad59c3fbe776db4d3e4d528958",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 43,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-zombie-scratch.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.13768,
+      0.74816,
+      -0.19469
+    ],
+    "height": 1.95942,
+    "floor": -0.03287,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Zombie · Scratch (ual-zombie-scratch) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-zombie-scratch",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

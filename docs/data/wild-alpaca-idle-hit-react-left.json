@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-idle-hit-react-left",
+  "label": {
+    "en": "Alpaca · Hit reaction · Left",
+    "fr": "Alpaga · Réaction à un choc · Gauche",
+    "es": "Alpaca · Reacción al golpe · Izquierda",
+    "de": "Alpaka · Trefferreaktion · Links",
+    "it": "Alpaca · Reazione al colpo · Sinistra",
+    "pt": "Alpaca · Reação ao golpe · Esquerda",
+    "nl": "Alpaca · Trefferreactie · Links",
+    "pl": "Alpaka · Reakcja na cios · Lewo",
+    "ru": "Альпака · Реакция на удар · Влево",
+    "tr": "Alpaka · Darbe tepkisi · Sol",
+    "ja": "アルパカ · 被弾 · 左",
+    "ko": "알파카 · 피격 · 왼쪽",
+    "zh": "羊驼 · 受击 · 左"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Left",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.583333,
+  "channels": 20,
+  "moving": 19,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 12,
+  "keys": 286,
+  "fingerprint": "bd6e7e3b216943edab49af8b32cc7bce806a946b74a9a41ad830cbebdf7e7c3d",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-idle-hit-react-left.glb",
+      "bytes": 23068,
+      "sha256": "b8a80692aa450d6df6f8d165f70b055fa2773785637f0aa2a45daa4d0c0fab38",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-idle-hit-react-left.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-idle-hit-react-left.glb",
+      "bytes": 245704,
+      "sha256": "da1f96eaf03b956ea4ac3b044e877346256a0bc649df207fbe6eb78c7c44b724",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-idle-hit-react-left.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-idle-hit-react-left.webp",
+      "bytes": 11434,
+      "sha256": "1ae59c6bfb98266f3add73e46a04ea12c6e30f50e1f78be1e249f8b40060db11",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-idle-hit-react-left.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-idle-hit-react-left.mp4",
+      "bytes": 54484,
+      "sha256": "f16e1962adfcd72b7e6f55be2d9b438ccad3cee71b97f453e207fcddad46d02f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 14,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-idle-hit-react-left.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      0.13894,
+      2.58703,
+      0.33063
+    ],
+    "height": 6.25586,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Hit reaction · Left (wild-alpaca-idle-hit-react-left) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-idle-hit-react-left",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

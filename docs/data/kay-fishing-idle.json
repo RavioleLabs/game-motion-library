@@ -1,0 +1,97 @@
+{
+  "id": "kay-fishing-idle",
+  "label": {
+    "en": "Fish · Idle",
+    "fr": "Pêcher · Repos",
+    "es": "Pescar · Reposo",
+    "de": "Angeln · Ruhe",
+    "it": "Pescare · Riposo",
+    "pt": "Pescar · Repouso",
+    "nl": "Vissen · Rust",
+    "pl": "Łowienie ryb · Spoczynek",
+    "ru": "Рыбачить · Покой",
+    "tr": "Balık tutma · Bekleme",
+    "ja": "釣り · 待機",
+    "ko": "낚시 · 대기",
+    "zh": "钓鱼 · 待机"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Fishing_Idle",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.333333,
+  "channels": 23,
+  "moving": 14,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.3,
+  "keys": 807,
+  "fingerprint": "b72d74047875ef38b484a6e603d189cc834d4bc6464e139f326f7facef309e50",
+  "files": {
+    "motion": {
+      "path": "clips/kay-fishing-idle.glb",
+      "bytes": 23284,
+      "sha256": "8b764275025509563ac4b3cb64496b913bddcd1df4454169a18950b92b0c5c41",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-fishing-idle.glb"
+    },
+    "model": {
+      "path": "models/kay-fishing-idle.glb",
+      "bytes": 1254836,
+      "sha256": "a3ed2b35585579695acd15ba7340fb7ee3058ff1997f94c7f6913f809903d086",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-fishing-idle.glb"
+    },
+    "poster": {
+      "path": "posters/kay-fishing-idle.webp",
+      "bytes": 9572,
+      "sha256": "15b0d7ef9b626bac31404dac4fd61ab25b96f552ed77964e4ee0fcc52f54b31d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-fishing-idle.webp"
+    },
+    "preview": {
+      "path": "previews/kay-fishing-idle.mp4",
+      "bytes": 71794,
+      "sha256": "07fb89891abe5816416334219f3f923640b500019805b733813a4de52d89a61f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 56,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-fishing-idle.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05148,
+      0.8989,
+      0.14017
+    ],
+    "height": 2.13331,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fish · Idle (kay-fishing-idle) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-fishing-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

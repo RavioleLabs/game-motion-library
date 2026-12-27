@@ -1,0 +1,100 @@
+{
+  "id": "studio-wash-clothes",
+  "label": {
+    "en": "Wash clothes",
+    "fr": "Laver le linge",
+    "es": "Lavar ropa",
+    "de": "Wäsche waschen",
+    "it": "Lavare i panni",
+    "pt": "Lavar roupa",
+    "nl": "Kleding wassen",
+    "pl": "Pranie",
+    "ru": "Стирать бельё",
+    "tr": "Çamaşır yıkama",
+    "ja": "洗濯",
+    "ko": "빨래하기",
+    "zh": "洗衣"
+  },
+  "category": "work",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Laver le linge",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "linen",
+    "basin"
+  ],
+  "angle": 0.62,
+  "duration": 4.4,
+  "channels": 44,
+  "moving": 21,
+  "joints": 54,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 9.2,
+  "keys": 2816,
+  "fingerprint": "e6c1872c846c063dcba23e13f12974304e405b5d0b5e08571a9f442e483b10a4",
+  "files": {
+    "motion": {
+      "path": "clips/studio-wash-clothes.glb",
+      "bytes": 63772,
+      "sha256": "f9558418b860bbb393227b5288020db1e140af2d58357e5106028712af9a0986",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-wash-clothes.glb"
+    },
+    "model": {
+      "path": "models/studio-wash-clothes.glb",
+      "bytes": 1303180,
+      "sha256": "29b7441e581c86d475be37e31b40e8d41528dad1b7db1515b721035a1cde6f94",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-wash-clothes.glb"
+    },
+    "poster": {
+      "path": "posters/studio-wash-clothes.webp",
+      "bytes": 10248,
+      "sha256": "0e7145f5ecf8b7d2417a4021805400e5ab3844c46c190f5acabae9466414dbc2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-wash-clothes.webp"
+    },
+    "preview": {
+      "path": "previews/studio-wash-clothes.mp4",
+      "bytes": 163317,
+      "sha256": "c5742debdeec25a40d2063e75649f237ddc147f902f7006a23a58c8c9abed1c0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 106,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-wash-clothes.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.00026,
+      0.89038,
+      0.37899
+    ],
+    "height": 2.2164,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Wash clothes (studio-wash-clothes) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-wash-clothes",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

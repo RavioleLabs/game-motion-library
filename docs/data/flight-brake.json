@@ -1,0 +1,97 @@
+{
+  "id": "flight-brake",
+  "label": {
+    "en": "Brake",
+    "fr": "Freiner",
+    "es": "Frenar",
+    "de": "Bremsen",
+    "it": "Frenare",
+    "pt": "Frear",
+    "nl": "Remmen",
+    "pl": "Hamowanie",
+    "ru": "Торможение",
+    "tr": "Frenleme",
+    "ja": "制動",
+    "ko": "제동",
+    "zh": "制动"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "brake",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.78,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 15,
+    "rotationDegrees": 89.992151,
+    "translation": 0.006586,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 42.1,
+  "keys": 1376,
+  "fingerprint": "fb407f83369555842149a459340c5708f44d828e284d32233f63a6ee9aa1771c",
+  "files": {
+    "motion": {
+      "path": "clips/flight-brake.glb",
+      "bytes": 26792,
+      "sha256": "8e0715189a738f1bbdcc1b2484d02cae3a6471fbe18506a10629df16b191cc5b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-brake.glb"
+    },
+    "model": {
+      "path": "models/flight-brake.glb",
+      "bytes": 1257504,
+      "sha256": "22bb2f959e3f69e800036bb8d5ef0b01ec07f94550c58ed264dfa2389ffb2db0",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-brake.glb"
+    },
+    "poster": {
+      "path": "posters/flight-brake.webp",
+      "bytes": 9852,
+      "sha256": "cf22dfed54f15370a108f51eebcb55ac4154a170808c2aa7c153e825f57dfad6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-brake.webp"
+    },
+    "preview": {
+      "path": "previews/flight-brake.mp4",
+      "bytes": 154635,
+      "sha256": "46826ea330d0e8a98aab5ec0e3cca0cc5ca15f3c9d70a1586d9eed0d6038ec14",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 43,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-brake.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.00088,
+      0.85388,
+      0.00743
+    ],
+    "height": 2.17184,
+    "floor": -0.07452,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Brake (flight-brake) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-brake",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

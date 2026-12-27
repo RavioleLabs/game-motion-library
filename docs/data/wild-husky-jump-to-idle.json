@@ -1,0 +1,97 @@
+{
+  "id": "wild-husky-jump-to-idle",
+  "label": {
+    "en": "Husky · Jump → Idle",
+    "fr": "Husky · Sauter → Repos",
+    "es": "Husky · Saltar → Reposo",
+    "de": "Husky · Springen → Ruhe",
+    "it": "Husky · Saltare → Riposo",
+    "pt": "Husky · Pular → Repouso",
+    "nl": "Husky · Springen → Rust",
+    "pl": "Husky · Skok → Spoczynek",
+    "ru": "Хаски · Прыжок → Покой",
+    "tr": "Husky · Zıplama → Bekleme",
+    "ja": "ハスキー · ジャンプ → 待機",
+    "ko": "허스키 · 점프 → 대기",
+    "zh": "哈士奇 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_ToIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-husky",
+  "rigHash": "e19266f3f9cc1c76",
+  "species": "husky",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 47,
+  "moving": 44,
+  "joints": 49,
+  "endpoints": {
+    "match": false,
+    "failing": 28,
+    "rotationDegrees": 110.807315,
+    "translation": 0.008208,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 72.2,
+  "keys": 1455,
+  "fingerprint": "ea80ce4b62c145caed7e21d642ebc2ce90166d4688857f63823bc919f4f42f40",
+  "files": {
+    "motion": {
+      "path": "clips/wild-husky-jump-to-idle.glb",
+      "bytes": 47852,
+      "sha256": "541e1105ace6cae0ea3f9c2ebf86a52ea6c4ce1aafe0337a9585a3e41765a015",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-husky-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-husky-jump-to-idle.glb",
+      "bytes": 255508,
+      "sha256": "1de60b0b54cbbf8fdbfd3391d999b62148ce2fa2b809d09b0cf9c7f6d4151f27",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-husky-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-husky-jump-to-idle.webp",
+      "bytes": 9844,
+      "sha256": "f7a3e371a5673018bed8ad751e3676f9c1273c574fed67ca6d88450a80f5b76f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-husky-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-husky-jump-to-idle.mp4",
+      "bytes": 146498,
+      "sha256": "90fe1b024d63478bb1d7d6319fc9c19f98a98dd385f7c36d171d8acf9a38f5da",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-husky-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-husky",
+  "display": {
+    "center": [
+      -0.13592,
+      1.8764,
+      0.38566
+    ],
+    "height": 4.89043,
+    "floor": -0.15825,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Husky · Jump → Idle (wild-husky-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-husky-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

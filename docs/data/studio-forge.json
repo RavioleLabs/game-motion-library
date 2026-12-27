@@ -1,0 +1,111 @@
+{
+  "id": "studio-forge",
+  "label": {
+    "en": "Forge",
+    "fr": "Forger",
+    "es": "Forjar",
+    "de": "Schmieden",
+    "it": "Forgiare",
+    "pt": "Forjar",
+    "nl": "Smeden",
+    "pl": "Kucie",
+    "ru": "Ковать",
+    "tr": "Demir dövme",
+    "ja": "鍛冶",
+    "ko": "단조하기",
+    "zh": "锻造"
+  },
+  "category": "work",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Forger",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "hammer",
+    "anvil"
+  ],
+  "angle": -0.91,
+  "duration": 2.7,
+  "channels": 43,
+  "moving": 23,
+  "joints": 53,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15.5,
+  "keys": 1906,
+  "fingerprint": "df84e6400e47215ec75c08b670da56582495a3d6afb4430baddce44276dc66ce",
+  "files": {
+    "motion": {
+      "path": "clips/studio-forge.glb",
+      "bytes": 49856,
+      "sha256": "e0507d513012c0947688b395a467d37864585d1dd55a48a9857746e33fa86e33",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-forge.glb"
+    },
+    "model": {
+      "path": "models/studio-forge.glb",
+      "bytes": 1312924,
+      "sha256": "03bd9f5af15b2ce7c6d78b71342b5aa82379c96a69a4f0571c6fbe9d48c105de",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-forge.glb"
+    },
+    "poster": {
+      "path": "posters/studio-forge.webp",
+      "bytes": 13928,
+      "sha256": "2db7297e9ce0e5ccf6aeb7a371fe459060820383db730ef1c778d48aa285e9f9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-forge.webp"
+    },
+    "preview": {
+      "path": "previews/studio-forge.mp4",
+      "bytes": 118094,
+      "sha256": "1064022d1ee9b11df1127ce5f5eb2a578a154d7919bee69330d385c7dd7772f5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 65,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-forge.mp4"
+    },
+    "hd": {
+      "path": "samples/studio-forge.mp4",
+      "bytes": 334615,
+      "sha256": "d25c5e329bfcbf7bb89f0522d645a89b42c6fea08fab00f6a10d4f3e2c05448a",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 81,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/studio-forge.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.12143,
+      0.94199,
+      0.22548
+    ],
+    "height": 2.26532,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Forge (studio-forge) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-forge",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

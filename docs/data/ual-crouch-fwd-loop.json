@@ -1,0 +1,97 @@
+{
+  "id": "ual-crouch-fwd-loop",
+  "label": {
+    "en": "Crouch · Forward",
+    "fr": "S’accroupir · En avant",
+    "es": "Agacharse · Adelante",
+    "de": "Hocken · Vorwärts",
+    "it": "Accovacciarsi · Avanti",
+    "pt": "Agachar · Para frente",
+    "nl": "Hurken · Vooruit",
+    "pl": "Kucanie · Do przodu",
+    "ru": "Присесть · Вперёд",
+    "tr": "Çömelme · İleri",
+    "ja": "しゃがむ · 前進",
+    "ko": "웅크리기 · 앞으로",
+    "zh": "蹲下 · 向前"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Crouch_Fwd_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2,
+  "channels": 51,
+  "moving": 18,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 16.2,
+  "keys": 1131,
+  "fingerprint": "26e55c80500bf64f33b8f67f98df20a02d430f38cdd69c2e4dee1345bcd043ee",
+  "files": {
+    "motion": {
+      "path": "clips/ual-crouch-fwd-loop.glb",
+      "bytes": 44192,
+      "sha256": "796a62e7454ca3e68b4d57e2b6e642d9c45cb0af0bfbbd9645acd1e61ff43554",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-crouch-fwd-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-crouch-fwd-loop.glb",
+      "bytes": 1260476,
+      "sha256": "1d798319c7eaef133c2a9a0453fcaa925e145249361c1b198ef90e6c2d866533",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-crouch-fwd-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-crouch-fwd-loop.webp",
+      "bytes": 15556,
+      "sha256": "7fafbf4bfd4ebbc884e89cea0e44fe2c5ff0a4e0ac12f4f490fe90241823580f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-crouch-fwd-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-crouch-fwd-loop.mp4",
+      "bytes": 215717,
+      "sha256": "abdeb4816f60f23397277239b702e75c6f2fa4382e5d9b9d3a324c65f35e1187",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-crouch-fwd-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01587,
+      0.52874,
+      -0.10037
+    ],
+    "height": 1.3713,
+    "floor": -0.01027,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Crouch · Forward (ual-crouch-fwd-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-crouch-fwd-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

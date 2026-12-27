@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-eating",
+  "label": {
+    "en": "Shiba Inu · Eat",
+    "fr": "Shiba inu · Manger",
+    "es": "Shiba inu · Comer",
+    "de": "Shiba Inu · Essen",
+    "it": "Shiba inu · Mangiare",
+    "pt": "Shiba inu · Comer",
+    "nl": "Shiba inu · Eten",
+    "pl": "Shiba inu · Jedzenie",
+    "ru": "Сиба-ину · Есть",
+    "tr": "Shiba Inu · Yeme",
+    "ja": "柴犬 · 食べる",
+    "ko": "시바견 · 먹기",
+    "zh": "柴犬 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 2.5,
+  "channels": 21,
+  "moving": 19,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 8,
+    "rotationDegrees": 5.795161,
+    "translation": 0.000067,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 7,
+  "keys": 1161,
+  "fingerprint": "1531f5d60eeb7db5b9e5c84876b84a61a6b6e9b5edc6e7d6c2bae4088277fed4",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-eating.glb",
+      "bytes": 37756,
+      "sha256": "3a61c75689bebe17b4423ede30c3b3701b48d19656346c7176bdc853458c6b92",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-eating.glb",
+      "bytes": 249540,
+      "sha256": "e7d63d813850f2cbdbb1a8c8fd4a368ecdeffe91cd98d8415e3b25efd241cb23",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-eating.webp",
+      "bytes": 12812,
+      "sha256": "1bc0ae3a1c4b8c1637950ee5076ad93b39bc8a1bda7f4d3ea8dd3a2c3b2be4e3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-eating.mp4",
+      "bytes": 133614,
+      "sha256": "5d23e272e77e76baea99b29124aa1634cf62cf5dbd6fe942778fb12ff437a13d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-eating.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      -0.02885,
+      1.42656,
+      0.74662
+    ],
+    "height": 4.55011,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Eat (wild-shiba-inu-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

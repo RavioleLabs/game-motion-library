@@ -1,0 +1,97 @@
+{
+  "id": "ual-ninja-jump-start",
+  "label": {
+    "en": "Ninja · Jump · Start",
+    "fr": "Ninja · Sauter · Début",
+    "es": "Ninja · Saltar · Inicio",
+    "de": "Ninja · Springen · Start",
+    "it": "Ninja · Saltare · Inizio",
+    "pt": "Ninja · Pular · Início",
+    "nl": "Ninja · Springen · Start",
+    "pl": "Ninja · Skok · Początek",
+    "ru": "Ниндзя · Прыжок · Начало",
+    "tr": "Ninja · Zıplama · Başlangıç",
+    "ja": "忍者 · ジャンプ · 開始",
+    "ko": "닌자 · 점프 · 시작",
+    "zh": "忍者 · 跳跃 · 开始"
+  },
+  "category": "agility",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "NinjaJump_Start",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.966667,
+  "channels": 50,
+  "moving": 35,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 35,
+    "rotationDegrees": 87.113871,
+    "translation": 0.379276,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 105.6,
+  "keys": 1268,
+  "fingerprint": "43c766a93d51cfe9cfd509cef293489ffda3ae938fcac842b71d38af38575152",
+  "files": {
+    "motion": {
+      "path": "clips/ual-ninja-jump-start.glb",
+      "bytes": 46248,
+      "sha256": "0cfdb635d8fc9d3808b4af4ce8841009b31b5c27673be1619b7c8da0ae24c10e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-ninja-jump-start.glb"
+    },
+    "model": {
+      "path": "models/ual-ninja-jump-start.glb",
+      "bytes": 1262520,
+      "sha256": "14f2c18cfe0b4518e60b96116972eabb35fbc830ea26fad916e222030a74c610",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-ninja-jump-start.glb"
+    },
+    "poster": {
+      "path": "posters/ual-ninja-jump-start.webp",
+      "bytes": 8832,
+      "sha256": "b5cb44c96e46bf9fb1e7167ff60716a3ac38957e93ea9d00ffb7ff9e24cedafd",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-ninja-jump-start.webp"
+    },
+    "preview": {
+      "path": "previews/ual-ninja-jump-start.mp4",
+      "bytes": 69699,
+      "sha256": "5c217aeab146c2188651f02230f857d8a1b7e8ac5cf62da98f77a2df2f86c351",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 23,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-ninja-jump-start.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.0067,
+      0.80799,
+      -0.19622
+    ],
+    "height": 2.08742,
+    "floor": -0.05944,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Ninja · Jump · Start (ual-ninja-jump-start) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-ninja-jump-start",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

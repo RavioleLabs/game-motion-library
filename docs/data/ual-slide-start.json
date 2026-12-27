@@ -1,0 +1,97 @@
+{
+  "id": "ual-slide-start",
+  "label": {
+    "en": "Slide · Start",
+    "fr": "Glissade · Début",
+    "es": "Deslizarse · Inicio",
+    "de": "Rutschen · Start",
+    "it": "Scivolata · Inizio",
+    "pt": "Deslizar · Início",
+    "nl": "Glijden · Start",
+    "pl": "Ślizg · Początek",
+    "ru": "Скольжение · Начало",
+    "tr": "Kayma · Başlangıç",
+    "ja": "スライディング · 開始",
+    "ko": "슬라이딩 · 시작",
+    "zh": "滑行 · 开始"
+  },
+  "category": "agility",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Slide_Start",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.04,
+  "duration": 0.833333,
+  "channels": 51,
+  "moving": 35,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 18,
+    "rotationDegrees": 130.935684,
+    "translation": 0.783293,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 54.8,
+  "keys": 1076,
+  "fingerprint": "924f390caef7959fdc0f1132630b5d319c0b73cfb50ccec18cae6c293a481c08",
+  "files": {
+    "motion": {
+      "path": "clips/ual-slide-start.glb",
+      "bytes": 43372,
+      "sha256": "959f492956a2d8b2fe5e69060907fba7c5ce4ac99eeba93b8f3da18ccff6801a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-slide-start.glb"
+    },
+    "model": {
+      "path": "models/ual-slide-start.glb",
+      "bytes": 1259652,
+      "sha256": "45dce12fa4c3a27491c127d5bc11c1eaf73bb9d2f864c53c2e0fa7ca2a726e50",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-slide-start.glb"
+    },
+    "poster": {
+      "path": "posters/ual-slide-start.webp",
+      "bytes": 10312,
+      "sha256": "ffb36376c3d66664bc7464b40853c4877a57a818cd309ce946de4ae39136cf53",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-slide-start.webp"
+    },
+    "preview": {
+      "path": "previews/ual-slide-start.mp4",
+      "bytes": 82860,
+      "sha256": "518aa83597f715b36647ca9b3543c908381276c07ca5b992a9ff7278f28e83ec",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-slide-start.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.09193,
+      0.76503,
+      0.02086
+    ],
+    "height": 2.03489,
+    "floor": -0.08495,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Slide · Start (ual-slide-start) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-slide-start",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

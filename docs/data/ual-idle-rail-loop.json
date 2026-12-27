@@ -1,0 +1,97 @@
+{
+  "id": "ual-idle-rail-loop",
+  "label": {
+    "en": "Lean on railing",
+    "fr": "Accoudé à la rambarde",
+    "es": "Apoyado en baranda",
+    "de": "Am Geländer lehnen",
+    "it": "Appoggiarsi alla ringhiera",
+    "pt": "Apoiar no corrimão",
+    "nl": "Tegen reling leunen",
+    "pl": "Oparcie o barierkę",
+    "ru": "На перилах",
+    "tr": "Korkuluğa yaslanma",
+    "ja": "手すりにもたれる",
+    "ko": "난간에 기대기",
+    "zh": "倚靠栏杆"
+  },
+  "category": "daily",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Idle_Rail_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.5,
+  "channels": 50,
+  "moving": 14,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.5,
+  "keys": 2825,
+  "fingerprint": "fc9e1f21f7409ba2c74964cbed70b02de58c718070e1cbb7144eabf05fb2071f",
+  "files": {
+    "motion": {
+      "path": "clips/ual-idle-rail-loop.glb",
+      "bytes": 71172,
+      "sha256": "55cb61de4598c97657e308fd237a6cbd04a4ceed960f11c0635c979a0f40069c",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-idle-rail-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-idle-rail-loop.glb",
+      "bytes": 1287436,
+      "sha256": "97a3d7c661643bd176ed4611fa34f1625e869850c811a7db4bcc42b1a72928ce",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-idle-rail-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-idle-rail-loop.webp",
+      "bytes": 10214,
+      "sha256": "2e0b8c564c19dd8dec8493655297a926d114ff9298fc9b3ef04d529fdd5fdda0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-idle-rail-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-idle-rail-loop.mp4",
+      "bytes": 63443,
+      "sha256": "51032c1298c58cea60f76b4210aa78157074bbb3f88a90a76d2be15e1be5281e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-idle-rail-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.07535,
+      0.77706,
+      -0.18849
+    ],
+    "height": 1.91765,
+    "floor": -0.01498,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Lean on railing (ual-idle-rail-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-idle-rail-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

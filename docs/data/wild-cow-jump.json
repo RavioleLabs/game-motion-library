@@ -1,0 +1,97 @@
+{
+  "id": "wild-cow-jump",
+  "label": {
+    "en": "Cow · Jump",
+    "fr": "Vache · Sauter",
+    "es": "Vaca · Saltar",
+    "de": "Kuh · Springen",
+    "it": "Mucca · Saltare",
+    "pt": "Vaca · Pular",
+    "nl": "Koe · Springen",
+    "pl": "Krowa · Skok",
+    "ru": "Корова · Прыжок",
+    "tr": "İnek · Zıplama",
+    "ja": "牛 · ジャンプ",
+    "ko": "소 · 점프",
+    "zh": "奶牛 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-cow",
+  "rigHash": "11b12caf1bc4ec72",
+  "species": "cow",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.708333,
+  "channels": 33,
+  "moving": 33,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 51,
+  "keys": 1386,
+  "fingerprint": "5589a9196ef7e08f8d1c82d5357768972ada3083f6ee549512e56b4493bba08d",
+  "files": {
+    "motion": {
+      "path": "clips/wild-cow-jump.glb",
+      "bytes": 36740,
+      "sha256": "99e9dec20f6dc2779db909a380f19c7ed9763f387ce0257de3a7cd98c221e5e7",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-cow-jump.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-cow-jump.glb",
+      "bytes": 152492,
+      "sha256": "6a2f9ff3941aa593a87125f0cb2745185b45c91d0df1af8601d32ce0e8d3d678",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-cow-jump.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-cow-jump.webp",
+      "bytes": 8480,
+      "sha256": "acace5553c2ec1e93fd8700f61b38f96f75a8a52f687f030b93fd9b22e8eeb5f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-cow-jump.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-cow-jump.mp4",
+      "bytes": 123390,
+      "sha256": "e21ae920838f50d486fabc09466c6609554ac72abac12304f4cbfffffbbd9252",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 41,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-cow-jump.mp4"
+    }
+  },
+  "previewRig": "wild-cow",
+  "display": {
+    "center": [
+      -0.11655,
+      2.30343,
+      0.12645
+    ],
+    "height": 11.86376,
+    "floor": -0.11632,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Cow · Jump (wild-cow-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-cow-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-idle",
+  "label": {
+    "en": "Bull · Idle",
+    "fr": "Taureau · Repos",
+    "es": "Toro · Reposo",
+    "de": "Stier · Ruhe",
+    "it": "Toro · Riposo",
+    "pt": "Touro · Repouso",
+    "nl": "Stier · Rust",
+    "pl": "Byk · Spoczynek",
+    "ru": "Бык · Покой",
+    "tr": "Boğa · Bekleme",
+    "ja": "雄牛 · 待機",
+    "ko": "황소 · 대기",
+    "zh": "公牛 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 25,
+  "moving": 25,
+  "joints": 42,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.5,
+  "keys": 2025,
+  "fingerprint": "054a90b2d3bac07a9062f2fd654badfa9366b35e547c38c95c88236137de90a6",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-idle.glb",
+      "bytes": 50372,
+      "sha256": "b2d94f1d6bad6ef85361d779bcfd80622936ecf82494fdd63692dd0cc270812e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-idle.glb",
+      "bytes": 310884,
+      "sha256": "6fc5028b2370267fa83e64874c16b11739945eba0d6ada377663fbcde84c7546",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-idle.webp",
+      "bytes": 11008,
+      "sha256": "0cbff97bd163ccf062f0153b9a54cf155ee49941c17995ccde74ca2a6e9bf5f3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-idle.mp4",
+      "bytes": 101611,
+      "sha256": "e86ba07c9914d8a19faaeee1e08b6c8d7df14391ff54d0fa7e6ad36b6f3d341c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-idle.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.08394,
+      2.20513,
+      0.72151
+    ],
+    "height": 9.31589,
+    "floor": -0.05551,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Idle (wild-bull-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

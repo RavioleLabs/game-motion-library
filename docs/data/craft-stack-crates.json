@@ -1,0 +1,97 @@
+{
+  "id": "craft-stack-crates",
+  "label": {
+    "en": "Stack crates",
+    "fr": "Empiler des caisses",
+    "es": "Apilar cajas",
+    "de": "Kisten stapeln",
+    "it": "Impilare casse",
+    "pt": "Empilhar caixas",
+    "nl": "Kratten stapelen",
+    "pl": "Układanie skrzyń",
+    "ru": "Ставить ящики",
+    "tr": "Kasa dizme",
+    "ja": "箱を積む",
+    "ko": "상자 쌓기",
+    "zh": "堆箱子"
+  },
+  "category": "work",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Empiler des caisses",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 3.6,
+  "channels": 11,
+  "moving": 11,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0.000005,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 2.3,
+  "keys": 1199,
+  "fingerprint": "65455f35a5ba51e47cc775f131a9b0ed4833d62ec3ae66b240dabdb91b55cb72",
+  "files": {
+    "motion": {
+      "path": "clips/craft-stack-crates.glb",
+      "bytes": 22872,
+      "sha256": "57134638d6d07b88df9e169de36d31c9773018dc8c37c48b977e04dbfbef8441",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-stack-crates.glb"
+    },
+    "model": {
+      "path": "models/craft-stack-crates.glb",
+      "bytes": 1264684,
+      "sha256": "23db23464784f437518b88e2bf50ca0a0b6b2d5d68884c3f628c39091d7f1a5b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-stack-crates.glb"
+    },
+    "poster": {
+      "path": "posters/craft-stack-crates.webp",
+      "bytes": 10384,
+      "sha256": "d320ccaa598a9221e1c408f096b8cd978bafc30cbe69cdba4ae0e3cc35329254",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-stack-crates.webp"
+    },
+    "preview": {
+      "path": "previews/craft-stack-crates.mp4",
+      "bytes": 202888,
+      "sha256": "a847330a6fdca0beffe055025871466ca77fc5a283c9222370dae9ae037f9408",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 86,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-stack-crates.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02069,
+      0.92029,
+      0.32773
+    ],
+    "height": 2.16117,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Stack crates (craft-stack-crates) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-stack-crates",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

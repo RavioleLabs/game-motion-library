@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-idle-2",
+  "label": {
+    "en": "Horse · Idle · 2",
+    "fr": "Cheval · Repos · 2",
+    "es": "Caballo · Reposo · 2",
+    "de": "Pferd · Ruhe · 2",
+    "it": "Cavallo · Riposo · 2",
+    "pt": "Cavalo · Repouso · 2",
+    "nl": "Paard · Rust · 2",
+    "pl": "Koń · Spoczynek · 2",
+    "ru": "Лошадь · Покой · 2",
+    "tr": "At · Bekleme · 2",
+    "ja": "馬 · 待機 · 2",
+    "ko": "말 · 대기 · 2",
+    "zh": "马 · 待机 · 2"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 27,
+  "moving": 27,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 7.1,
+  "keys": 2187,
+  "fingerprint": "c83864f9a89ec0ac6485fc305d7e881f560f1a3d733b21f1650c82f865aec0f7",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-idle-2.glb",
+      "bytes": 55548,
+      "sha256": "b75c18ffb7bf859dd2f75bdd728da2adf424a4c10e55f847bdfa0849be39ac36",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-idle-2.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-idle-2.glb",
+      "bytes": 291972,
+      "sha256": "32b1063820939ea26b6d6de78de11d45004f4b761c87e92425a41c596e4940e4",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-idle-2.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-idle-2.webp",
+      "bytes": 12182,
+      "sha256": "915becb80b62e80cf524d881e37552248fb61aa1c9a18c51044a4a8629cf57a0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-idle-2.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-idle-2.mp4",
+      "bytes": 141007,
+      "sha256": "12d7f5e8c8e4f281a4332495eea5889be81101e900a6b3c2df41f80187879f82",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-idle-2.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      -0.09515,
+      2.20868,
+      0.31707
+    ],
+    "height": 6.54004,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Idle · 2 (wild-horse-idle-2) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-idle-2",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-walk",
+  "label": {
+    "en": "Horse · Walk",
+    "fr": "Cheval · Marcher",
+    "es": "Caballo · Caminar",
+    "de": "Pferd · Gehen",
+    "it": "Cavallo · Camminare",
+    "pt": "Cavalo · Caminhar",
+    "nl": "Paard · Lopen",
+    "pl": "Koń · Chód",
+    "ru": "Лошадь · Ходьба",
+    "tr": "At · Yürüme",
+    "ja": "馬 · 歩く",
+    "ko": "말 · 걷기",
+    "zh": "马 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.166667,
+  "channels": 38,
+  "moving": 37,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.3,
+  "keys": 1074,
+  "fingerprint": "efc3f150b06e6d73de28fa68719d838c77a4fea4b1441c579b7ed227683e472b",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-walk.glb",
+      "bytes": 40056,
+      "sha256": "09c5e1a1b37e668bf4d0fb776e95b2fe6e9cf01df5335bde7f4d030b0ed112b1",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-walk.glb",
+      "bytes": 276520,
+      "sha256": "2c41df76b68296a4acc990fd52a31afe931ba6199275f68cf9b8557d96446c6d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-walk.webp",
+      "bytes": 12894,
+      "sha256": "a179d1d1d5b33149e9698c6b10deb0faf95324289b9171e8fa1a585a537537db",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-walk.mp4",
+      "bytes": 128030,
+      "sha256": "a41c2e9be912f34698a59a16c6a4803bf6889abeb690a166bb7a1a79e7c4b3f7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-walk.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      -0.10367,
+      2.1106,
+      0.29384
+    ],
+    "height": 6.28442,
+    "floor": -0.04316,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Walk (wild-horse-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

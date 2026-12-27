@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-idle-headlow",
+  "label": {
+    "en": "Bull · Idle · Head lowered",
+    "fr": "Taureau · Repos · Tête baissée",
+    "es": "Toro · Reposo · Cabeza baja",
+    "de": "Stier · Ruhe · Kopf gesenkt",
+    "it": "Toro · Riposo · Testa bassa",
+    "pt": "Touro · Repouso · Cabeça baixa",
+    "nl": "Stier · Rust · Kop omlaag",
+    "pl": "Byk · Spoczynek · Głowa w dół",
+    "ru": "Бык · Покой · Голова опущена",
+    "tr": "Boğa · Bekleme · Baş aşağı",
+    "ja": "雄牛 · 待機 · 頭を下げる",
+    "ko": "황소 · 대기 · 머리 숙임",
+    "zh": "公牛 · 待机 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_Headlow",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 27,
+  "moving": 26,
+  "joints": 42,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.8,
+  "keys": 2107,
+  "fingerprint": "843ac071381f7496893275f9da170069964624995aedb716d382cf99b2b5b96d",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-idle-headlow.glb",
+      "bytes": 51936,
+      "sha256": "b5f2adc22e14059915179ad4a92f33369c283f553d47694e568ea2774e37bf8c",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-idle-headlow.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-idle-headlow.glb",
+      "bytes": 312464,
+      "sha256": "5c089cebfc53fbc298a25a228cb16c7b4e4239ce462c13dee37cf4e199115556",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-idle-headlow.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-idle-headlow.webp",
+      "bytes": 10994,
+      "sha256": "d0091b1d63e8f3025d0c6af78d30b4859c5abbdd0bf9fd23810191e0ee1c91ad",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-idle-headlow.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-idle-headlow.mp4",
+      "bytes": 145781,
+      "sha256": "bdea37340618d6ecbe184fe9e2461ccebd2a5788593d01ba832d2bd4ea17e423",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-idle-headlow.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.18475,
+      2.23046,
+      0.79689
+    ],
+    "height": 9.11477,
+    "floor": -0.05551,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Idle · Head lowered (wild-bull-idle-headlow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-idle-headlow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-husky-death",
+  "label": {
+    "en": "Husky · Death",
+    "fr": "Husky · Mort",
+    "es": "Husky · Muerte",
+    "de": "Husky · Tod",
+    "it": "Husky · Morte",
+    "pt": "Husky · Morte",
+    "nl": "Husky · Dood",
+    "pl": "Husky · Śmierć",
+    "ru": "Хаски · Смерть",
+    "tr": "Husky · Ölüm",
+    "ja": "ハスキー · 死亡",
+    "ko": "허스키 · 사망",
+    "zh": "哈士奇 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-husky",
+  "rigHash": "e19266f3f9cc1c76",
+  "species": "husky",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 38,
+  "moving": 37,
+  "joints": 49,
+  "endpoints": {
+    "match": false,
+    "failing": 28,
+    "rotationDegrees": 107.50006,
+    "translation": 0.008874,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 32.8,
+  "keys": 963,
+  "fingerprint": "44d93577e503ddc8da819424e1298feec841a5ffea35a14343cde09e343c107f",
+  "files": {
+    "motion": {
+      "path": "clips/wild-husky-death.glb",
+      "bytes": 38816,
+      "sha256": "04316466f74c638a11773518db06533f1041c47176b55df98bd7d85adf51f1d7",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-husky-death.glb"
+    },
+    "model": {
+      "path": "models/wild-husky-death.glb",
+      "bytes": 246452,
+      "sha256": "76356a4e1d084c4f5b6c261eec78911e7389b2fefca8e37065bfdb3d28f10fb0",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-husky-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-husky-death.webp",
+      "bytes": 6156,
+      "sha256": "348abb9199107e910c61482af6998c53f26975694d9f8ee53c7960d14986c3bc",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-husky-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-husky-death.mp4",
+      "bytes": 80428,
+      "sha256": "aaacb2d6a67c10bbf4d2da9057ca95011463f65c51657c4f7ad82a745d5bf26c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-husky-death.mp4"
+    }
+  },
+  "previewRig": "wild-husky",
+  "display": {
+    "center": [
+      0.97069,
+      1.39487,
+      0.43682
+    ],
+    "height": 5.45195,
+    "floor": -0.1529,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Husky · Death (wild-husky-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-husky-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

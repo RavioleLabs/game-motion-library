@@ -1,0 +1,97 @@
+{
+  "id": "stage-write",
+  "label": {
+    "en": "Write",
+    "fr": "Écrire",
+    "es": "Escribir",
+    "de": "Schreiben",
+    "it": "Scrivere",
+    "pt": "Escrever",
+    "nl": "Schrijven",
+    "pl": "Pisanie",
+    "ru": "Писать",
+    "tr": "Yazma",
+    "ja": "書く",
+    "ko": "쓰기",
+    "zh": "书写"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Écrire",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 5.4,
+  "channels": 12,
+  "moving": 5,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.3,
+  "keys": 822,
+  "fingerprint": "ddec2cabb4dd9d5b1815f62a8eac79fda53d3fc9a3f336e33335ccf00b5df61e",
+  "files": {
+    "motion": {
+      "path": "clips/stage-write.glb",
+      "bytes": 17152,
+      "sha256": "d104d31f66e37cf6060d2c1749ffbeae702704219373866b088263181cd28249",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-write.glb"
+    },
+    "model": {
+      "path": "models/stage-write.glb",
+      "bytes": 1253348,
+      "sha256": "599221c872b587f486b029b014838cec5923b0ca9e6791855618e97f5e6948e6",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-write.glb"
+    },
+    "poster": {
+      "path": "posters/stage-write.webp",
+      "bytes": 10976,
+      "sha256": "6c00732d903ef9366881b605dbb1869921220b60eeb957c16ec57ae2ae3eeee3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-write.webp"
+    },
+    "preview": {
+      "path": "previews/stage-write.mp4",
+      "bytes": 52008,
+      "sha256": "78c15e14f4156920b274b9f8cee886ce49ceb955d49dd19479930fb12eae4e4c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 130,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-write.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00491,
+      0.71093,
+      0.20345
+    ],
+    "height": 1.75442,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Write (stage-write) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-write",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "ual-climb-up-1m-rm",
+  "label": {
+    "en": "Climb · 1m",
+    "fr": "Escalader · 1m",
+    "es": "Trepar · 1m",
+    "de": "Klettern · 1m",
+    "it": "Arrampicarsi · 1m",
+    "pt": "Escalar · 1m",
+    "nl": "Klimmen · 1m",
+    "pl": "Wspinaczka · 1m",
+    "ru": "Взобраться · 1m",
+    "tr": "Tırmanma · 1m",
+    "ja": "登る · 1m",
+    "ko": "오르기 · 1m",
+    "zh": "攀爬 · 1m"
+  },
+  "category": "agility",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "ClimbUp_1m_RM",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.666667,
+  "channels": 52,
+  "moving": 52,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 0.000461,
+    "translation": 1.951984,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 77.2,
+  "keys": 1092,
+  "fingerprint": "314aa62c943c6fad0afcdffd6b7170cc88e0446be5c4ad5e7163aa9a378e8c56",
+  "files": {
+    "motion": {
+      "path": "clips/ual-climb-up-1m-rm.glb",
+      "bytes": 43640,
+      "sha256": "cb5d5934ae908dcccc0621bb6b8c79605a4aaf549e053f63669f543add52a1fc",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-climb-up-1m-rm.glb"
+    },
+    "model": {
+      "path": "models/ual-climb-up-1m-rm.glb",
+      "bytes": 1259932,
+      "sha256": "283941f3e5f62c48d9d9cc885f4507f176386d96f80d59f91859e7dcfa553582",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-climb-up-1m-rm.glb"
+    },
+    "poster": {
+      "path": "posters/ual-climb-up-1m-rm.webp",
+      "bytes": 5454,
+      "sha256": "2962097d99a46cc864cac95501aeeb8f4aab3fdefe79499d976bd44d2adb6088",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-climb-up-1m-rm.webp"
+    },
+    "preview": {
+      "path": "previews/ual-climb-up-1m-rm.mp4",
+      "bytes": 52491,
+      "sha256": "874e657c11092060ff3a773011a5eceec26431e8426d683cf1bf0a1eb0c35c98",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-climb-up-1m-rm.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-climb-up-1m-rm.mp4",
+      "bytes": 141359,
+      "sha256": "0fe9c9c6fe205089d87387fb47b5f804a1146aee7b61a8f4fbe8d2b8b41cd8c6",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 20,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-climb-up-1m-rm.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.1675,
+      1.26363,
+      0.71649
+    ],
+    "height": 2.99615,
+    "floor": -0.00424,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Climb · 1m (ual-climb-up-1m-rm) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-climb-up-1m-rm",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

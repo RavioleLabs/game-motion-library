@@ -1,0 +1,97 @@
+{
+  "id": "wild-donkey-idle-2",
+  "label": {
+    "en": "Donkey · Idle · 2",
+    "fr": "Âne · Repos · 2",
+    "es": "Burro · Reposo · 2",
+    "de": "Esel · Ruhe · 2",
+    "it": "Asino · Riposo · 2",
+    "pt": "Burro · Repouso · 2",
+    "nl": "Ezel · Rust · 2",
+    "pl": "Osioł · Spoczynek · 2",
+    "ru": "Осёл · Покой · 2",
+    "tr": "Eşek · Bekleme · 2",
+    "ja": "ロバ · 待機 · 2",
+    "ko": "당나귀 · 대기 · 2",
+    "zh": "驴 · 待机 · 2"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2",
+  "license": "CC0-1.0",
+  "rig": "wild-donkey",
+  "rigHash": "1aa7243601bf5afd",
+  "species": "donkey",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 27,
+  "moving": 27,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 8.5,
+  "keys": 2187,
+  "fingerprint": "1b8c5634562e3bce60d8055e02e178cc39eb2d3b61ac04581a43022019dbcf09",
+  "files": {
+    "motion": {
+      "path": "clips/wild-donkey-idle-2.glb",
+      "bytes": 55528,
+      "sha256": "912f679d9ee0d9508319b6ec8e48cb927d22ba61a0ba4e69612fe297fba59a03",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-donkey-idle-2.glb"
+    },
+    "model": {
+      "path": "models/wild-donkey-idle-2.glb",
+      "bytes": 273740,
+      "sha256": "5f9e21625a6e3811e0a7678273b5421fb3f0fb2f9e673ce836aed81ed953792d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-donkey-idle-2.glb"
+    },
+    "poster": {
+      "path": "posters/wild-donkey-idle-2.webp",
+      "bytes": 10110,
+      "sha256": "d1a9d802c5677d4cb1c74c05bc0b06a9bfe4adb9a1465172a76bcd6b1f21cfe2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-donkey-idle-2.webp"
+    },
+    "preview": {
+      "path": "previews/wild-donkey-idle-2.mp4",
+      "bytes": 136046,
+      "sha256": "bf3c3a0f24fd300174d05810aa3dea83b783eaa446ee3fdad430d4bf9a6ac259",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-donkey-idle-2.mp4"
+    }
+  },
+  "previewRig": "wild-donkey",
+  "display": {
+    "center": [
+      -0.04157,
+      1.85893,
+      0.47544
+    ],
+    "height": 5.33553,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Donkey · Idle · 2 (wild-donkey-idle-2) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-donkey-idle-2",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

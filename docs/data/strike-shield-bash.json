@@ -1,0 +1,97 @@
+{
+  "id": "strike-shield-bash",
+  "label": {
+    "en": "Shield · Attack",
+    "fr": "Bouclier · Attaquer",
+    "es": "Escudo · Atacar",
+    "de": "Schild · Angriff",
+    "it": "Scudo · Attacco",
+    "pt": "Escudo · Ataque",
+    "nl": "Schild · Aanval",
+    "pl": "Tarcza · Atak",
+    "ru": "Щит · Атака",
+    "tr": "Kalkan · Saldırı",
+    "ja": "盾 · 攻撃",
+    "ko": "방패 · 공격",
+    "zh": "盾牌 · 攻击"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "shield-bash",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.54,
+  "channels": 14,
+  "moving": 14,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 39.1,
+  "keys": 462,
+  "fingerprint": "109d0c24f9b1a5d852236cccd2af49a2ca05718238cba73172d2a27d0c63f6d3",
+  "files": {
+    "motion": {
+      "path": "clips/strike-shield-bash.glb",
+      "bytes": 11680,
+      "sha256": "10211b0d83684175c97c0e2e486db9fc98f3dcc169d62bcd358ee8510603cb47",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-shield-bash.glb"
+    },
+    "model": {
+      "path": "models/strike-shield-bash.glb",
+      "bytes": 1245752,
+      "sha256": "ac5838a6e6b33a8f292e63ab3e2de83500f53b34791d342f01ce955b2496d414",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-shield-bash.glb"
+    },
+    "poster": {
+      "path": "posters/strike-shield-bash.webp",
+      "bytes": 7808,
+      "sha256": "0c1eb0db3bf1a120d2a1c83cc3ffbc3dba6f37894d5e2fdab260549dd6094a2c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-shield-bash.webp"
+    },
+    "preview": {
+      "path": "previews/strike-shield-bash.mp4",
+      "bytes": 45943,
+      "sha256": "55b07e86c3c3505fd5ab19ee47c4849092f193236f77d6a8a4df835f7be8da2e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-shield-bash.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05666,
+      0.87341,
+      0.14811
+    ],
+    "height": 2.1095,
+    "floor": -0.00247,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Shield · Attack (strike-shield-bash) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-shield-bash",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

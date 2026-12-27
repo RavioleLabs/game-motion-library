@@ -1,0 +1,97 @@
+{
+  "id": "ual-hit-chest",
+  "label": {
+    "en": "Hit reaction · Chest",
+    "fr": "Réaction à un choc · Torse",
+    "es": "Reacción al golpe · Pecho",
+    "de": "Trefferreaktion · Brust",
+    "it": "Reazione al colpo · Petto",
+    "pt": "Reação ao golpe · Peito",
+    "nl": "Trefferreactie · Borst",
+    "pl": "Reakcja na cios · Klatka piersiowa",
+    "ru": "Реакция на удар · Грудь",
+    "tr": "Darbe tepkisi · Göğüs",
+    "ja": "被弾 · 胸",
+    "ko": "피격 · 가슴",
+    "zh": "受击 · 胸部"
+  },
+  "category": "reactions",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Hit_Chest",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.333333,
+  "channels": 50,
+  "moving": 46,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 12,
+    "rotationDegrees": 13.470154,
+    "translation": 0.03417,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15.8,
+  "keys": 510,
+  "fingerprint": "e3291d27f4cad6e24e81b06325754a093f8f6b455e7144da0b1664cfab21196e",
+  "files": {
+    "motion": {
+      "path": "clips/ual-hit-chest.glb",
+      "bytes": 34076,
+      "sha256": "274390372e3154a7a9d4d0ce175cc9b714d78da522c7b3653755400f79e22344",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-hit-chest.glb"
+    },
+    "model": {
+      "path": "models/ual-hit-chest.glb",
+      "bytes": 1250384,
+      "sha256": "0855324acc3efde52adec2e8f0ad8fab823650a2391cb62af54e6ab4c843035e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-hit-chest.glb"
+    },
+    "poster": {
+      "path": "posters/ual-hit-chest.webp",
+      "bytes": 9278,
+      "sha256": "944de42c287d9603ae6cf8512ab678d549e235e3872c2082dfa63217030ccfe9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-hit-chest.webp"
+    },
+    "preview": {
+      "path": "previews/ual-hit-chest.mp4",
+      "bytes": 26789,
+      "sha256": "b255e9a597b2f2a208758de190fa9e614f372a1afe02486852f375ca88b6c92c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 8,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-hit-chest.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01482,
+      0.864,
+      -0.00337
+    ],
+    "height": 2.12816,
+    "floor": -0.00286,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Hit reaction · Chest (ual-hit-chest) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-hit-chest",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

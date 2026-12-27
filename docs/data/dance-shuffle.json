@@ -1,0 +1,108 @@
+{
+  "id": "dance-shuffle",
+  "label": {
+    "en": "Shuffle dance",
+    "fr": "Shuffle",
+    "es": "Baile shuffle",
+    "de": "Shuffle-Tanz",
+    "it": "Shuffle",
+    "pt": "Dança shuffle",
+    "nl": "Shuffle",
+    "pl": "Shuffle",
+    "ru": "Шаффл",
+    "tr": "Shuffle dansı",
+    "ja": "シャッフルダンス",
+    "ko": "셔플 댄스",
+    "zh": "曳步舞"
+  },
+  "category": "dance",
+  "collection": "dance",
+  "author": "RavioleLabs",
+  "sourceTitle": "Dance",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "shuffle",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 2,
+  "channels": 16,
+  "moving": 15,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 33.8,
+  "keys": 1456,
+  "fingerprint": "e77d6c684f39b7aeda551b8fd3208ab2949994fb1e685ff7d9a69c523bd0f53b",
+  "files": {
+    "motion": {
+      "path": "clips/dance-shuffle.glb",
+      "bytes": 28152,
+      "sha256": "d487a820476566f027e7be0015b39b604cabf3fd24c44d3c57563039c7d0b0f7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/dance-shuffle.glb"
+    },
+    "model": {
+      "path": "models/dance-shuffle.glb",
+      "bytes": 1257692,
+      "sha256": "02d011df2e61c78dc60ea92735fdbfc0b61c54097a11e4466f37541506bb03bc",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/dance-shuffle.glb"
+    },
+    "poster": {
+      "path": "posters/dance-shuffle.webp",
+      "bytes": 9104,
+      "sha256": "232912dea34ee06da91887237ded88d3eb4282bc0e6916f86040297240783861",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/dance-shuffle.webp"
+    },
+    "preview": {
+      "path": "previews/dance-shuffle.mp4",
+      "bytes": 158610,
+      "sha256": "491ec9e8e995d6bec6042fb4a2658389d942af32927dc666e3e0ee7dcc9d8cf3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-shuffle.mp4"
+    },
+    "hd": {
+      "path": "samples/dance-shuffle.mp4",
+      "bytes": 429131,
+      "sha256": "8ab633bb372c44cafa14c34e70db03956470db0a1eea92fe99b172a8b52b6fa3",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 60,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/dance-shuffle.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.07307,
+      0.87129,
+      0.05629
+    ],
+    "height": 2.10303,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Shuffle dance (dance-shuffle) · RavioleLabs, Dance, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=dance-shuffle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

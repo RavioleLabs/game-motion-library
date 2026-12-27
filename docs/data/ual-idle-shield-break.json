@@ -1,0 +1,97 @@
+{
+  "id": "ual-idle-shield-break",
+  "label": {
+    "en": "Shield · Break",
+    "fr": "Bouclier · Rupture",
+    "es": "Escudo · Rotura",
+    "de": "Schild · Bruch",
+    "it": "Scudo · Rottura",
+    "pt": "Escudo · Quebra",
+    "nl": "Schild · Breuk",
+    "pl": "Tarcza · Złamanie",
+    "ru": "Щит · Разрушение",
+    "tr": "Kalkan · Kırılma",
+    "ja": "盾 · 破壊",
+    "ko": "방패 · 파괴",
+    "zh": "盾牌 · 破碎"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Idle_Shield_Break",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.066667,
+  "channels": 52,
+  "moving": 19,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 24.2,
+  "keys": 1204,
+  "fingerprint": "09aeb71aa37785230151ae98fb5895ba4007094c210bd35ede69715ce9296448",
+  "files": {
+    "motion": {
+      "path": "clips/ual-idle-shield-break.glb",
+      "bytes": 45632,
+      "sha256": "1d2414de524b8e84af5a91e4a1b0633e9ac6224bab91b4d8f60d2d3b0d1f4ce9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-idle-shield-break.glb"
+    },
+    "model": {
+      "path": "models/ual-idle-shield-break.glb",
+      "bytes": 1261920,
+      "sha256": "19a4ef47049dc369fceaa3a10dbadb0660c190a163563e81bfdac99ed51fcf66",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-idle-shield-break.glb"
+    },
+    "poster": {
+      "path": "posters/ual-idle-shield-break.webp",
+      "bytes": 10204,
+      "sha256": "b515a5a63c7737102f6b7fc4ce25b4da6b61d0198e11c2b205136a003f0722e9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-idle-shield-break.webp"
+    },
+    "preview": {
+      "path": "previews/ual-idle-shield-break.mp4",
+      "bytes": 79108,
+      "sha256": "778a48ed01ca2c01f5b774dec30e4aae8a0b4b6ca1df1420a016c001081c7fb0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 26,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-idle-shield-break.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.13197,
+      0.85615,
+      -0.09063
+    ],
+    "height": 2.15097,
+    "floor": -0.02663,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Shield · Break (ual-idle-shield-break) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-idle-shield-break",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

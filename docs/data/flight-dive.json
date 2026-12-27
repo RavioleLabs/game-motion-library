@@ -1,0 +1,97 @@
+{
+  "id": "flight-dive",
+  "label": {
+    "en": "Dive",
+    "fr": "Plonger",
+    "es": "Lanzarse en picado",
+    "de": "Sturzflug",
+    "it": "Picchiata",
+    "pt": "Mergulho",
+    "nl": "Duikvlucht",
+    "pl": "Nurkowanie",
+    "ru": "Пикирование",
+    "tr": "Dalış",
+    "ja": "急降下",
+    "ko": "급강하",
+    "zh": "俯冲"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "dive",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.66,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 20.838793,
+    "translation": 0.005906,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3.5,
+  "keys": 1296,
+  "fingerprint": "50a7eafa3a6ca98ef4fa698b7d6d1163bded1a4a4653e943e305e8c2e7d99854",
+  "files": {
+    "motion": {
+      "path": "clips/flight-dive.glb",
+      "bytes": 25508,
+      "sha256": "fc7a14501b51f62f7a812aaae9641474b6a21ecb0d51d288e1c583d8379cb697",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-dive.glb"
+    },
+    "model": {
+      "path": "models/flight-dive.glb",
+      "bytes": 1256588,
+      "sha256": "12b686859aedb683e6d320b60a600340141e0921a98c5310fbdb12401b168e51",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-dive.glb"
+    },
+    "poster": {
+      "path": "posters/flight-dive.webp",
+      "bytes": 9856,
+      "sha256": "ca19e7e0936558fa385cd0dcae2a950ee0ee93f6c229dfc29a25d24e8ce8f88e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-dive.webp"
+    },
+    "preview": {
+      "path": "previews/flight-dive.mp4",
+      "bytes": 150673,
+      "sha256": "87143133cd906776e632608705c62a5448c431d1078a4202ef84444026509337",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-dive.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03104,
+      0.83751,
+      -0.13598
+    ],
+    "height": 2.07492,
+    "floor": -0.05687,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dive (flight-dive) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-dive",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

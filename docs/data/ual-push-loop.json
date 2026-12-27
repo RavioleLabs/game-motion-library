@@ -1,0 +1,97 @@
+{
+  "id": "ual-push-loop",
+  "label": {
+    "en": "Push",
+    "fr": "Pousser",
+    "es": "Empujar",
+    "de": "Schieben",
+    "it": "Spingere",
+    "pt": "Empurrar",
+    "nl": "Duwen",
+    "pl": "Pchanie",
+    "ru": "Толкать",
+    "tr": "İtme",
+    "ja": "押す",
+    "ko": "밀기",
+    "zh": "推动"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Push_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.666667,
+  "channels": 38,
+  "moving": 19,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 11.8,
+  "keys": 1798,
+  "fingerprint": "8468d8a95e32866d9314e7a607f7c6ab2e8e708f16dd55bae378fbad5f50ea36",
+  "files": {
+    "motion": {
+      "path": "clips/ual-push-loop.glb",
+      "bytes": 52144,
+      "sha256": "fb0786a13285dfe84ceefec1d04cfa81dde57ab60c7618dd39bf40471265baf6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-push-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-push-loop.glb",
+      "bytes": 1268364,
+      "sha256": "9238fb6fc24fd2feba38f9945f2bc781c503c1059cde6eff0dacdec204d30f3e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-push-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-push-loop.webp",
+      "bytes": 11480,
+      "sha256": "e8c62feb98178fcdc428d628b44fe0d872befe7ba882eeb5696d672c90fa4336",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-push-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-push-loop.mp4",
+      "bytes": 184791,
+      "sha256": "666808fca049d965cfa5f3c768270dc25e6cc3640cb168d695d29803ce93b54a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 64,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-push-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01073,
+      0.6828,
+      -0.10487
+    ],
+    "height": 1.65103,
+    "floor": -0.00821,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Push (ual-push-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-push-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

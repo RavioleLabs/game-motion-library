@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-idle-headlow",
+  "label": {
+    "en": "Deer · Idle · Head lowered",
+    "fr": "Biche · Repos · Tête baissée",
+    "es": "Cierva · Reposo · Cabeza baja",
+    "de": "Hirschkuh · Ruhe · Kopf gesenkt",
+    "it": "Cerva · Riposo · Testa bassa",
+    "pt": "Corça · Repouso · Cabeça baixa",
+    "nl": "Hinde · Rust · Kop omlaag",
+    "pl": "Łania · Spoczynek · Głowa w dół",
+    "ru": "Лань · Покой · Голова опущена",
+    "tr": "Dişi geyik · Bekleme · Baş aşağı",
+    "ja": "雌鹿 · 待機 · 頭を下げる",
+    "ko": "암사슴 · 대기 · 머리 숙임",
+    "zh": "母鹿 · 待机 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_Headlow",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 23,
+  "moving": 22,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 21.2,
+  "keys": 1783,
+  "fingerprint": "19b135dfb2c20cde887c75d9c9ee51c52deea1d56c194fd20fb8c53a1d98cdd3",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-idle-headlow.glb",
+      "bytes": 46684,
+      "sha256": "9c156e187a6c557f8672ac40db962b025263fba0b3daa67d6c516bd3a6133eb6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-idle-headlow.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-idle-headlow.glb",
+      "bytes": 344732,
+      "sha256": "e2c6e6db51d43ec091a8c6088b0eaf4a7cd91da8eb84c7a63cdf94f3724958a9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-idle-headlow.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-idle-headlow.webp",
+      "bytes": 13418,
+      "sha256": "85def5d67269d4a5cf3f45399cc727eace8bb2a18658f3d0a14a3f7955cc7b86",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-idle-headlow.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-idle-headlow.mp4",
+      "bytes": 153075,
+      "sha256": "ed29765178a6136e1f8ba95df6e704ee7c91e911fd1ddb67d79e0d60b14dbee7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-idle-headlow.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      0.0011,
+      2.02689,
+      0.47275
+    ],
+    "height": 5.02946,
+    "floor": -0.01311,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Idle · Head lowered (wild-deer-idle-headlow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-idle-headlow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

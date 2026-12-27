@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-idle-headlow",
+  "label": {
+    "en": "White horse · Idle · Head lowered",
+    "fr": "Cheval blanc · Repos · Tête baissée",
+    "es": "Caballo blanco · Reposo · Cabeza baja",
+    "de": "Weißes Pferd · Ruhe · Kopf gesenkt",
+    "it": "Cavallo bianco · Riposo · Testa bassa",
+    "pt": "Cavalo branco · Repouso · Cabeça baixa",
+    "nl": "Wit paard · Rust · Kop omlaag",
+    "pl": "Biały koń · Spoczynek · Głowa w dół",
+    "ru": "Белая лошадь · Покой · Голова опущена",
+    "tr": "Beyaz at · Bekleme · Baş aşağı",
+    "ja": "白馬 · 待機 · 頭を下げる",
+    "ko": "백마 · 대기 · 머리 숙임",
+    "zh": "白马 · 待机 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_Headlow",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 31,
+  "moving": 30,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.7,
+  "keys": 2431,
+  "fingerprint": "77dbeaaa86fad75224e41851a3271ca41f26d742d31b78355b865314775938dd",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-idle-headlow.glb",
+      "bytes": 60068,
+      "sha256": "2e8c66a44adc01a9699cb5cf2dcbf4c6c2cc7d65b1e8d7735faf5e15bf549c03",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-idle-headlow.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-idle-headlow.glb",
+      "bytes": 295444,
+      "sha256": "96ea3d3619375495820ba5e7421175a65084c1a969182fd5650032b54917d095",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-idle-headlow.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-idle-headlow.webp",
+      "bytes": 8976,
+      "sha256": "b2368eac718eb77c45175c0e85a91cdca0e5079a4df92274651c07d13967e923",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-idle-headlow.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-idle-headlow.mp4",
+      "bytes": 110896,
+      "sha256": "88fb9fa6c2972fae5adb26895b91d15c4b5cef5fb65ff6045369c6aec6885d34",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-idle-headlow.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      -0.05008,
+      2.17944,
+      0.31142
+    ],
+    "height": 6.46745,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Idle · Head lowered (wild-white-horse-idle-headlow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-idle-headlow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

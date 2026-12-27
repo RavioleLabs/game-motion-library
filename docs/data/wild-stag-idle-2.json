@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-idle-2",
+  "label": {
+    "en": "Stag · Idle · 2",
+    "fr": "Cerf · Repos · 2",
+    "es": "Ciervo · Reposo · 2",
+    "de": "Hirsch · Ruhe · 2",
+    "it": "Cervo · Riposo · 2",
+    "pt": "Veado · Repouso · 2",
+    "nl": "Hert · Rust · 2",
+    "pl": "Jeleń · Spoczynek · 2",
+    "ru": "Олень · Покой · 2",
+    "tr": "Geyik · Bekleme · 2",
+    "ja": "雄鹿 · 待機 · 2",
+    "ko": "수사슴 · 대기 · 2",
+    "zh": "雄鹿 · 待机 · 2"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 21,
+  "moving": 21,
+  "joints": 38,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 6.7,
+  "keys": 1701,
+  "fingerprint": "954f30608d49f0cb8350d304ba93b24f0d6076e903ab5b5befedc09c55569525",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-idle-2.glb",
+      "bytes": 43288,
+      "sha256": "5f15dbfd5ecba302ca464deeaba7f02cb4a69efc5f8513d2666fc86e7c57815d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-idle-2.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-idle-2.glb",
+      "bytes": 353600,
+      "sha256": "d3f874c65129019d920f5bd1695251d215a6a99463a99602a109e4179474aee7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-idle-2.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-idle-2.webp",
+      "bytes": 14172,
+      "sha256": "df649b91dde11c924ed8fe5b3e3aa588805e51750c512f3f6cd2cb538641977a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-idle-2.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-idle-2.mp4",
+      "bytes": 200481,
+      "sha256": "931e2467ad08ebec3b461bb55c015523f9e1fee3ee161762395bc9fbc6ca051b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-idle-2.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.07736,
+      2.68781,
+      0.66076
+    ],
+    "height": 6.46563,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Idle · 2 (wild-stag-idle-2) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-idle-2",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ual-fixing-kneeling",
+  "label": {
+    "en": "Repair · Kneel",
+    "fr": "Réparer · À genoux",
+    "es": "Reparar · De rodillas",
+    "de": "Reparieren · Knien",
+    "it": "Riparare · In ginocchio",
+    "pt": "Reparar · Ajoelhar",
+    "nl": "Repareren · Knielen",
+    "pl": "Naprawa · Klęczenie",
+    "ru": "Чинить · На коленях",
+    "tr": "Onarım · Diz çökme",
+    "ja": "修理 · ひざまずく",
+    "ko": "수리 · 무릎 꿇기",
+    "zh": "修理 · 跪下"
+  },
+  "category": "work",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Fixing_Kneeling",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 5.2,
+  "channels": 51,
+  "moving": 51,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.913137,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.2,
+  "keys": 8007,
+  "fingerprint": "5b777dfb7025f5b18aa4088758ddf804dc0bbde123356cf5cf6462a6cd5f9c49",
+  "files": {
+    "motion": {
+      "path": "clips/ual-fixing-kneeling.glb",
+      "bytes": 154292,
+      "sha256": "492e7ff0ea8af032fcc23da930110818354d3fc768a080718c97f2349805a9ba",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-fixing-kneeling.glb"
+    },
+    "model": {
+      "path": "models/ual-fixing-kneeling.glb",
+      "bytes": 1370540,
+      "sha256": "18cab4fca839219c076c356ffb4c16a2a58d7260d211bdace8ce01884cc4e806",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-fixing-kneeling.glb"
+    },
+    "poster": {
+      "path": "posters/ual-fixing-kneeling.webp",
+      "bytes": 8308,
+      "sha256": "631c94e9a5182daef55ae7781ac44d551974d104e0f2ee09ab4f6b38c1ab0d20",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-fixing-kneeling.webp"
+    },
+    "preview": {
+      "path": "previews/ual-fixing-kneeling.mp4",
+      "bytes": 298273,
+      "sha256": "b42545a39565120c07404fbeb96776dd07ec0f069ba840f64754d42f9bde3e4d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 125,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-fixing-kneeling.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.08883,
+      0.85945,
+      0.07525
+    ],
+    "height": 2.12321,
+    "floor": -0.03875,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Repair · Kneel (ual-fixing-kneeling) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-fixing-kneeling",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

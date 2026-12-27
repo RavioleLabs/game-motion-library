@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-gallop-jump",
+  "label": {
+    "en": "Stag · Gallop · Jump",
+    "fr": "Cerf · Galoper · Sauter",
+    "es": "Ciervo · Galopar · Saltar",
+    "de": "Hirsch · Galopp · Springen",
+    "it": "Cervo · Galoppo · Saltare",
+    "pt": "Veado · Galope · Pular",
+    "nl": "Hert · Galop · Springen",
+    "pl": "Jeleń · Galop · Skok",
+    "ru": "Олень · Галоп · Прыжок",
+    "tr": "Geyik · Dörtnala · Zıplama",
+    "ja": "雄鹿 · ギャロップ · ジャンプ",
+    "ko": "수사슴 · 전력 질주 · 점프",
+    "zh": "雄鹿 · 疾驰 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop_Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.375,
+  "channels": 35,
+  "moving": 35,
+  "joints": 38,
+  "endpoints": {
+    "match": false,
+    "failing": 9,
+    "rotationDegrees": 15.208099,
+    "translation": 0.001177,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.7,
+  "keys": 1190,
+  "fingerprint": "6fe84623a91d1602d1e73c29fe2f5a0c900cda735849e4ccf68dff707fce22bb",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-gallop-jump.glb",
+      "bytes": 37272,
+      "sha256": "33f70eb003a8d0d5549b65b175177961f68dc1ef473976a05c175e0316d96255",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-gallop-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-gallop-jump.glb",
+      "bytes": 347632,
+      "sha256": "71d481d2c21c0b0387a33d550c52e3b010fdb6fc0116ece1b3fbccbf98261881",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-gallop-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-gallop-jump.webp",
+      "bytes": 12606,
+      "sha256": "7fa6565476477a19e3671dc642cd5e35b12aeecde629ffb0a81012e91ad026f9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-gallop-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-gallop-jump.mp4",
+      "bytes": 177395,
+      "sha256": "40641d79d7a12b7ed992f6823ec38ad1a0c21792ba1c228a370078f595dc1cd0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 33,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-gallop-jump.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.12143,
+      3.09813,
+      0.70406
+    ],
+    "height": 7.66297,
+    "floor": -0.10173,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Gallop · Jump (wild-stag-gallop-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-gallop-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

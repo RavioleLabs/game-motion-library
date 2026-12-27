@@ -1,0 +1,97 @@
+{
+  "id": "stage-fish",
+  "label": {
+    "en": "Fish",
+    "fr": "Pêcher",
+    "es": "Pescar",
+    "de": "Angeln",
+    "it": "Pescare",
+    "pt": "Pescar",
+    "nl": "Vissen",
+    "pl": "Łowienie ryb",
+    "ru": "Рыбачить",
+    "tr": "Balık tutma",
+    "ja": "釣り",
+    "ko": "낚시",
+    "zh": "钓鱼"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Pêcher",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 6.8,
+  "channels": 10,
+  "moving": 5,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.3,
+  "keys": 1030,
+  "fingerprint": "c8c13ed014659874a479e5010935f7e44497ec968a715f9f179799aade5a7317",
+  "files": {
+    "motion": {
+      "path": "clips/stage-fish.glb",
+      "bytes": 20060,
+      "sha256": "40558f355d104c822aa3b548989b9c456a8e775ba93c64f7ac819595580d3f94",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-fish.glb"
+    },
+    "model": {
+      "path": "models/stage-fish.glb",
+      "bytes": 1263644,
+      "sha256": "19b801dc6097b381a46c9f0221b03df6260514366a59cec8790505c2e84c5546",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-fish.glb"
+    },
+    "poster": {
+      "path": "posters/stage-fish.webp",
+      "bytes": 9518,
+      "sha256": "616710a50338b4b3ede96adee8198f076faf6c1475c084f3caa1c699082de6ab",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-fish.webp"
+    },
+    "preview": {
+      "path": "previews/stage-fish.mp4",
+      "bytes": 73231,
+      "sha256": "47a02bea142925b248fdd0938eee1245d1e7c8415d104e98df7c5a21e12c0c71",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 163,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-fish.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00168,
+      0.91712,
+      0.26974
+    ],
+    "height": 2.16196,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fish (stage-fish) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-fish",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

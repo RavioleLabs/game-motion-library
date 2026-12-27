@@ -1,0 +1,97 @@
+{
+  "id": "ual-interact",
+  "label": {
+    "en": "Interact",
+    "fr": "Interagir",
+    "es": "Interactuar",
+    "de": "Interagieren",
+    "it": "Interagire",
+    "pt": "Interagir",
+    "nl": "Interactie",
+    "pl": "Interakcja",
+    "ru": "Взаимодействие",
+    "tr": "Etkileşim",
+    "ja": "操作",
+    "ko": "상호작용",
+    "zh": "互动"
+  },
+  "category": "work",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Interact",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2,
+  "channels": 50,
+  "moving": 20,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 10.2,
+  "keys": 1490,
+  "fingerprint": "ad13ff4fd96ae3d6d90a9be91196c3864fd77d72de876f64ad334d608015cb7e",
+  "files": {
+    "motion": {
+      "path": "clips/ual-interact.glb",
+      "bytes": 49768,
+      "sha256": "8630e76e20802a11b108032fa632e1117eba20f6b560a121e9313bad3ff931b7",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-interact.glb"
+    },
+    "model": {
+      "path": "models/ual-interact.glb",
+      "bytes": 1266000,
+      "sha256": "dbd6d7c7f00664ba6d63e373492c40e7d2dc503b1e1e1481c5edb7bb82335089",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-interact.glb"
+    },
+    "poster": {
+      "path": "posters/ual-interact.webp",
+      "bytes": 8844,
+      "sha256": "66dbe23abb8d226d5deaf9fb932d94c92159e6ce873338b30261d1bc5be600ff",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-interact.webp"
+    },
+    "preview": {
+      "path": "previews/ual-interact.mp4",
+      "bytes": 89738,
+      "sha256": "14b50417c354d59bf6cc577983752cf27d8c09ee6e12182b5734868ec06d5b2c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-interact.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05266,
+      0.87338,
+      0.10441
+    ],
+    "height": 2.12771,
+    "floor": -0.00285,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Interact (ual-interact) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-interact",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

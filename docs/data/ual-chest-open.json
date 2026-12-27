@@ -1,0 +1,97 @@
+{
+  "id": "ual-chest-open",
+  "label": {
+    "en": "Open a chest",
+    "fr": "Ouvrir un coffre",
+    "es": "Abrir cofre",
+    "de": "Truhe öffnen",
+    "it": "Aprire un baule",
+    "pt": "Abrir baú",
+    "nl": "Kist openen",
+    "pl": "Otwieranie skrzyni",
+    "ru": "Открыть сундук",
+    "tr": "Sandık açma",
+    "ja": "宝箱を開ける",
+    "ko": "상자 열기",
+    "zh": "打开宝箱"
+  },
+  "category": "work",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Chest_Open",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.366667,
+  "channels": 50,
+  "moving": 30,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.9,
+  "keys": 1321,
+  "fingerprint": "6a7fbb349616d88f64a9022f3a93fec69ca555d273cd7ce2161b3cc623b56683",
+  "files": {
+    "motion": {
+      "path": "clips/ual-chest-open.glb",
+      "bytes": 47064,
+      "sha256": "21aebc972bef0319d23bffa7cdb5b0ccf0527861ee8e64b9241ea2f094499468",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-chest-open.glb"
+    },
+    "model": {
+      "path": "models/ual-chest-open.glb",
+      "bytes": 1263332,
+      "sha256": "6198b1c84565c37859f5a8e28a9b3bf2da0feedc464e1815cb6937ea29e493e5",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-chest-open.glb"
+    },
+    "poster": {
+      "path": "posters/ual-chest-open.webp",
+      "bytes": 7872,
+      "sha256": "ab6d2d1dad1ff9ed8bfc4ec715dcc7c8529c0712f2e7e4de9ef9313807739d2e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-chest-open.webp"
+    },
+    "preview": {
+      "path": "previews/ual-chest-open.mp4",
+      "bytes": 87466,
+      "sha256": "3ea7b1f5e1d08731659e983d159436fb8b36526bcf68ca73fd0d4404fa5d5a09",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 33,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-chest-open.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02812,
+      0.85718,
+      0.0892
+    ],
+    "height": 2.15089,
+    "floor": -0.02584,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Open a chest (ual-chest-open) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-chest-open",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

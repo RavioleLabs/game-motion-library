@@ -1,0 +1,97 @@
+{
+  "id": "ual-walk-carry-loop",
+  "label": {
+    "en": "Walk · Carry",
+    "fr": "Marcher · Transporter",
+    "es": "Caminar · Llevar",
+    "de": "Gehen · Tragen",
+    "it": "Camminare · Trasportare",
+    "pt": "Caminhar · Carregar",
+    "nl": "Lopen · Dragen",
+    "pl": "Chód · Noszenie",
+    "ru": "Ходьба · Нести",
+    "tr": "Yürüme · Taşıma",
+    "ja": "歩く · 運ぶ",
+    "ko": "걷기 · 운반",
+    "zh": "行走 · 搬运"
+  },
+  "category": "locomotion",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Walk_Carry_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 2,
+  "channels": 50,
+  "moving": 17,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 9.9,
+  "keys": 2390,
+  "fingerprint": "d528a4a425a0df4ffe744192e413ef18421b5435f4dd393eb0d3a616f2400bc2",
+  "files": {
+    "motion": {
+      "path": "clips/ual-walk-carry-loop.glb",
+      "bytes": 64176,
+      "sha256": "a9e3caea8e38a7b81e82967ccf825d2033449ad479208d76293c4cde6f11cb09",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-walk-carry-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-walk-carry-loop.glb",
+      "bytes": 1280444,
+      "sha256": "f3a368c87cddd71f96de1a3799147384dff36a847ac9b71f94d4bdae2eac93ba",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-walk-carry-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-walk-carry-loop.webp",
+      "bytes": 9900,
+      "sha256": "310e7452f72daa4cca3c569ea21bdd5d3869ff6bd7afe23da830d40e1cdf9088",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-walk-carry-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-walk-carry-loop.mp4",
+      "bytes": 159313,
+      "sha256": "59d2dee88ef23a014cf62a6818ba8f11e315a0eaaa2c9d418cc8c01ee4a16a87",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-walk-carry-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01491,
+      0.85072,
+      0.00039
+    ],
+    "height": 2.13983,
+    "floor": -0.03483,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Walk · Carry (ual-walk-carry-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-walk-carry-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

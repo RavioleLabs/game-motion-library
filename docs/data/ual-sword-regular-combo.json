@@ -1,0 +1,108 @@
+{
+  "id": "ual-sword-regular-combo",
+  "label": {
+    "en": "Sword · Combo",
+    "fr": "Épée · Enchaînement",
+    "es": "Espada · Combo",
+    "de": "Schwert · Kombination",
+    "it": "Spada · Combinazione",
+    "pt": "Espada · Combo",
+    "nl": "Zwaard · Combinatie",
+    "pl": "Miecz · Kombinacja",
+    "ru": "Меч · Комбо",
+    "tr": "Kılıç · Kombo",
+    "ja": "剣 · 連撃",
+    "ko": "검 · 연속 공격",
+    "zh": "剑 · 连击"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Sword_Regular_Combo",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3,
+  "channels": 52,
+  "moving": 37,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 9,
+    "rotationDegrees": 20.652804,
+    "translation": 2.342529,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 64.2,
+  "keys": 4732,
+  "fingerprint": "db8c2b5c0b38df0c48515048d776b3a1a57c928bb9d685a163b2ecf0a5367448",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sword-regular-combo.glb",
+      "bytes": 101668,
+      "sha256": "126125e5592e1133ac9a855db41aa23e3cc26e6aa4e610dcfdfae5fae725ccd2",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sword-regular-combo.glb"
+    },
+    "model": {
+      "path": "models/ual-sword-regular-combo.glb",
+      "bytes": 1317940,
+      "sha256": "5f2cc8e743f9c0fad18961e89ee951d7b529fbf31b8b11ab70ceceb0b96591bb",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sword-regular-combo.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sword-regular-combo.webp",
+      "bytes": 7592,
+      "sha256": "812610a4705e908d2d095e9d8f07161574ccfb7c674838129f304096276d8988",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sword-regular-combo.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sword-regular-combo.mp4",
+      "bytes": 232438,
+      "sha256": "ed1f9b96b7b2f6b7a9e028eeda19224c8d0f2492f2a5ca99310e2fe4d4307396",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 72,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sword-regular-combo.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-sword-regular-combo.mp4",
+      "bytes": 641405,
+      "sha256": "d66dd837f2581dc5ae7635b26c445ef2c92051678a2d6bc6202524128c9e806d",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 90,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-sword-regular-combo.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.03883,
+      0.84398,
+      1.23929
+    ],
+    "height": 2.54436,
+    "floor": -0.09476,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sword · Combo (ual-sword-regular-combo) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sword-regular-combo",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

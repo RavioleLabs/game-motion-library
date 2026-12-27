@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-idle-hit-react-left",
+  "label": {
+    "en": "Stag · Hit reaction · Left",
+    "fr": "Cerf · Réaction à un choc · Gauche",
+    "es": "Ciervo · Reacción al golpe · Izquierda",
+    "de": "Hirsch · Trefferreaktion · Links",
+    "it": "Cervo · Reazione al colpo · Sinistra",
+    "pt": "Veado · Reação ao golpe · Esquerda",
+    "nl": "Hert · Trefferreactie · Links",
+    "pl": "Jeleń · Reakcja na cios · Lewo",
+    "ru": "Олень · Реакция на удар · Влево",
+    "tr": "Geyik · Darbe tepkisi · Sol",
+    "ja": "雄鹿 · 被弾 · 左",
+    "ko": "수사슴 · 피격 · 왼쪽",
+    "zh": "雄鹿 · 受击 · 左"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Left",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.458333,
+  "channels": 20,
+  "moving": 19,
+  "joints": 38,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.226622,
+    "translation": 0.000011,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15,
+  "keys": 229,
+  "fingerprint": "779f2c6a40a7b8e055c9ff612ac14b1252b639545de83f72d9d1b1ea468351ba",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-idle-hit-react-left.glb",
+      "bytes": 20224,
+      "sha256": "8c0fc32225f84aaa07bad5ed25496542b8144ae43caa3de97a8922bc5aac31e9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-idle-hit-react-left.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-idle-hit-react-left.glb",
+      "bytes": 330568,
+      "sha256": "2d60b6d9ef82a3bee7c2a035c2f203e3da82327d9237607445adc31b81aef5fb",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-idle-hit-react-left.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-idle-hit-react-left.webp",
+      "bytes": 14548,
+      "sha256": "bb4428713d720a11435da769230cb877a829f0f91650815654aa20015f2156ac",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-idle-hit-react-left.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-idle-hit-react-left.mp4",
+      "bytes": 70624,
+      "sha256": "5f113034df7f15a8601204af30abf205433bcfe575cf601ee684ae6b09ad82ea",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 11,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-idle-hit-react-left.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.15328,
+      2.69217,
+      0.58418
+    ],
+    "height": 6.46563,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Hit reaction · Left (wild-stag-idle-hit-react-left) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-idle-hit-react-left",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

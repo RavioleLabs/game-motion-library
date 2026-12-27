@@ -1,0 +1,97 @@
+{
+  "id": "wild-pug-jump",
+  "label": {
+    "en": "Pug · Jump",
+    "fr": "Carlin · Sauter",
+    "es": "Pug · Saltar",
+    "de": "Mops · Springen",
+    "it": "Carlino · Saltare",
+    "pt": "Pug · Pular",
+    "nl": "Mopshond · Springen",
+    "pl": "Mops · Skok",
+    "ru": "Мопс · Прыжок",
+    "tr": "Pug · Zıplama",
+    "ja": "パグ · ジャンプ",
+    "ko": "퍼그 · 점프",
+    "zh": "巴哥犬 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-pug",
+  "rigHash": "2a6abe833b472ae2",
+  "species": "pug",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.5,
+  "channels": 33,
+  "moving": 32,
+  "joints": 24,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 61.8,
+  "keys": 1185,
+  "fingerprint": "638896d7500ef834ae609298d3d49b695e630304baa868b59220e7acaf25f3ff",
+  "files": {
+    "motion": {
+      "path": "clips/wild-pug-jump.glb",
+      "bytes": 32924,
+      "sha256": "12dec744aa1544716b91f20ab742431d66784b5e9fa912f78f80613294e4de86",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-pug-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-pug-jump.glb",
+      "bytes": 102360,
+      "sha256": "234ea2d2606fba161e1cf17b9aca52bf3ff3b7daeb97cae996395794605645b3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-pug-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-pug-jump.webp",
+      "bytes": 8608,
+      "sha256": "a54c33d551ec31771cf6f264957afca4b128791e9ca9a2ad93c11832f85bf4b3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-pug-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-pug-jump.mp4",
+      "bytes": 108755,
+      "sha256": "c11e11fd35e467e46759800c460af57303c14f63ea947465a8b3e5486ce5e1e7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 36,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-pug-jump.mp4"
+    }
+  },
+  "previewRig": "wild-pug",
+  "display": {
+    "center": [
+      -0.13702,
+      1.15118,
+      0.1087
+    ],
+    "height": 5.13992,
+    "floor": -0.02604,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Pug · Jump (wild-pug-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-pug-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

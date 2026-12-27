@@ -1,0 +1,97 @@
+{
+  "id": "stage-play-guitar",
+  "label": {
+    "en": "Play guitar",
+    "fr": "Jouer de la guitare",
+    "es": "Tocar la guitarra",
+    "de": "Gitarre spielen",
+    "it": "Suonare la chitarra",
+    "pt": "Tocar guitarra",
+    "nl": "Gitaar spelen",
+    "pl": "Gra na gitarze",
+    "ru": "Играть на гитаре",
+    "tr": "Gitar çalma",
+    "ja": "ギターを弾く",
+    "ko": "기타 연주",
+    "zh": "弹吉他"
+  },
+  "category": "social",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Jouer de la guitare",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.1,
+  "channels": 10,
+  "moving": 5,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 6.1,
+  "keys": 475,
+  "fingerprint": "ae7772e7711f634a865570dacc5eff438ad3af5f6d605b4edc05cc04e0ca1ad0",
+  "files": {
+    "motion": {
+      "path": "clips/stage-play-guitar.glb",
+      "bytes": 11176,
+      "sha256": "e5e0183d117429fcc04fedbe355edf7bce9cb92cff6a378539948b90e5117ed3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-play-guitar.glb"
+    },
+    "model": {
+      "path": "models/stage-play-guitar.glb",
+      "bytes": 1251008,
+      "sha256": "c675021cbeac48e49d673acaff20421aef67bc6cfe144c849e963c9675f59e8d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-play-guitar.glb"
+    },
+    "poster": {
+      "path": "posters/stage-play-guitar.webp",
+      "bytes": 9634,
+      "sha256": "a4f262faf823c83c2c23fccfa07630e25cf4cec20fe787961e1c339b1c1c5c5d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-play-guitar.webp"
+    },
+    "preview": {
+      "path": "previews/stage-play-guitar.mp4",
+      "bytes": 77617,
+      "sha256": "00f4734ae47efd388a65b1d892cf5ab4011e1dc38db9233c3bc6a33642b8fcee",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 74,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-play-guitar.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05654,
+      0.92056,
+      0.14896
+    ],
+    "height": 2.15341,
+    "floor": 0,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Play guitar (stage-play-guitar) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-play-guitar",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

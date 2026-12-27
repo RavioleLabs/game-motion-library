@@ -1,0 +1,97 @@
+{
+  "id": "stage-draw-bow",
+  "label": {
+    "en": "Draw a bow",
+    "fr": "Bander un arc",
+    "es": "Tensar el arco",
+    "de": "Bogen spannen",
+    "it": "Tendere l’arco",
+    "pt": "Esticar o arco",
+    "nl": "Boog spannen",
+    "pl": "Napinanie łuku",
+    "ru": "Натянуть лук",
+    "tr": "Yay germe",
+    "ja": "弓を引く",
+    "ko": "활 당기기",
+    "zh": "拉弓"
+  },
+  "category": "combat",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Battue à l’arc",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 4.7,
+  "channels": 11,
+  "moving": 9,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.4,
+  "keys": 1280,
+  "fingerprint": "b9e935f1ac267e9db47daeb0aca86ed9c25798cc3e7e45f5d9a203ec3895b08b",
+  "files": {
+    "motion": {
+      "path": "clips/stage-draw-bow.glb",
+      "bytes": 24296,
+      "sha256": "654e2b03eeb81097cece29260adfb33ef17d86da7a3a2b02a7ecd0ba1021c7b9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-draw-bow.glb"
+    },
+    "model": {
+      "path": "models/stage-draw-bow.glb",
+      "bytes": 1265616,
+      "sha256": "d98f63777561143062c9d24f79d99524654d06d8d6d92c582c6a80851d4f971c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-draw-bow.glb"
+    },
+    "poster": {
+      "path": "posters/stage-draw-bow.webp",
+      "bytes": 9526,
+      "sha256": "8c430dff026425b018bd3a0e2485edb9113305c47a3f94987f1d003280c5af56",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-draw-bow.webp"
+    },
+    "preview": {
+      "path": "previews/stage-draw-bow.mp4",
+      "bytes": 116348,
+      "sha256": "f128d8c3538546ddf268116a9acf0fb2ec7ed543c7a87225bf31fd025027d0d2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 113,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-draw-bow.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.06644,
+      0.90617,
+      0.07662
+    ],
+    "height": 2.16072,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Draw a bow (stage-draw-bow) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-draw-bow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

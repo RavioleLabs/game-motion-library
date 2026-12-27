@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-gallop-jump",
+  "label": {
+    "en": "Wolf · Gallop · Jump",
+    "fr": "Loup · Galoper · Sauter",
+    "es": "Lobo · Galopar · Saltar",
+    "de": "Wolf · Galopp · Springen",
+    "it": "Lupo · Galoppo · Saltare",
+    "pt": "Lobo · Galope · Pular",
+    "nl": "Wolf · Galop · Springen",
+    "pl": "Wilk · Galop · Skok",
+    "ru": "Волк · Галоп · Прыжок",
+    "tr": "Kurt · Dörtnala · Zıplama",
+    "ja": "オオカミ · ギャロップ · ジャンプ",
+    "ko": "늑대 · 전력 질주 · 점프",
+    "zh": "狼 · 疾驰 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop_Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.916667,
+  "channels": 49,
+  "moving": 45,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 14,
+    "rotationDegrees": 8.50541,
+    "translation": 0.001863,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 72.5,
+  "keys": 1039,
+  "fingerprint": "9d9fc424867329de669013ac7c9995d3f7a2d9c1527d4aafb9a34e8d11cbcbe3",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-gallop-jump.glb",
+      "bytes": 42348,
+      "sha256": "8675cc5de1119cb4fe61b885ba78e866f52cd9ff041aa431ce5178365869888b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-gallop-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-gallop-jump.glb",
+      "bytes": 253848,
+      "sha256": "0723a1233ec1a3a5c51bc6c83349acfe03d183a0f2375e003a85d260270eb200",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-gallop-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-gallop-jump.webp",
+      "bytes": 6804,
+      "sha256": "71d53e554ea00ceb09299c3e0bfee54adb99e0dbaf47d165a0c7c1443e7865ab",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-gallop-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-gallop-jump.mp4",
+      "bytes": 97221,
+      "sha256": "df5dbb60ccc1c54d67e095eb8f62e8499bc8146b979109c5c851dd892d9d1762",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 22,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-gallop-jump.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.0735,
+      1.94564,
+      0.03638
+    ],
+    "height": 5.70626,
+    "floor": -0.12015,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Gallop · Jump (wild-wolf-gallop-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-gallop-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

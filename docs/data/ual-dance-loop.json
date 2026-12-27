@@ -1,0 +1,108 @@
+{
+  "id": "ual-dance-loop",
+  "label": {
+    "en": "Dance",
+    "fr": "Danser",
+    "es": "Bailar",
+    "de": "Tanzen",
+    "it": "Ballare",
+    "pt": "Dançar",
+    "nl": "Dansen",
+    "pl": "Taniec",
+    "ru": "Танец",
+    "tr": "Dans",
+    "ja": "踊る",
+    "ko": "춤추기",
+    "zh": "跳舞"
+  },
+  "category": "dance",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Dance_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 1,
+  "channels": 50,
+  "moving": 20,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 10.6,
+  "keys": 1220,
+  "fingerprint": "033a0d6d36ac4ecc7378782d28eb98c60832a5d29192fed882b1cfaf6c3fa806",
+  "files": {
+    "motion": {
+      "path": "clips/ual-dance-loop.glb",
+      "bytes": 45444,
+      "sha256": "e632a0040fd1b8ff8061fbcf6b2da1cba6153fc3227bae22ea79b2d861dbf595",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-dance-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-dance-loop.glb",
+      "bytes": 1261716,
+      "sha256": "74f4059288d46ea71999ae12ea9b05e7106d309f5fe95274ae0ca051b7ed4222",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-dance-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-dance-loop.webp",
+      "bytes": 9716,
+      "sha256": "51fc5ff9661069c08ff9151019f3fdbeda65626a0c2985d22ef94c3095326f2d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-dance-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-dance-loop.mp4",
+      "bytes": 77776,
+      "sha256": "a40141220910f576de6be9678693de9d3a2802640b4609cc846350dd02d97596",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-dance-loop.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-dance-loop.mp4",
+      "bytes": 224449,
+      "sha256": "d9443dec610c660975935b3404e46ee26e3a4343fd03a521b9f3a9525e8d5fd3",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 30,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-dance-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00277,
+      0.88343,
+      0.09805
+    ],
+    "height": 2.12214,
+    "floor": -0.00277,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dance (ual-dance-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-dance-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

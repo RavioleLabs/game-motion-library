@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-block-hit",
+  "label": {
+    "en": "Block · Hit reaction",
+    "fr": "Parer · Réaction à un choc",
+    "es": "Bloquear · Reacción al golpe",
+    "de": "Blocken · Trefferreaktion",
+    "it": "Parare · Reazione al colpo",
+    "pt": "Bloquear · Reação ao golpe",
+    "nl": "Blokkeren · Trefferreactie",
+    "pl": "Blok · Reakcja na cios",
+    "ru": "Блок · Реакция на удар",
+    "tr": "Engelleme · Darbe tepkisi",
+    "ja": "防御 · 被弾",
+    "ko": "방어 · 피격",
+    "zh": "格挡 · 受击"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Block_Hit",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.041667,
+  "channels": 29,
+  "moving": 19,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 1.419349,
+    "translation": 0.000587,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 27.7,
+  "keys": 504,
+  "fingerprint": "81037df3e6bf5fd4dcec7a4234cd223a6d6cfcb6ddf6665ed83010c7292f1f08",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-block-hit.glb",
+      "bytes": 19692,
+      "sha256": "a86c99f0c3206b52b02c820b375b473f179ba2f559d3361af94abb6d40d7b4ca",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-block-hit.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-block-hit.glb",
+      "bytes": 1250100,
+      "sha256": "998a90147d3b2d39d04c08b9c74e8bd61f07a78c1c9621b3f8f5b826b9a924a4",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-block-hit.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-block-hit.webp",
+      "bytes": 9674,
+      "sha256": "96e1d4f8990c7f812f50d2037adb5e1e6b9cc4958b443a1df520accc86a04692",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-block-hit.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-block-hit.mp4",
+      "bytes": 68267,
+      "sha256": "34a8ce092476e9c3c057dba9298fde2906ee20036dedeff3acc09785bbcc21ae",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-block-hit.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04015,
+      0.87155,
+      0.19347
+    ],
+    "height": 2.11785,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Block · Hit reaction (kay-melee-block-hit) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-block-hit",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-walk",
+  "label": {
+    "en": "Bull · Walk",
+    "fr": "Taureau · Marcher",
+    "es": "Toro · Caminar",
+    "de": "Stier · Gehen",
+    "it": "Toro · Camminare",
+    "pt": "Touro · Caminhar",
+    "nl": "Stier · Lopen",
+    "pl": "Byk · Chód",
+    "ru": "Бык · Ходьба",
+    "tr": "Boğa · Yürüme",
+    "ja": "雄牛 · 歩く",
+    "ko": "황소 · 걷기",
+    "zh": "公牛 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.166667,
+  "channels": 38,
+  "moving": 35,
+  "joints": 42,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.3,
+  "keys": 1018,
+  "fingerprint": "5f5f535d8706f1e340327496177af7558491dffd9ac9efd5b53ea782cfe21556",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-walk.glb",
+      "bytes": 37004,
+      "sha256": "4c99f619b57a5eb2389280a9a85fdc503e2c19ad8a036c3a6ae9ece808f79ae4",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-walk.glb",
+      "bytes": 297564,
+      "sha256": "5cfde1e169e8cda7a0ed1956f01ecae31de266b4df042f1a0c6c779ad819d3ee",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-walk.webp",
+      "bytes": 10430,
+      "sha256": "45cd759f00565ed91845fc806954c9c389917c7a6925821fa83728c92e97784e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-walk.mp4",
+      "bytes": 112466,
+      "sha256": "17fe2885194ff98b4e20b8f49cae84193e38af57b540eb619406002d873b1225",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-walk.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.14017,
+      2.12729,
+      0.9292
+    ],
+    "height": 8.90446,
+    "floor": -0.08563,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Walk (wild-bull-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

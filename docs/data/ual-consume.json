@@ -1,0 +1,97 @@
+{
+  "id": "ual-consume",
+  "label": {
+    "en": "Consume",
+    "fr": "Consommer",
+    "es": "Consumir",
+    "de": "Verbrauchen",
+    "it": "Consumare",
+    "pt": "Consumir",
+    "nl": "Verbruiken",
+    "pl": "Zużycie",
+    "ru": "Использовать",
+    "tr": "Tüketme",
+    "ja": "消費する",
+    "ko": "소모",
+    "zh": "使用消耗品"
+  },
+  "category": "daily",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Consume",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.333333,
+  "channels": 50,
+  "moving": 31,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 43.4,
+  "keys": 1370,
+  "fingerprint": "4bf13cffcbf8cfb84a1f7f6dddc398f1c4cc2305bdd173129dc64419a2fe45cc",
+  "files": {
+    "motion": {
+      "path": "clips/ual-consume.glb",
+      "bytes": 47848,
+      "sha256": "b6d340c3d94bc349b40690a130d98edde09a6fdad6825ef5ec778b78a208378d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-consume.glb"
+    },
+    "model": {
+      "path": "models/ual-consume.glb",
+      "bytes": 1264116,
+      "sha256": "2050a7c978da17fe8d9873da96f5944675bf1eee03985b6b3221b46cdf89ea3e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-consume.glb"
+    },
+    "poster": {
+      "path": "posters/ual-consume.webp",
+      "bytes": 8394,
+      "sha256": "b4fdf5d8ee37d90a8ceb357371699b7b78c72b04ff10345eeead738f7f58c630",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-consume.webp"
+    },
+    "preview": {
+      "path": "previews/ual-consume.mp4",
+      "bytes": 57861,
+      "sha256": "22dcd3919f02da7b712aab6b858cbcaa73f16908c1b5d695a9f03487581a7628",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-consume.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.12016,
+      0.86998,
+      0.06789
+    ],
+    "height": 2.14128,
+    "floor": -0.01261,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Consume (ual-consume) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-consume",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

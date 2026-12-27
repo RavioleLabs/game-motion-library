@@ -1,0 +1,97 @@
+{
+  "id": "ual-spell-simple-exit",
+  "label": {
+    "en": "Cast a spell · Exit",
+    "fr": "Lancer un sort · Fin",
+    "es": "Lanzar hechizo · Salida",
+    "de": "Zaubern · Ende",
+    "it": "Lanciare un incantesimo · Fine",
+    "pt": "Lançar feitiço · Saída",
+    "nl": "Spreuk uitspreken · Einde",
+    "pl": "Rzucanie zaklęcia · Koniec",
+    "ru": "Заклинание · Завершение",
+    "tr": "Büyü yapma · Çıkış",
+    "ja": "詠唱 · 終了",
+    "ko": "주문 시전 · 종료",
+    "zh": "施法 · 结束"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Spell_Simple_Exit",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.433333,
+  "channels": 50,
+  "moving": 48,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 48,
+    "rotationDegrees": 115.758444,
+    "translation": 0.025103,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 21.3,
+  "keys": 674,
+  "fingerprint": "fe78fe13b7c44693f6cc3ceb491ba2ce791766ec30004806e70f612f2a60ccaf",
+  "files": {
+    "motion": {
+      "path": "clips/ual-spell-simple-exit.glb",
+      "bytes": 36720,
+      "sha256": "fdadcbe722cf2f6140e63f317e0c141eb04e0995bd44a56cdbb7f4e42552f7b1",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-spell-simple-exit.glb"
+    },
+    "model": {
+      "path": "models/ual-spell-simple-exit.glb",
+      "bytes": 1253028,
+      "sha256": "71d7b25e24f0ea341b5b83e29e34918a00bf0072384c5a27de54e4abde346121",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-spell-simple-exit.glb"
+    },
+    "poster": {
+      "path": "posters/ual-spell-simple-exit.webp",
+      "bytes": 7816,
+      "sha256": "0e91f4f9a426290ebd447f5bf4da54d1977a55194e8ab5bc875d6f9270933c50",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-spell-simple-exit.webp"
+    },
+    "preview": {
+      "path": "previews/ual-spell-simple-exit.mp4",
+      "bytes": 27867,
+      "sha256": "aac8e1d44fed228909b63e9a7581efcb7033d39a6d158fa24788d38f02340712",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 10,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-spell-simple-exit.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05699,
+      0.87825,
+      0.16785
+    ],
+    "height": 2.12828,
+    "floor": -0.00294,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cast a spell · Exit (ual-spell-simple-exit) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-spell-simple-exit",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

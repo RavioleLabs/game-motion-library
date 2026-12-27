@@ -1,0 +1,97 @@
+{
+  "id": "flight-land",
+  "label": {
+    "en": "Land",
+    "fr": "Atterrir",
+    "es": "Aterrizar",
+    "de": "Landen",
+    "it": "Atterrare",
+    "pt": "Aterrissar",
+    "nl": "Landen",
+    "pl": "Lądowanie",
+    "ru": "Приземление",
+    "tr": "İniş",
+    "ja": "着地",
+    "ko": "착지",
+    "zh": "落地"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "land",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.14,
+  "channels": 17,
+  "moving": 17,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 45.69327,
+    "translation": 0.65,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 16.3,
+  "keys": 952,
+  "fingerprint": "27a6425e8492c9e1d847fc431728388392b9386a2b291f701bc339e2b2a6bc74",
+  "files": {
+    "motion": {
+      "path": "clips/flight-land.glb",
+      "bytes": 19980,
+      "sha256": "9dc7a1cc0324fc2b0e3ed6949a3c727ef70ea8ca36602ab0ff1b249ef9770700",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-land.glb"
+    },
+    "model": {
+      "path": "models/flight-land.glb",
+      "bytes": 1251728,
+      "sha256": "4b80219ba316a7a13596fcd8c768aae2755446729ef152f260a206d73d868d86",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-land.glb"
+    },
+    "poster": {
+      "path": "posters/flight-land.webp",
+      "bytes": 9228,
+      "sha256": "a197ddbcf58efe880351cbe9c6844212472d706b33ad3d5b983cf32da991f029",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-land.webp"
+    },
+    "preview": {
+      "path": "previews/flight-land.mp4",
+      "bytes": 81715,
+      "sha256": "90445820b6ec3d0814a29875f30b27ad452326811248ae3325efeaeabeca3450",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 27,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-land.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02264,
+      1.04547,
+      -0.10047
+    ],
+    "height": 2.52876,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Land (flight-land) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-land",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-sit-floor-down",
+  "label": {
+    "en": "Sit on the ground · Start",
+    "fr": "Assis au sol · Début",
+    "es": "Sentarse en el suelo · Inicio",
+    "de": "Am Boden sitzen · Start",
+    "it": "Sedersi a terra · Inizio",
+    "pt": "Sentar no chão · Início",
+    "nl": "Op de grond zitten · Start",
+    "pl": "Siedzenie na ziemi · Początek",
+    "ru": "Сидеть на земле · Начало",
+    "tr": "Yerde oturma · Başlangıç",
+    "ja": "地面に座る · 開始",
+    "ko": "바닥에 앉기 · 시작",
+    "zh": "坐在地上 · 开始"
+  },
+  "category": "daily",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Sit_Floor_Down",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1,
+  "channels": 31,
+  "moving": 25,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 22,
+    "rotationDegrees": 109.589974,
+    "translation": 0.331034,
+    "scale": 0.000001
+  },
+  "maxRotationStepDegrees": 30.7,
+  "keys": 608,
+  "fingerprint": "9b1e0ec1a6464b01ec4ac0ec4ec3c3f870073732c0194c785ceeb4743a7f4cb6",
+  "files": {
+    "motion": {
+      "path": "clips/kay-sit-floor-down.glb",
+      "bytes": 21524,
+      "sha256": "3c1bdd20b18ba54c473461ce88d452f2a20ebaa5640d9b2f4a4cb8d314ef56bd",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-sit-floor-down.glb"
+    },
+    "model": {
+      "path": "models/kay-sit-floor-down.glb",
+      "bytes": 1250508,
+      "sha256": "93c690cf5ad2d78cbfd9d26c2666208b02eaf4353e55cbf1ce73b62db79d5ffa",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-sit-floor-down.glb"
+    },
+    "poster": {
+      "path": "posters/kay-sit-floor-down.webp",
+      "bytes": 10582,
+      "sha256": "a6cb19cbf3bfcb01bc049a600fb696df0475c3ac0b7837cf8cc22359cc35b6a4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-sit-floor-down.webp"
+    },
+    "preview": {
+      "path": "previews/kay-sit-floor-down.mp4",
+      "bytes": 77492,
+      "sha256": "df80a89f2f6a8898ab906a9bf179d3a5e47d24bbbfc9476941708cf11a74acdf",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-sit-floor-down.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01465,
+      0.9026,
+      0.20601
+    ],
+    "height": 2.13004,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sit on the ground · Start (kay-sit-floor-down) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-sit-floor-down",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

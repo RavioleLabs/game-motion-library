@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-death",
+  "label": {
+    "en": "Alpaca · Death",
+    "fr": "Alpaga · Mort",
+    "es": "Alpaca · Muerte",
+    "de": "Alpaka · Tod",
+    "it": "Alpaca · Morte",
+    "pt": "Alpaca · Morte",
+    "nl": "Alpaca · Dood",
+    "pl": "Alpaka · Śmierć",
+    "ru": "Альпака · Смерть",
+    "tr": "Alpaka · Ölüm",
+    "ja": "アルパカ · 死亡",
+    "ko": "알파카 · 사망",
+    "zh": "羊驼 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 30,
+  "moving": 30,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 29,
+    "rotationDegrees": 131.724901,
+    "translation": 0.012479,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 31.2,
+  "keys": 780,
+  "fingerprint": "e167e31ee00398a5da0f26b45f2eac95d0abacfdf36b3d4a3662391434e873bc",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-death.glb",
+      "bytes": 32540,
+      "sha256": "4d679caf749fce7a7156034fce7044485efd4eb4a6986e0df1edcd7237b7dad5",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-death.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-death.glb",
+      "bytes": 255176,
+      "sha256": "90d793f0824c318f545cfddc8ee67e6d9092a69928909ac882de05e26471ade7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-death.webp",
+      "bytes": 5972,
+      "sha256": "0b97269efbd3998d6e059827e619e92c72c839b7ced7b294ccca4579d5aca471",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-death.mp4",
+      "bytes": 78234,
+      "sha256": "9ac84155ea6d235699d9fb4611ba9f9568d49f9e8ad3e180325a56335c3036c8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-death.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      1.36842,
+      2.27097,
+      0.62582
+    ],
+    "height": 7.41074,
+    "floor": -0.35446,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Death (wild-alpaca-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

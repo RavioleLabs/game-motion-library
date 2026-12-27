@@ -1,0 +1,97 @@
+{
+  "id": "craft-dance",
+  "label": {
+    "en": "Dance",
+    "fr": "Danser",
+    "es": "Bailar",
+    "de": "Tanzen",
+    "it": "Ballare",
+    "pt": "Dançar",
+    "nl": "Dansen",
+    "pl": "Taniec",
+    "ru": "Танец",
+    "tr": "Dans",
+    "ja": "踊る",
+    "ko": "춤추기",
+    "zh": "跳舞"
+  },
+  "category": "dance",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Danser",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 4,
+  "channels": 12,
+  "moving": 12,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3.7,
+  "keys": 1452,
+  "fingerprint": "2fe8a60895676d3e5558d135ed9b5e655d9d306e2945520fa4268ec2402cd20c",
+  "files": {
+    "motion": {
+      "path": "clips/craft-dance.glb",
+      "bytes": 27116,
+      "sha256": "3b71d2c8758e6e9a0bc10fd24ee13d3b26c0d20767c255a5f66c7a76cff9de5d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-dance.glb"
+    },
+    "model": {
+      "path": "models/craft-dance.glb",
+      "bytes": 1269496,
+      "sha256": "8184524a8a3d2d0f34b55b975e56d462c528f3eb64514755aba96588cfbfc4ce",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-dance.glb"
+    },
+    "poster": {
+      "path": "posters/craft-dance.webp",
+      "bytes": 9006,
+      "sha256": "3f3a0bc3e92cfefa08248f98518af4a7a4f702daeee74b02b3a043b2d8f0bb3b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-dance.webp"
+    },
+    "preview": {
+      "path": "previews/craft-dance.mp4",
+      "bytes": 265601,
+      "sha256": "1d6a95563c8eb34423d4cc1ab709b60ea6642c1dbdc92ded41ce940337ff94a2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 96,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-dance.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.13477,
+      0.93798,
+      0.07029
+    ],
+    "height": 2.29477,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dance (craft-dance) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-dance",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

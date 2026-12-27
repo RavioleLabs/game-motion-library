@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-dualwield-attack-chop",
+  "label": {
+    "en": "Dual wield · Chop",
+    "fr": "Deux armes · Coup de hache",
+    "es": "Dos armas · Hachazo",
+    "de": "Zwei Waffen · Axthieb",
+    "it": "Due armi · Colpo d’ascia",
+    "pt": "Duas armas · Machadada",
+    "nl": "Twee wapens · Bijlslag",
+    "pl": "Dwie bronie · Cięcie siekierą",
+    "ru": "Два оружия · Удар топором",
+    "tr": "Çift silah · Balta darbesi",
+    "ja": "二刀流 · 斧で切る",
+    "ko": "쌍수 · 도끼질",
+    "zh": "双持 · 斧劈"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Dualwield_Attack_Chop",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.25,
+  "channels": 28,
+  "moving": 22,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 4,
+    "rotationDegrees": 1.219774,
+    "translation": 0.003366,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 51.5,
+  "keys": 688,
+  "fingerprint": "e5312d5bcfc4ed07d8c7ff80dc34c7a2105833b8a4c86a0aecb89eb8509b9897",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-dualwield-attack-chop.glb",
+      "bytes": 21960,
+      "sha256": "67fd2332aec9f1e3738cb297fdc583e4eb3c08c6a1efab1002631c55ed26b922",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-dualwield-attack-chop.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-dualwield-attack-chop.glb",
+      "bytes": 1252968,
+      "sha256": "f53f0c4eae328f793b3e10c6f73a5dde9d77c08d9b224c39093f85a54da8294f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-dualwield-attack-chop.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-dualwield-attack-chop.webp",
+      "bytes": 11212,
+      "sha256": "c7e5ea574ccd798d51ded15b5876fbaecd9e1d105106ebc44695fecf036aa008",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-dualwield-attack-chop.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-dualwield-attack-chop.mp4",
+      "bytes": 119192,
+      "sha256": "2122ed0ce661002ac286aecb3a42c7bb787e44ecf487d77201b8506461bc4584",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 30,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-dualwield-attack-chop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05017,
+      0.89544,
+      0.06951
+    ],
+    "height": 2.12504,
+    "floor": -0.0027,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dual wield · Chop (kay-melee-dualwield-attack-chop) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-dualwield-attack-chop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-waving",
+  "label": {
+    "en": "Wave",
+    "fr": "Faire signe",
+    "es": "Saludar",
+    "de": "Winken",
+    "it": "Salutare",
+    "pt": "Acenar",
+    "nl": "Zwaaien",
+    "pl": "Machanie",
+    "ru": "Махать рукой",
+    "tr": "El sallama",
+    "ja": "手を振る",
+    "ko": "손 흔들기",
+    "zh": "挥手"
+  },
+  "category": "social",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Waving",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.125,
+  "channels": 22,
+  "moving": 18,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.16776,
+    "translation": 0.000039,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 8.5,
+  "keys": 940,
+  "fingerprint": "4e9cab4efb157fcdb4dcbbd215435a41a7a2c61b28ed782e2e30d6544d3ddc52",
+  "files": {
+    "motion": {
+      "path": "clips/kay-waving.glb",
+      "bytes": 25200,
+      "sha256": "6da3c056972305f8ac0d21499c268ea4c0c7d1da62e00d65f57a003815f5e3e2",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-waving.glb"
+    },
+    "model": {
+      "path": "models/kay-waving.glb",
+      "bytes": 1260848,
+      "sha256": "d2bd4a2a489c9e9afec3faec1e6f525b37c3930cabac5740ee5b488c993614ac",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-waving.glb"
+    },
+    "poster": {
+      "path": "posters/kay-waving.webp",
+      "bytes": 9040,
+      "sha256": "0716a8469eb2416165ab49f1a960547217e823b1077584a4122dd45d3221e406",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-waving.webp"
+    },
+    "preview": {
+      "path": "previews/kay-waving.mp4",
+      "bytes": 117168,
+      "sha256": "f2a009fbf015188ae7bfd8b1fb89d26c112700b026c4795458db06acfa1d4bc4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 51,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-waving.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.00889,
+      1.03348,
+      0.0429
+    ],
+    "height": 2.44717,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Wave (kay-waving) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-waving",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

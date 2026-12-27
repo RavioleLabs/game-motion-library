@@ -1,0 +1,97 @@
+{
+  "id": "craft-smoke-pipe",
+  "label": {
+    "en": "Smoke a pipe",
+    "fr": "Fumer la pipe",
+    "es": "Fumar en pipa",
+    "de": "Pfeife rauchen",
+    "it": "Fumare la pipa",
+    "pt": "Fumar cachimbo",
+    "nl": "Pijp roken",
+    "pl": "Palenie fajki",
+    "ru": "Курить трубку",
+    "tr": "Pipo içme",
+    "ja": "パイプを吸う",
+    "ko": "파이프 피우기",
+    "zh": "抽烟斗"
+  },
+  "category": "daily",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Fumer la pipe",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 7.8,
+  "channels": 7,
+  "moving": 6,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.206341,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.9,
+  "keys": 1411,
+  "fingerprint": "45ef157dffa36f19f5e08f8f6534db9752fd589878976a37096d3dc6d70bbebe",
+  "files": {
+    "motion": {
+      "path": "clips/craft-smoke-pipe.glb",
+      "bytes": 25536,
+      "sha256": "e83ae09ac449f0ddae755c4d70067e82c7657a8aa2a314771b71be7ea547bb20",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-smoke-pipe.glb"
+    },
+    "model": {
+      "path": "models/craft-smoke-pipe.glb",
+      "bytes": 1270420,
+      "sha256": "e07291f5aec412316d44354f872beaed6102f7e4f097534cf67f52c9f25a4b8b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-smoke-pipe.glb"
+    },
+    "poster": {
+      "path": "posters/craft-smoke-pipe.webp",
+      "bytes": 10228,
+      "sha256": "1e66a4c51470e2f64fec417a57d8a6fc0c144f320230cb0f70ed65f1255c5776",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-smoke-pipe.webp"
+    },
+    "preview": {
+      "path": "previews/craft-smoke-pipe.mp4",
+      "bytes": 143850,
+      "sha256": "86deffb65a2a32155ee5d3dec6a9c5872607c46ad9c9b55ae0a8f7d650f0bf21",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 187,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-smoke-pipe.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.09002,
+      0.91053,
+      0.10512
+    ],
+    "height": 2.16043,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Smoke a pipe (craft-smoke-pipe) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-smoke-pipe",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

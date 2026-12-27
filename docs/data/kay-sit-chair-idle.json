@@ -1,0 +1,97 @@
+{
+  "id": "kay-sit-chair-idle",
+  "label": {
+    "en": "Sit on a chair · Idle",
+    "fr": "Assis sur une chaise · Repos",
+    "es": "Sentarse en una silla · Reposo",
+    "de": "Auf einem Stuhl sitzen · Ruhe",
+    "it": "Sedersi su una sedia · Riposo",
+    "pt": "Sentar na cadeira · Repouso",
+    "nl": "Op een stoel zitten · Rust",
+    "pl": "Siedzenie na krześle · Spoczynek",
+    "ru": "Сидеть на стуле · Покой",
+    "tr": "Sandalyede oturma · Bekleme",
+    "ja": "椅子に座る · 待機",
+    "ko": "의자에 앉기 · 대기",
+    "zh": "坐在椅上 · 待机"
+  },
+  "category": "daily",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Sit_Chair_Idle",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.583333,
+  "channels": 23,
+  "moving": 10,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.018536,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.2,
+  "keys": 883,
+  "fingerprint": "7a5d0f1c52865405319767b363a315a7c3589f7d0ac13e47530d6f5ec1d84c26",
+  "files": {
+    "motion": {
+      "path": "clips/kay-sit-chair-idle.glb",
+      "bytes": 24860,
+      "sha256": "354e1e63e432c7c2faea8f419cdac9b77df1f8608c1e790d09b55c30581ad58e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-sit-chair-idle.glb"
+    },
+    "model": {
+      "path": "models/kay-sit-chair-idle.glb",
+      "bytes": 1257240,
+      "sha256": "4b228d85a84eec7e316ddbabce9c12262506e62a74519f65335fe554afdecbf4",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-sit-chair-idle.glb"
+    },
+    "poster": {
+      "path": "posters/kay-sit-chair-idle.webp",
+      "bytes": 12310,
+      "sha256": "4f36b156f5a27112a776b6938eec0e1f368a8e08a53602a6af5eecd98cc3d812",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-sit-chair-idle.webp"
+    },
+    "preview": {
+      "path": "previews/kay-sit-chair-idle.mp4",
+      "bytes": 111060,
+      "sha256": "60a7c7909cd58ea6f4b69224ec3416e4fa74bb2db718b198d7cc355ae783c722",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 86,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-sit-chair-idle.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.021,
+      1.19084,
+      -0.34342
+    ],
+    "height": 1.75691,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sit on a chair · Idle (kay-sit-chair-idle) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-sit-chair-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

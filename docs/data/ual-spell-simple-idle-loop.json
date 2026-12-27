@@ -1,0 +1,97 @@
+{
+  "id": "ual-spell-simple-idle-loop",
+  "label": {
+    "en": "Cast a spell · Idle",
+    "fr": "Lancer un sort · Repos",
+    "es": "Lanzar hechizo · Reposo",
+    "de": "Zaubern · Ruhe",
+    "it": "Lanciare un incantesimo · Riposo",
+    "pt": "Lançar feitiço · Repouso",
+    "nl": "Spreuk uitspreken · Rust",
+    "pl": "Rzucanie zaklęcia · Spoczynek",
+    "ru": "Заклинание · Покой",
+    "tr": "Büyü yapma · Bekleme",
+    "ja": "詠唱 · 待機",
+    "ko": "주문 시전 · 대기",
+    "zh": "施法 · 待机"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Spell_Simple_Idle_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.1,
+  "channels": 50,
+  "moving": 18,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1,
+  "keys": 2003,
+  "fingerprint": "eef7c0ca3d23f8639b656d60b36cdd198789a78021de8e5cf14cb0b067c98be4",
+  "files": {
+    "motion": {
+      "path": "clips/ual-spell-simple-idle-loop.glb",
+      "bytes": 58044,
+      "sha256": "380968ed260f8bdb4825ce4600ab3892a55d8957c2801c6ed2465ea35f230dd7",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-spell-simple-idle-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-spell-simple-idle-loop.glb",
+      "bytes": 1274300,
+      "sha256": "633babebc8f97123e6686f97403a62bc683cb113f70a2619b585e4855cdb7d68",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-spell-simple-idle-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-spell-simple-idle-loop.webp",
+      "bytes": 7988,
+      "sha256": "7003114798c50800b5ddbf1088707991e026bd966c5d623b27febbc9ad56f874",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-spell-simple-idle-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-spell-simple-idle-loop.mp4",
+      "bytes": 62039,
+      "sha256": "4f6efb40ad329016bb83a1a4b5c8d41d9dc530151e402d823db028e3aa2840b6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 50,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-spell-simple-idle-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00966,
+      0.87689,
+      0.20699
+    ],
+    "height": 2.12394,
+    "floor": -0.00286,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cast a spell · Idle (ual-spell-simple-idle-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-spell-simple-idle-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

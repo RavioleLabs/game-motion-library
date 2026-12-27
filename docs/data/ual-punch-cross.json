@@ -1,0 +1,108 @@
+{
+  "id": "ual-punch-cross",
+  "label": {
+    "en": "Cross punch",
+    "fr": "Direct du bras arrière",
+    "es": "Directo de atrás",
+    "de": "Schlaghand",
+    "it": "Diretto posteriore",
+    "pt": "Direto",
+    "nl": "Directe stoot",
+    "pl": "Prawy prosty",
+    "ru": "Прямой удар",
+    "tr": "Arka direkt",
+    "ja": "ストレート",
+    "ko": "스트레이트",
+    "zh": "后手直拳"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Punch_Cross",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -0.89,
+  "duration": 1,
+  "channels": 51,
+  "moving": 19,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 64.2,
+  "keys": 1191,
+  "fingerprint": "b21207aa5f34fbbd8694b897ce508199b3bac411acf4eda8934881d912ea7893",
+  "files": {
+    "motion": {
+      "path": "clips/ual-punch-cross.glb",
+      "bytes": 45184,
+      "sha256": "c5eea275bd4ad64d2e04f5f737dce4e78ae4a638008a359970232d75c34ed1dc",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-punch-cross.glb"
+    },
+    "model": {
+      "path": "models/ual-punch-cross.glb",
+      "bytes": 1261468,
+      "sha256": "74d338398ca9398a3999f547a30553ff7c96484449c9ac6674999ed2eae21b36",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-punch-cross.glb"
+    },
+    "poster": {
+      "path": "posters/ual-punch-cross.webp",
+      "bytes": 10010,
+      "sha256": "890f2cf95d345076061f10391870af32e2061bce447a1d45b947a372565d9289",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-punch-cross.webp"
+    },
+    "preview": {
+      "path": "previews/ual-punch-cross.mp4",
+      "bytes": 72396,
+      "sha256": "3dc82fabe2e5f33d80c3e19e4faf7125d1355fd4c98d155771d7588027f6059e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-punch-cross.mp4"
+    },
+    "hd": {
+      "path": "samples/ual-punch-cross.mp4",
+      "bytes": 198635,
+      "sha256": "87e31e78cc09398db42c0b440659c6b17201fc8b0a1f73cb8118d93c556b2cfa",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 30,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/ual-punch-cross.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.12587,
+      0.84823,
+      0.18696
+    ],
+    "height": 2.00788,
+    "floor": -0.00501,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cross punch (ual-punch-cross) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-punch-cross",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

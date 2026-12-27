@@ -1,0 +1,97 @@
+{
+  "id": "strike-maul-overhead",
+  "label": {
+    "en": "Maul · Overhead",
+    "fr": "Masse · Au-dessus de la tête",
+    "es": "Maza · Por encima",
+    "de": "Vorschlaghammer · Über Kopf",
+    "it": "Mazza · Dall’alto",
+    "pt": "Marreta · Por cima",
+    "nl": "Voorhamer · Bovenhands",
+    "pl": "Młot · Z góry",
+    "ru": "Кувалда · Сверху",
+    "tr": "Balyoz · Baş üstü",
+    "ja": "大槌 · 頭上",
+    "ko": "대형 망치 · 머리 위",
+    "zh": "大锤 · 过顶"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "maul-overhead",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.16,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 65.713174,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 27.6,
+  "keys": 1136,
+  "fingerprint": "5f6ae3880dadfba08c0ca519b3aa49b33bd927cb70a1ee6f05f67e5f4240d3a5",
+  "files": {
+    "motion": {
+      "path": "clips/strike-maul-overhead.glb",
+      "bytes": 22920,
+      "sha256": "3524dd4cab9f7cd77457f57843b9275904625b54d74fe412ed5b020437b45801",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-maul-overhead.glb"
+    },
+    "model": {
+      "path": "models/strike-maul-overhead.glb",
+      "bytes": 1252048,
+      "sha256": "09819070d0789d41c81682c318f453df4c3e0b84690dea7195a37c0f7a1d501b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-maul-overhead.glb"
+    },
+    "poster": {
+      "path": "posters/strike-maul-overhead.webp",
+      "bytes": 8512,
+      "sha256": "3ca938e18ae7cbea93970c81101b7cd012a640b4d5a0262a9bb78fe9aff3ce24",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-maul-overhead.webp"
+    },
+    "preview": {
+      "path": "previews/strike-maul-overhead.mp4",
+      "bytes": 85616,
+      "sha256": "9ffd964c01f0dfd6df6c536f8470628bced864e8695b6784e78e46730e5d201b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-maul-overhead.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01986,
+      0.93723,
+      0.08062
+    ],
+    "height": 2.26672,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Maul · Overhead (strike-maul-overhead) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-maul-overhead",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "studio-sleep",
+  "label": {
+    "en": "Sleep",
+    "fr": "Dormir",
+    "es": "Dormir",
+    "de": "Schlafen",
+    "it": "Dormire",
+    "pt": "Dormir",
+    "nl": "Slapen",
+    "pl": "Sen",
+    "ru": "Сон",
+    "tr": "Uyuma",
+    "ja": "眠る",
+    "ko": "자기",
+    "zh": "睡觉"
+  },
+  "category": "daily",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Dormir",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "pillow"
+  ],
+  "angle": 0.62,
+  "duration": 6.6,
+  "channels": 40,
+  "moving": 10,
+  "joints": 53,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.2,
+  "keys": 2020,
+  "fingerprint": "fac2ed2c359ad940be838311832eb1ce9e5cc7998b828190aea3e87751f88cda",
+  "files": {
+    "motion": {
+      "path": "r2/clips/studio-sleep.glb",
+      "bytes": 52436,
+      "sha256": "50a889258bb042077d7a30523d168f8143453632b8d2e86a775851df2efcd168",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/clips/studio-sleep.glb"
+    },
+    "model": {
+      "path": "r2/models/studio-sleep.glb",
+      "bytes": 1281096,
+      "sha256": "a99846b857bb70e611f7ff611abe402b682c55aaaf8c3d6a77f1e22f0f71ecf3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/studio-sleep.glb"
+    },
+    "poster": {
+      "path": "r2/posters/studio-sleep.webp",
+      "bytes": 13844,
+      "sha256": "e7636675042c96e10873ec4d01eacaf9a3d44d782172552ed3c2b3168fe94bc2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/studio-sleep.webp"
+    },
+    "preview": {
+      "path": "r2/previews/studio-sleep.mp4",
+      "bytes": 102366,
+      "sha256": "d957f9e32c1835d2e912c83db5a031c0fd799dd46960f406fd19be86bb6e5267",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 158,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/studio-sleep.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00085,
+      0.50778,
+      -0.87701
+    ],
+    "height": 1.76959,
+    "floor": 0,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sleep (studio-sleep) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-sleep",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

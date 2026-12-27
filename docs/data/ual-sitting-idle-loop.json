@@ -1,0 +1,97 @@
+{
+  "id": "ual-sitting-idle-loop",
+  "label": {
+    "en": "Seated · Idle",
+    "fr": "Assis · Repos",
+    "es": "Sentado · Reposo",
+    "de": "Sitzend · Ruhe",
+    "it": "Seduto · Riposo",
+    "pt": "Sentado · Repouso",
+    "nl": "Zittend · Rust",
+    "pl": "Na siedząco · Spoczynek",
+    "ru": "Сидя · Покой",
+    "tr": "Oturarak · Bekleme",
+    "ja": "座る · 待機",
+    "ko": "앉은 자세 · 대기",
+    "zh": "坐姿 · 待机"
+  },
+  "category": "daily",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Sitting_Idle_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.666667,
+  "channels": 46,
+  "moving": 28,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.9,
+  "keys": 1596,
+  "fingerprint": "c42189e8062fd3b355ca224ff2af86f44d0aa6a7dc1ca0498a5b1a23004f7a87",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sitting-idle-loop.glb",
+      "bytes": 50816,
+      "sha256": "d18811b1fd492fb7e8c11592f8d33dcf4b8e9b153f6971161b497ae9246268ae",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sitting-idle-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-sitting-idle-loop.glb",
+      "bytes": 1267080,
+      "sha256": "10618a64fe47f3f8f02680f889fa22ed7a82bd27a7052fd647c2e11d45ae7e49",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sitting-idle-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sitting-idle-loop.webp",
+      "bytes": 11218,
+      "sha256": "88c32ed2ba09f99d0e9f8a2b7adfa0e3e17692f14383fca39581f20409a802fc",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sitting-idle-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sitting-idle-loop.mp4",
+      "bytes": 37441,
+      "sha256": "bf0b8913d4bb4227d4e3a76b58d66c78b770e7ecc7581d1b24f4c4075c98cf79",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sitting-idle-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01647,
+      0.69174,
+      -0.05806
+    ],
+    "height": 1.73034,
+    "floor": -0.0029,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Seated · Idle (ual-sitting-idle-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sitting-idle-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

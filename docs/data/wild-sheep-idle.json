@@ -1,0 +1,97 @@
+{
+  "id": "wild-sheep-idle",
+  "label": {
+    "en": "Sheep · Idle",
+    "fr": "Mouton · Repos",
+    "es": "Oveja · Reposo",
+    "de": "Schaf · Ruhe",
+    "it": "Pecora · Riposo",
+    "pt": "Ovelha · Repouso",
+    "nl": "Schaap · Rust",
+    "pl": "Owca · Spoczynek",
+    "ru": "Овца · Покой",
+    "tr": "Koyun · Bekleme",
+    "ja": "羊 · 待機",
+    "ko": "양 · 대기",
+    "zh": "绵羊 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-sheep",
+  "rigHash": "f1075edabd800188",
+  "species": "sheep",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6.25,
+  "channels": 13,
+  "moving": 13,
+  "joints": 24,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.8,
+  "keys": 1963,
+  "fingerprint": "89c1758abb0b0cff5268ebabc13b46f889af01508d46a5c79ba5bfb639a98789",
+  "files": {
+    "motion": {
+      "path": "clips/wild-sheep-idle.glb",
+      "bytes": 42564,
+      "sha256": "43bc3f7b152b7c66f2714ca0b6d4c6dd9e4c3bb1df91dfa8f961348464de94cf",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-sheep-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-sheep-idle.glb",
+      "bytes": 131168,
+      "sha256": "be6460516c139cd2bf8b3bede727a2f957f8ce94b7345376f4d5959b6794d439",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-sheep-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-sheep-idle.webp",
+      "bytes": 8786,
+      "sha256": "70ad56c76374da8a4be03ec684b2cf545985a38011298b79d85bb1e02838f5de",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-sheep-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-sheep-idle.mp4",
+      "bytes": 125578,
+      "sha256": "af0113401dc1bbd84e606444ae1d21ea97497847202e59492477ad034235c8aa",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 150,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-sheep-idle.mp4"
+    }
+  },
+  "previewRig": "wild-sheep",
+  "display": {
+    "center": [
+      -0.03858,
+      1.96571,
+      0.36944
+    ],
+    "height": 6.34516,
+    "floor": -0.01604,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Sheep · Idle (wild-sheep-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-sheep-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

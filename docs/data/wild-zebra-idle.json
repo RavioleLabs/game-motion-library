@@ -1,0 +1,97 @@
+{
+  "id": "wild-zebra-idle",
+  "label": {
+    "en": "Zebra · Idle",
+    "fr": "Zèbre · Repos",
+    "es": "Cebra · Reposo",
+    "de": "Zebra · Ruhe",
+    "it": "Zebra · Riposo",
+    "pt": "Zebra · Repouso",
+    "nl": "Zebra · Rust",
+    "pl": "Zebra · Spoczynek",
+    "ru": "Зебра · Покой",
+    "tr": "Zebra · Bekleme",
+    "ja": "シマウマ · 待機",
+    "ko": "얼룩말 · 대기",
+    "zh": "斑马 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-zebra",
+  "rigHash": "143b87a66b9a411f",
+  "species": "zebra",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6.25,
+  "channels": 15,
+  "moving": 15,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.5,
+  "keys": 2265,
+  "fingerprint": "1f117dbcbf765d9fd687b57d6e4f55b1cdeff0acc2a0253a75181dabfd5237eb",
+  "files": {
+    "motion": {
+      "path": "clips/wild-zebra-idle.glb",
+      "bytes": 48592,
+      "sha256": "177b8e97951cc7b733169145a3dbe71d8693c78dbb0adcf9247ef46f57c983b6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-zebra-idle.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-zebra-idle.glb",
+      "bytes": 238920,
+      "sha256": "1268b793a779ee06da66555bfc2f750239e70620863a44191557d3cd0b00a49b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-zebra-idle.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-zebra-idle.webp",
+      "bytes": 18400,
+      "sha256": "bb8ca3eaf7b0f9d154d53fed8f49d0e520db24589b86e45bdaf6ba93e3515247",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-zebra-idle.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-zebra-idle.mp4",
+      "bytes": 334039,
+      "sha256": "21caf54a88e146f7478dd56626735a3ec1947ea1d81cdc5311ed83190ff3392a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 150,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-zebra-idle.mp4"
+    }
+  },
+  "previewRig": "wild-zebra",
+  "display": {
+    "center": [
+      0.03683,
+      3.14949,
+      0.41953
+    ],
+    "height": 9.51223,
+    "floor": -0.0473,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Zebra · Idle (wild-zebra-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-zebra-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

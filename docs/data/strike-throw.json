@@ -1,0 +1,97 @@
+{
+  "id": "strike-throw",
+  "label": {
+    "en": "Throw",
+    "fr": "Lancer",
+    "es": "Lanzar",
+    "de": "Werfen",
+    "it": "Lanciare",
+    "pt": "Arremessar",
+    "nl": "Gooien",
+    "pl": "Rzut",
+    "ru": "Бросок",
+    "tr": "Fırlatma",
+    "ja": "投げる",
+    "ko": "던지기",
+    "zh": "投掷"
+  },
+  "category": "combat",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "throw",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.56,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 83.953632,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 43.5,
+  "keys": 560,
+  "fingerprint": "e958fea02950c3f768465ff1a1a9c8037099a3d0d635a99d8a5403080e77d46b",
+  "files": {
+    "motion": {
+      "path": "clips/strike-throw.glb",
+      "bytes": 13672,
+      "sha256": "5e33a9ac7996c56835519b1da7e9708842621d132b5aaa711a89c85bf569d651",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-throw.glb"
+    },
+    "model": {
+      "path": "models/strike-throw.glb",
+      "bytes": 1246560,
+      "sha256": "9116e24d4a60254a7b85f21128f2b2326975a2ce9897ec5a93fa3105db14c3a8",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-throw.glb"
+    },
+    "poster": {
+      "path": "posters/strike-throw.webp",
+      "bytes": 8566,
+      "sha256": "8c34cc911b74653ea52d737b2edfba88c41ce665bfff2f4abfe3fd639431b566",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-throw.webp"
+    },
+    "preview": {
+      "path": "previews/strike-throw.mp4",
+      "bytes": 54017,
+      "sha256": "a3e805c8bde1c056c959374a1b594db0ac55148a0f234da1cd5dcc21ab67a307",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-throw.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.08633,
+      0.86742,
+      0.13702
+    ],
+    "height": 2.10479,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Throw (strike-throw) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-throw",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

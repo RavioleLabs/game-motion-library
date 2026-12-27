@@ -1,0 +1,97 @@
+{
+  "id": "ual-shield-one-shot",
+  "label": {
+    "en": "Shield · Attack",
+    "fr": "Bouclier · Attaquer",
+    "es": "Escudo · Atacar",
+    "de": "Schild · Angriff",
+    "it": "Scudo · Attacco",
+    "pt": "Escudo · Ataque",
+    "nl": "Schild · Aanval",
+    "pl": "Tarcza · Atak",
+    "ru": "Щит · Атака",
+    "tr": "Kalkan · Saldırı",
+    "ja": "盾 · 攻撃",
+    "ko": "방패 · 공격",
+    "zh": "盾牌 · 攻击"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Shield_OneShot",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.833333,
+  "channels": 50,
+  "moving": 17,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 32.9,
+  "keys": 650,
+  "fingerprint": "834c122e310e620e53213665403ed8830d315fbe49ed4f60dadcc5bfa394dd76",
+  "files": {
+    "motion": {
+      "path": "clips/ual-shield-one-shot.glb",
+      "bytes": 36312,
+      "sha256": "632ab26a0af5958d480d914336f1fba22e62ca03490fe7560663b28b5f4a3be2",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-shield-one-shot.glb"
+    },
+    "model": {
+      "path": "models/ual-shield-one-shot.glb",
+      "bytes": 1252592,
+      "sha256": "43b51fa57c1db21964dc46cab9fcf3b089f99b2d43326fb6d483402b568dbf39",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-shield-one-shot.glb"
+    },
+    "poster": {
+      "path": "posters/ual-shield-one-shot.webp",
+      "bytes": 8212,
+      "sha256": "925d52e9d4ad14bf9d27a7d134bfc9fa30bd514d49764abacdea37a9e0936372",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-shield-one-shot.webp"
+    },
+    "preview": {
+      "path": "previews/ual-shield-one-shot.mp4",
+      "bytes": 55361,
+      "sha256": "1b6cdd8b84a63143eac2bebe18b3b4607436b31413d31e602d13ac48fc9e564d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-shield-one-shot.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.06537,
+      0.85168,
+      0.03736
+    ],
+    "height": 2.14415,
+    "floor": -0.02156,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Shield · Attack (ual-shield-one-shot) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-shield-one-shot",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

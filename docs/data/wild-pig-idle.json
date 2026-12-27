@@ -1,0 +1,97 @@
+{
+  "id": "wild-pig-idle",
+  "label": {
+    "en": "Pig · Idle",
+    "fr": "Cochon · Repos",
+    "es": "Cerdo · Reposo",
+    "de": "Schwein · Ruhe",
+    "it": "Maiale · Riposo",
+    "pt": "Porco · Repouso",
+    "nl": "Varken · Rust",
+    "pl": "Świnia · Spoczynek",
+    "ru": "Свинья · Покой",
+    "tr": "Domuz · Bekleme",
+    "ja": "豚 · 待機",
+    "ko": "돼지 · 대기",
+    "zh": "猪 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-pig",
+  "rigHash": "0d5fed06317ec754",
+  "species": "pig",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6.25,
+  "channels": 15,
+  "moving": 13,
+  "joints": 24,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.8,
+  "keys": 1965,
+  "fingerprint": "4b104409bb7a613f03d0ffeeb698400cd6545b16caa144296329e16061a937e1",
+  "files": {
+    "motion": {
+      "path": "clips/wild-pig-idle.glb",
+      "bytes": 43132,
+      "sha256": "393edd7da048ba57e39761a63abe3c1ae54fb618ee941d23815a654ae00a0c5e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-pig-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-pig-idle.glb",
+      "bytes": 124864,
+      "sha256": "0f06c95bf5b763d9bf4a9b740f37420db67a2597b2b85e6e6d94059a5e77fa1d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-pig-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-pig-idle.webp",
+      "bytes": 7890,
+      "sha256": "544e6e1ceb703a44e383e6775d9246b2760c12a194d27a97d7b505bf83f9c83a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-pig-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-pig-idle.mp4",
+      "bytes": 82847,
+      "sha256": "b69ca6f3723797cb9255f7e7b66f548c92b8bdf317d45770626aee134cf7fd9f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 150,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-pig-idle.mp4"
+    }
+  },
+  "previewRig": "wild-pig",
+  "display": {
+    "center": [
+      -0.02705,
+      2.1462,
+      0.40048
+    ],
+    "height": 9.84611,
+    "floor": -0.00594,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Pig · Idle (wild-pig-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-pig-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

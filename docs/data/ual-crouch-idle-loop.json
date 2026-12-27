@@ -1,0 +1,97 @@
+{
+  "id": "ual-crouch-idle-loop",
+  "label": {
+    "en": "Crouch · Idle",
+    "fr": "S’accroupir · Repos",
+    "es": "Agacharse · Reposo",
+    "de": "Hocken · Ruhe",
+    "it": "Accovacciarsi · Riposo",
+    "pt": "Agachar · Repouso",
+    "nl": "Hurken · Rust",
+    "pl": "Kucanie · Spoczynek",
+    "ru": "Присесть · Покой",
+    "tr": "Çömelme · Bekleme",
+    "ja": "しゃがむ · 待機",
+    "ko": "웅크리기 · 대기",
+    "zh": "蹲下 · 待机"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Crouch_Idle_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.933333,
+  "channels": 51,
+  "moving": 45,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000061,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.5,
+  "keys": 4011,
+  "fingerprint": "15bb6894327145230749a250c313c2ffaf44cd318c63627abd02047bbf02f975",
+  "files": {
+    "motion": {
+      "path": "clips/ual-crouch-idle-loop.glb",
+      "bytes": 90412,
+      "sha256": "cd98b6d9fb36a17af5bdc3cbf9552f9bee7e452e5f303f8f4c71fb6527b5be1c",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-crouch-idle-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-crouch-idle-loop.glb",
+      "bytes": 1306672,
+      "sha256": "a2fd069713bbf1a5cd95c2d04cd59d60ab6dcfbd9dbbf5843bec5cf4240028fc",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-crouch-idle-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-crouch-idle-loop.webp",
+      "bytes": 14246,
+      "sha256": "d71163543321afbc6704925fdb0bcbe51e18f19b413a435c1b368db29e0e093a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-crouch-idle-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-crouch-idle-loop.mp4",
+      "bytes": 165938,
+      "sha256": "21e70facffedb245a06bf10d50c35b8118f705e3da901ca06975fede493525df",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 70,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-crouch-idle-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04742,
+      0.49912,
+      -0.04866
+    ],
+    "height": 1.28472,
+    "floor": -0.00289,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Crouch · Idle (ual-crouch-idle-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-crouch-idle-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

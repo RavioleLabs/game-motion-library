@@ -1,0 +1,97 @@
+{
+  "id": "wild-zebra-walk",
+  "label": {
+    "en": "Zebra · Walk",
+    "fr": "Zèbre · Marcher",
+    "es": "Cebra · Caminar",
+    "de": "Zebra · Gehen",
+    "it": "Zebra · Camminare",
+    "pt": "Zebra · Caminhar",
+    "nl": "Zebra · Lopen",
+    "pl": "Zebra · Chód",
+    "ru": "Зебра · Ходьба",
+    "tr": "Zebra · Yürüme",
+    "ja": "シマウマ · 歩く",
+    "ko": "얼룩말 · 걷기",
+    "zh": "斑马 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-zebra",
+  "rigHash": "143b87a66b9a411f",
+  "species": "zebra",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 33,
+  "moving": 32,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.117129,
+    "translation": 0.000033,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 41.1,
+  "keys": 1057,
+  "fingerprint": "b2794750a5eb5b1f3d7df78bc2abc39996fa7254121a4acdb08f99ee0b8f815a",
+  "files": {
+    "motion": {
+      "path": "r2/clips/wild-zebra-walk.glb",
+      "bytes": 32088,
+      "sha256": "60671132d5bfee4c460e8e92e1cbe87557c597e43e03837c132a10af5b652f1b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/clips/wild-zebra-walk.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-zebra-walk.glb",
+      "bytes": 222468,
+      "sha256": "8008044abaab5b89a292a74854726cb908b83c4e24777099603e74a006f01c87",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-zebra-walk.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-zebra-walk.webp",
+      "bytes": 20362,
+      "sha256": "80c179cd75dfd98b42791a343ae0722c5075c97e48f6815f9154ccf2efc36ac8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-zebra-walk.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-zebra-walk.mp4",
+      "bytes": 217268,
+      "sha256": "df2e4ce7801c46eec48b7a9a9575ed715fb0eb3e2b9843cff23409e372349b26",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-zebra-walk.mp4"
+    }
+  },
+  "previewRig": "wild-zebra",
+  "display": {
+    "center": [
+      -0.08689,
+      2.91133,
+      0.0862
+    ],
+    "height": 9.72739,
+    "floor": -0.21288,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Zebra · Walk (wild-zebra-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-zebra-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

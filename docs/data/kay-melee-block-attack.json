@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-block-attack",
+  "label": {
+    "en": "Block · Attack",
+    "fr": "Parer · Attaquer",
+    "es": "Bloquear · Atacar",
+    "de": "Blocken · Angriff",
+    "it": "Parare · Attacco",
+    "pt": "Bloquear · Ataque",
+    "nl": "Blokkeren · Aanval",
+    "pl": "Blok · Atak",
+    "ru": "Блок · Атака",
+    "tr": "Engelleme · Saldırı",
+    "ja": "防御 · 攻撃",
+    "ko": "방어 · 공격",
+    "zh": "格挡 · 攻击"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Block_Attack",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.041667,
+  "channels": 29,
+  "moving": 21,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 3,
+    "rotationDegrees": 2.835835,
+    "translation": 0.000599,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 37.3,
+  "keys": 554,
+  "fingerprint": "6af43639a9ce4cae768c13730164419f76d21aaed9b67ab83b0a25232192fc7f",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-block-attack.glb",
+      "bytes": 20304,
+      "sha256": "d615887589cc2199ce080199cad4a653175c48421876f12d16f2abb4cd3fe78c",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-block-attack.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-block-attack.glb",
+      "bytes": 1250104,
+      "sha256": "faeeaefe7f4e9792c4c28591e717608f83c941c6b84bd82a903aa62ad4843346",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-block-attack.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-block-attack.webp",
+      "bytes": 9718,
+      "sha256": "ba4134d7c9204d04ff2dd4c1a69d2611c05191d41f400e7aafe6c7779d0bf1d1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-block-attack.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-block-attack.mp4",
+      "bytes": 92286,
+      "sha256": "875db29f728d1cbd48ac78b65b7131b7f03278eeada581b79f633f20bf2a9b95",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-block-attack.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.134,
+      0.86139,
+      0.26842
+    ],
+    "height": 2.06918,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Block · Attack (kay-melee-block-attack) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-block-attack",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

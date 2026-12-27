@@ -1,0 +1,97 @@
+{
+  "id": "ual-sword-attack",
+  "label": {
+    "en": "Sword · Attack",
+    "fr": "Épée · Attaquer",
+    "es": "Espada · Atacar",
+    "de": "Schwert · Angriff",
+    "it": "Spada · Attacco",
+    "pt": "Espada · Ataque",
+    "nl": "Zwaard · Aanval",
+    "pl": "Miecz · Atak",
+    "ru": "Меч · Атака",
+    "tr": "Kılıç · Saldırı",
+    "ja": "剣 · 攻撃",
+    "ko": "검 · 공격",
+    "zh": "剑 · 攻击"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Sword_Attack",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.533333,
+  "channels": 48,
+  "moving": 22,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000052,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 56.3,
+  "keys": 1566,
+  "fingerprint": "b5d90629e218567137d33c6e1a50c050128a1db3d412241a74ce40c19758491a",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sword-attack.glb",
+      "bytes": 50580,
+      "sha256": "ccb6ecafacc4198c2563db6b74c332106583648ed678bc89939a34e313e052db",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sword-attack.glb"
+    },
+    "model": {
+      "path": "models/ual-sword-attack.glb",
+      "bytes": 1266828,
+      "sha256": "0219098ebbad1266a4f84ef69d62aff2bdf764cdab0ae03d7d9851f7140eba16",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sword-attack.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sword-attack.webp",
+      "bytes": 8306,
+      "sha256": "c00e8ec79b977546e30a56c494d8e352b29485ac8e4b40d541ac3c54031887c3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sword-attack.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sword-attack.mp4",
+      "bytes": 137825,
+      "sha256": "be64c6c26e501014cdeb16a599ff27d1b48ada1c48416e6fcea111cf5eaa8b56",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 37,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sword-attack.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03617,
+      0.84255,
+      -0.04681
+    ],
+    "height": 2.08225,
+    "floor": -0.00646,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sword · Attack (ual-sword-attack) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sword-attack",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

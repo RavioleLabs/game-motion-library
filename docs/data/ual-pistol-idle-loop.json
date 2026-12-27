@@ -1,0 +1,97 @@
+{
+  "id": "ual-pistol-idle-loop",
+  "label": {
+    "en": "Pistol · Idle",
+    "fr": "Pistolet · Repos",
+    "es": "Pistola · Reposo",
+    "de": "Pistole · Ruhe",
+    "it": "Pistola · Riposo",
+    "pt": "Pistola · Repouso",
+    "nl": "Pistool · Rust",
+    "pl": "Pistolet · Spoczynek",
+    "ru": "Пистолет · Покой",
+    "tr": "Tabanca · Bekleme",
+    "ja": "拳銃 · 待機",
+    "ko": "권총 · 대기",
+    "zh": "手枪 · 待机"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Pistol_Idle_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.666667,
+  "channels": 46,
+  "moving": 10,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.6,
+  "keys": 546,
+  "fingerprint": "e4a5abfa26292c3c50dc2e627e2b9faee8f66f5fb954a6b16e515af82edc2ebf",
+  "files": {
+    "motion": {
+      "path": "clips/ual-pistol-idle-loop.glb",
+      "bytes": 33936,
+      "sha256": "ff20825f26b633f38e83a04df955e43eae3201f192b51a2c95c62c1ce63970eb",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-pistol-idle-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-pistol-idle-loop.glb",
+      "bytes": 1250236,
+      "sha256": "a82b66bc186a4105926c63eb456e843276566bda5b014a6d48a42d432b5ff373",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-pistol-idle-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-pistol-idle-loop.webp",
+      "bytes": 9136,
+      "sha256": "8ca92606284b41fe16404fa5b97415212c84ad1589c724ccd2479f6ad63daaf5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-pistol-idle-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-pistol-idle-loop.mp4",
+      "bytes": 39060,
+      "sha256": "22c930911bdced3fc6df261b08bf0f397bab2724ede08a25f69b60ba45837ad5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-pistol-idle-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.1015,
+      0.85768,
+      0.07717
+    ],
+    "height": 2.11356,
+    "floor": -0.00285,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pistol · Idle (ual-pistol-idle-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-pistol-idle-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

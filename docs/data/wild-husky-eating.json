@@ -1,0 +1,97 @@
+{
+  "id": "wild-husky-eating",
+  "label": {
+    "en": "Husky · Eat",
+    "fr": "Husky · Manger",
+    "es": "Husky · Comer",
+    "de": "Husky · Essen",
+    "it": "Husky · Mangiare",
+    "pt": "Husky · Comer",
+    "nl": "Husky · Eten",
+    "pl": "Husky · Jedzenie",
+    "ru": "Хаски · Есть",
+    "tr": "Husky · Yeme",
+    "ja": "ハスキー · 食べる",
+    "ko": "허스키 · 먹기",
+    "zh": "哈士奇 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-husky",
+  "rigHash": "e19266f3f9cc1c76",
+  "species": "husky",
+  "props": [],
+  "angle": 1.02,
+  "duration": 2.666667,
+  "channels": 24,
+  "moving": 22,
+  "joints": 49,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 7,
+  "keys": 1432,
+  "fingerprint": "e50199bac9e23d56b9207718877a63611c98f210f31ac75460a1f2132c2b6280",
+  "files": {
+    "motion": {
+      "path": "clips/wild-husky-eating.glb",
+      "bytes": 43836,
+      "sha256": "ebf2315d821a673a7efe8782e41051f1cf0509cf73edea850ba347045e580229",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-husky-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-husky-eating.glb",
+      "bytes": 251428,
+      "sha256": "fa5add46ec65509b3f2a99030ec292df7f1683d71caa8d16c45a1737a136d9ed",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-husky-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-husky-eating.webp",
+      "bytes": 11728,
+      "sha256": "68190e37a57f6acdd5a342f06c0c932b4f9824fb7398e725c7ac2ff70a775bb8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-husky-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-husky-eating.mp4",
+      "bytes": 154016,
+      "sha256": "5ac006916606d9a6475014a54409c839d421bc60c1802a40a6e334c78b9bc66e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 64,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-husky-eating.mp4"
+    }
+  },
+  "previewRig": "wild-husky",
+  "display": {
+    "center": [
+      -0.05357,
+      1.53998,
+      0.70246
+    ],
+    "height": 4.4338,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Husky · Eat (wild-husky-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-husky-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "craft-balance",
+  "label": {
+    "en": "Balance gesture",
+    "fr": "Geste de balance",
+    "es": "Gesto de balanza",
+    "de": "Wiegebewegung",
+    "it": "Gesto di equilibrio",
+    "pt": "Gesto de equilíbrio",
+    "nl": "Balansgebaar",
+    "pl": "Gest równowagi",
+    "ru": "Жест весов",
+    "tr": "Denge hareketi",
+    "ja": "天秤の動作",
+    "ko": "저울 동작",
+    "zh": "平衡手势"
+  },
+  "category": "dance",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "6-7",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.2,
+  "channels": 9,
+  "moving": 9,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 12.2,
+  "keys": 873,
+  "fingerprint": "b18272646585981c7b51b90358a80918ce7704a03c86b18222df3c326ff6188e",
+  "files": {
+    "motion": {
+      "path": "clips/craft-balance.glb",
+      "bytes": 17208,
+      "sha256": "67b0d007a9f4174329973f3ffef4031e48bde4259b8320730eb217bbdb62b716",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-balance.glb"
+    },
+    "model": {
+      "path": "models/craft-balance.glb",
+      "bytes": 1258424,
+      "sha256": "9b595bb9e8d3b28f5772511a993df51660dd1337b814e4e07734c0d112536e3b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-balance.glb"
+    },
+    "poster": {
+      "path": "posters/craft-balance.webp",
+      "bytes": 9274,
+      "sha256": "9c3ff9ac7d4ca4779a1cef8467f1ae05a6e010b2470641c4fe14944b5901a502",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-balance.webp"
+    },
+    "preview": {
+      "path": "previews/craft-balance.mp4",
+      "bytes": 200782,
+      "sha256": "1fd1827c43fab20e160ab27faa01c1c0999f80e984f4972680030221141ab95f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 77,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-balance.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02074,
+      0.91798,
+      0.26646
+    ],
+    "height": 2.16424,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Balance gesture (craft-balance) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-balance",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ual-jump-land",
+  "label": {
+    "en": "Jump · Land",
+    "fr": "Sauter · Atterrir",
+    "es": "Saltar · Aterrizar",
+    "de": "Springen · Landen",
+    "it": "Saltare · Atterrare",
+    "pt": "Pular · Aterrissar",
+    "nl": "Springen · Landen",
+    "pl": "Skok · Lądowanie",
+    "ru": "Прыжок · Приземление",
+    "tr": "Zıplama · İniş",
+    "ja": "ジャンプ · 着地",
+    "ko": "점프 · 착지",
+    "zh": "跳跃 · 落地"
+  },
+  "category": "agility",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Jump_Land",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.266667,
+  "channels": 52,
+  "moving": 50,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 50,
+    "rotationDegrees": 95.597521,
+    "translation": 0.05785,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 34.9,
+  "keys": 1952,
+  "fingerprint": "077371b8c257a30d63b1980beaf4b7f8f04dd9770cc90ad89be5de8e578c4ffc",
+  "files": {
+    "motion": {
+      "path": "clips/ual-jump-land.glb",
+      "bytes": 57628,
+      "sha256": "e3f85439a11ca28edc920d364099f23e6a758ade2d8d46d6454aa90b007b0794",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-jump-land.glb"
+    },
+    "model": {
+      "path": "models/ual-jump-land.glb",
+      "bytes": 1273900,
+      "sha256": "c7775421cb62ee6f6582f78dedccd1bed9a6210c3eeb332b4832ccd76c024eae",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-jump-land.glb"
+    },
+    "poster": {
+      "path": "posters/ual-jump-land.webp",
+      "bytes": 8906,
+      "sha256": "2d4f0c7c533da4ea657d5eed873f6ca2bb32af5813490ba9feebbd85ee4a60aa",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-jump-land.webp"
+    },
+    "preview": {
+      "path": "previews/ual-jump-land.mp4",
+      "bytes": 93811,
+      "sha256": "3d19c0da26c8aa8d839108c9ca35eba68e30c192dd7b9de4903857df75cdfd79",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 30,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-jump-land.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.03147,
+      0.86453,
+      0.05758
+    ],
+    "height": 2.13154,
+    "floor": -0.00548,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Jump · Land (ual-jump-land) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-jump-land",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ual-yes",
+  "label": {
+    "en": "Nod",
+    "fr": "Acquiescer",
+    "es": "Asentir",
+    "de": "Nicken",
+    "it": "Annuire",
+    "pt": "Acenar com a cabeça",
+    "nl": "Knikken",
+    "pl": "Skinienie głową",
+    "ru": "Кивок",
+    "tr": "Baş sallama",
+    "ja": "うなずく",
+    "ko": "끄덕이기",
+    "zh": "点头"
+  },
+  "category": "social",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Yes",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.5,
+  "channels": 50,
+  "moving": 22,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.222232,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 14.4,
+  "keys": 2450,
+  "fingerprint": "6abcd52fc6b127e57fd0e3c06a5e22bb321b6df409c2e9cb4e7c74cc8d3e5798",
+  "files": {
+    "motion": {
+      "path": "clips/ual-yes.glb",
+      "bytes": 65168,
+      "sha256": "3a1fa653fe7f6df43b1536ee34c2d4952b25ccb2bb8d38d9f772ec106e72f9ac",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-yes.glb"
+    },
+    "model": {
+      "path": "models/ual-yes.glb",
+      "bytes": 1281400,
+      "sha256": "9cc8a69afd92e82376db36fe09fd0bb30ffe6b44569a1d4b31cd9d64ecd51226",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-yes.glb"
+    },
+    "poster": {
+      "path": "posters/ual-yes.webp",
+      "bytes": 9282,
+      "sha256": "6d3b3731469dbc33e70893c0c8549abfb2ef44b11ce29bb249c7e4d7fc3bda19",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-yes.webp"
+    },
+    "preview": {
+      "path": "previews/ual-yes.mp4",
+      "bytes": 112859,
+      "sha256": "7ef555b7c1edbafa61860680fe349a0e4dc68f6200921252562a149ad2ecc4c6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-yes.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.106,
+      0.87778,
+      0.09032
+    ],
+    "height": 2.16424,
+    "floor": -0.0153,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Nod (ual-yes) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-yes",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

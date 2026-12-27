@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-idle-hit-react-right",
+  "label": {
+    "en": "Bull · Hit reaction · Right",
+    "fr": "Taureau · Réaction à un choc · Droite",
+    "es": "Toro · Reacción al golpe · Derecha",
+    "de": "Stier · Trefferreaktion · Rechts",
+    "it": "Toro · Reazione al colpo · Destra",
+    "pt": "Touro · Reação ao golpe · Direita",
+    "nl": "Stier · Trefferreactie · Rechts",
+    "pl": "Byk · Reakcja na cios · Prawo",
+    "ru": "Бык · Реакция на удар · Вправо",
+    "tr": "Boğa · Darbe tepkisi · Sağ",
+    "ja": "雄牛 · 被弾 · 右",
+    "ko": "황소 · 피격 · 오른쪽",
+    "zh": "公牛 · 受击 · 右"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Right",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 25,
+  "moving": 24,
+  "joints": 42,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 12.2,
+  "keys": 409,
+  "fingerprint": "4b66cd4e647bfd0e942f4c7ba0898a59549cb0f2b532fc88ea74ef704fbf47d1",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-idle-hit-react-right.glb",
+      "bytes": 25132,
+      "sha256": "2077eb3cc0270693c45b3600d3fdb8cb3a027cb85e93aef8ebac3d8bb9a1d362",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-idle-hit-react-right.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-idle-hit-react-right.glb",
+      "bytes": 285684,
+      "sha256": "8f23fbee02c27b1b1a88015068e8846e3f5d597d8ddba1f913fa5223edb88e20",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-idle-hit-react-right.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-idle-hit-react-right.webp",
+      "bytes": 9880,
+      "sha256": "94b3e5653c61288866627cb9ac34d56f7983b7c0cf2cf4b6e5e8a7ad1965e079",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-idle-hit-react-right.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-idle-hit-react-right.mp4",
+      "bytes": 57615,
+      "sha256": "5fb0cb064146d645636d9b345e062c31faf7530b7ac278e250a993f5c8e69eca",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-idle-hit-react-right.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.24353,
+      2.48264,
+      0.79392
+    ],
+    "height": 9.70299,
+    "floor": -0.05551,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Hit reaction · Right (wild-bull-idle-hit-react-right) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-idle-hit-react-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

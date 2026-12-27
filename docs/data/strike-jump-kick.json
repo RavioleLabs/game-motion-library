@@ -1,0 +1,108 @@
+{
+  "id": "strike-jump-kick",
+  "label": {
+    "en": "Jump · Kick",
+    "fr": "Sauter · Coup de pied",
+    "es": "Saltar · Patada",
+    "de": "Springen · Tritt",
+    "it": "Saltare · Calcio",
+    "pt": "Pular · Chute",
+    "nl": "Springen · Trap",
+    "pl": "Skok · Kopnięcie",
+    "ru": "Прыжок · Удар ногой",
+    "tr": "Zıplama · Tekme",
+    "ja": "ジャンプ · キック",
+    "ko": "점프 · 발차기",
+    "zh": "跳跃 · 踢腿"
+  },
+  "category": "agility",
+  "collection": "strike",
+  "author": "RavioleLabs",
+  "sourceTitle": "Strike",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "jump-kick",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": -0.89,
+  "duration": 0.82,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 95.163206,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 34.1,
+  "keys": 800,
+  "fingerprint": "aedac83499102fcc6b83328cc850c695fa5ab13f81bdc2aed516c20a9cc0464a",
+  "files": {
+    "motion": {
+      "path": "clips/strike-jump-kick.glb",
+      "bytes": 17520,
+      "sha256": "ca6aca06824c4acd176d6c4181591d2346cd55e10d3007b6ba8859ed5cb36032",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/strike-jump-kick.glb"
+    },
+    "model": {
+      "path": "models/strike-jump-kick.glb",
+      "bytes": 1249000,
+      "sha256": "b362970cc8045492310fb2de4e03abcb89a64139bbd5d55357aeffc8887fc688",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/strike-jump-kick.glb"
+    },
+    "poster": {
+      "path": "posters/strike-jump-kick.webp",
+      "bytes": 8250,
+      "sha256": "76443c8af3735e2e02f3366f995ce7af68f85e37f37b49a5e67f6d93a6894794",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/strike-jump-kick.webp"
+    },
+    "preview": {
+      "path": "previews/strike-jump-kick.mp4",
+      "bytes": 73342,
+      "sha256": "f58bb04e0f1234ee7e94f575a3eeef6789bc50c15ffd174bf5da6e11357813ad",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-jump-kick.mp4"
+    },
+    "hd": {
+      "path": "samples/strike-jump-kick.mp4",
+      "bytes": 195411,
+      "sha256": "83a50d61065dd250a5523eb0a6a528994208257f5ffbac97b97bb36902861aec",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 25,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/strike-jump-kick.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.09419,
+      1.09618,
+      0.26407
+    ],
+    "height": 2.63419,
+    "floor": -0.00573,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Jump · Kick (strike-jump-kick) · RavioleLabs, Strike, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=strike-jump-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

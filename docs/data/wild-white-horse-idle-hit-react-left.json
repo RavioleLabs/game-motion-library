@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-idle-hit-react-left",
+  "label": {
+    "en": "White horse · Hit reaction · Left",
+    "fr": "Cheval blanc · Réaction à un choc · Gauche",
+    "es": "Caballo blanco · Reacción al golpe · Izquierda",
+    "de": "Weißes Pferd · Trefferreaktion · Links",
+    "it": "Cavallo bianco · Reazione al colpo · Sinistra",
+    "pt": "Cavalo branco · Reação ao golpe · Esquerda",
+    "nl": "Wit paard · Trefferreactie · Links",
+    "pl": "Biały koń · Reakcja na cios · Lewo",
+    "ru": "Белая лошадь · Реакция на удар · Влево",
+    "tr": "Beyaz at · Darbe tepkisi · Sol",
+    "ja": "白馬 · 被弾 · 左",
+    "ko": "백마 · 피격 · 왼쪽",
+    "zh": "白马 · 受击 · 左"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Left",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 28,
+  "moving": 27,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000013,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 12.6,
+  "keys": 460,
+  "fingerprint": "f5261efe897afb9c0a17ef889014dcb29372fcfc7fa0f3d967e5ee3d57497678",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-idle-hit-react-left.glb",
+      "bytes": 28736,
+      "sha256": "608c481b6c27d0de6106f42365970447c6a904731d12e207917b9e5e4ca910b7",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-idle-hit-react-left.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-idle-hit-react-left.glb",
+      "bytes": 264136,
+      "sha256": "e6fd3a2aed8d7ceb6e0138557eac9bafe0fa8240a50105a4a1587aed88c3aaa1",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-idle-hit-react-left.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-idle-hit-react-left.webp",
+      "bytes": 8526,
+      "sha256": "0335424cc9fd13c18c45d646b0bd6030b82c599eaea3e534c4021d617ccd1472",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-idle-hit-react-left.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-idle-hit-react-left.mp4",
+      "bytes": 48862,
+      "sha256": "b93a75d3d31ebdd3752c9a3fe46176700818355bb6264a05f8dd302a40c34c36",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-idle-hit-react-left.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      0.34962,
+      2.31956,
+      0.44266
+    ],
+    "height": 6.50304,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Hit reaction · Left (wild-white-horse-idle-hit-react-left) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-idle-hit-react-left",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

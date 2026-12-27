@@ -1,0 +1,97 @@
+{
+  "id": "studio-pray",
+  "label": {
+    "en": "Pray",
+    "fr": "Prier",
+    "es": "Rezar",
+    "de": "Beten",
+    "it": "Pregare",
+    "pt": "Rezar",
+    "nl": "Bidden",
+    "pl": "Modlitwa",
+    "ru": "Молиться",
+    "tr": "Dua etme",
+    "ja": "祈る",
+    "ko": "기도하기",
+    "zh": "祈祷"
+  },
+  "category": "social",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Prier",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 5.2,
+  "channels": 32,
+  "moving": 14,
+  "joints": 52,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.4,
+  "keys": 2216,
+  "fingerprint": "585768d3cccaa7285895c54d8ce2df175fbc9243fff8257a1a8325d9b62ff19c",
+  "files": {
+    "motion": {
+      "path": "clips/studio-pray.glb",
+      "bytes": 52496,
+      "sha256": "3033a6ceae85848b54e46ce9b9da1770f2532828c7f3dd96376af8c9f191e19a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-pray.glb"
+    },
+    "model": {
+      "path": "models/studio-pray.glb",
+      "bytes": 1269244,
+      "sha256": "b28862a60d8bf35f57e4f729614351e8517f554ee0e211e6fdc1761b255ced10",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-pray.glb"
+    },
+    "poster": {
+      "path": "posters/studio-pray.webp",
+      "bytes": 9642,
+      "sha256": "002f04a06b4c31e03db79f2555fa3e88e604d32ada46690cdebf38d2134b36a9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-pray.webp"
+    },
+    "preview": {
+      "path": "previews/studio-pray.mp4",
+      "bytes": 72920,
+      "sha256": "f2b6c5a6efed4241fd7586f59fb308f14e2dd1b76b95516b1ac2ae655d36dcb2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 125,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-pray.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01606,
+      0.9092,
+      0.16495
+    ],
+    "height": 2.14683,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pray (studio-pray) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-pray",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

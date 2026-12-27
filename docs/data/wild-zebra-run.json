@@ -1,0 +1,97 @@
+{
+  "id": "wild-zebra-run",
+  "label": {
+    "en": "Zebra · Run",
+    "fr": "Zèbre · Courir",
+    "es": "Cebra · Correr",
+    "de": "Zebra · Laufen",
+    "it": "Zebra · Correre",
+    "pt": "Zebra · Correr",
+    "nl": "Zebra · Rennen",
+    "pl": "Zebra · Bieg",
+    "ru": "Зебра · Бег",
+    "tr": "Zebra · Koşma",
+    "ja": "シマウマ · 走る",
+    "ko": "얼룩말 · 달리기",
+    "zh": "斑马 · 跑步"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Run",
+  "license": "CC0-1.0",
+  "rig": "wild-zebra",
+  "rigHash": "143b87a66b9a411f",
+  "species": "zebra",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.833333,
+  "channels": 34,
+  "moving": 33,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 67.7,
+  "keys": 694,
+  "fingerprint": "d0a2bf1dfe42caad7b9a00c5eb605a86fe24d953abfeaffe009df43af72cfa46",
+  "files": {
+    "motion": {
+      "path": "clips/wild-zebra-run.glb",
+      "bytes": 26828,
+      "sha256": "77335f2e3d0faed92fc66ad3d2ed1a3d8a146ca093f4bd8ce312a0421c44e3bc",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-zebra-run.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-zebra-run.glb",
+      "bytes": 217228,
+      "sha256": "eff519ff3dd43dd0fa1108fa4047debb9cf842b2d1c45d69e802cf95e268ebb7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-zebra-run.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-zebra-run.webp",
+      "bytes": 17582,
+      "sha256": "f9f93c655528d5187cef82cab3cb24f130357824b8a367eeb9fa59801defd0fe",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-zebra-run.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-zebra-run.mp4",
+      "bytes": 142561,
+      "sha256": "93b510be71ca86b4c976f77fef93db198772358ba5ab6a2312d0a2c7524b068a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-zebra-run.mp4"
+    }
+  },
+  "previewRig": "wild-zebra",
+  "display": {
+    "center": [
+      -0.03017,
+      2.58028,
+      -0.06841
+    ],
+    "height": 10.89374,
+    "floor": -0.20469,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Zebra · Run (wild-zebra-run) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-zebra-run",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

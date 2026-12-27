@@ -1,0 +1,97 @@
+{
+  "id": "kay-hammering",
+  "label": {
+    "en": "Hammer strike · Repeated",
+    "fr": "Coup de marteau · Répété",
+    "es": "Martillazo · Repetido",
+    "de": "Hammerschlag · Wiederholt",
+    "it": "Martellata · Ripetuto",
+    "pt": "Martelada · Repetido",
+    "nl": "Hamerslag · Herhaald",
+    "pl": "Uderzenie młotkiem · Powtarzane",
+    "ru": "Удар молотком · Повтор",
+    "tr": "Çekiç vuruşu · Tekrarlı",
+    "ja": "ハンマー打ち · 反復",
+    "ko": "망치질 · 반복",
+    "zh": "锤击 · 重复"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Hammering",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.666667,
+  "channels": 20,
+  "moving": 9,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.7,
+  "keys": 596,
+  "fingerprint": "19f351ad13d9f63fcee45043548b0ee78c758e1a11e97ef54c6ab9fa021c5074",
+  "files": {
+    "motion": {
+      "path": "clips/kay-hammering.glb",
+      "bytes": 19528,
+      "sha256": "8ec2cd4847e69e7966551013670ef0b29459bd7acc45e55e08b584e2cdbfec10",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-hammering.glb"
+    },
+    "model": {
+      "path": "models/kay-hammering.glb",
+      "bytes": 1253224,
+      "sha256": "0cee588d71dece1ae350dfb79eaa1e0ad4c6b988984f6c282aed8e87a9968e49",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-hammering.glb"
+    },
+    "poster": {
+      "path": "posters/kay-hammering.webp",
+      "bytes": 10806,
+      "sha256": "dfe8b9601d602dae04e35d779f31125adb174db28983a80c0cac36b8e9e44419",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-hammering.webp"
+    },
+    "preview": {
+      "path": "previews/kay-hammering.mp4",
+      "bytes": 141353,
+      "sha256": "b49ef09458ad413bf878f67c5fa214b027b709bc1026a08f06cc0a93c5a3380f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 64,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-hammering.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.13158,
+      0.90352,
+      0.01359
+    ],
+    "height": 2.12197,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Hammer strike · Repeated (kay-hammering) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-hammering",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

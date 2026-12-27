@@ -1,0 +1,97 @@
+{
+  "id": "ual-pistol-shoot",
+  "label": {
+    "en": "Pistol · Shoot",
+    "fr": "Pistolet · Tirer",
+    "es": "Pistola · Disparar",
+    "de": "Pistole · Schießen",
+    "it": "Pistola · Sparare",
+    "pt": "Pistola · Atirar",
+    "nl": "Pistool · Schieten",
+    "pl": "Pistolet · Strzał",
+    "ru": "Пистолет · Выстрел",
+    "tr": "Tabanca · Ateş etme",
+    "ja": "拳銃 · 射撃",
+    "ko": "권총 · 사격",
+    "zh": "手枪 · 射击"
+  },
+  "category": "combat",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Pistol_Shoot",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.633333,
+  "channels": 46,
+  "moving": 8,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 24.3,
+  "keys": 540,
+  "fingerprint": "53b1c09f383b2e4f27ce07b3fdc07038de6b5b0029b67f499ec23376b83389c4",
+  "files": {
+    "motion": {
+      "path": "clips/ual-pistol-shoot.glb",
+      "bytes": 33736,
+      "sha256": "fbe4f9e5d96b90113863706c90dbe6137e9c2ae92579c7919c5df39abacfc1b2",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-pistol-shoot.glb"
+    },
+    "model": {
+      "path": "models/ual-pistol-shoot.glb",
+      "bytes": 1250040,
+      "sha256": "68d1ddeb691ba5041bcf50455b0aa5cec700d3ebbffcfd40e475b057f136cb3c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-pistol-shoot.glb"
+    },
+    "poster": {
+      "path": "posters/ual-pistol-shoot.webp",
+      "bytes": 9052,
+      "sha256": "129bcde35db17410d72741fd9a284735fc0ae219c112d3684386cf241d3d0731",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-pistol-shoot.webp"
+    },
+    "preview": {
+      "path": "previews/ual-pistol-shoot.mp4",
+      "bytes": 23729,
+      "sha256": "64d1954e440019f8e8ee8dc04662e1fd0a52c9d0d54a32343fc094d8340dc03f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 15,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-pistol-shoot.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.10109,
+      0.85976,
+      0.07467
+    ],
+    "height": 2.11887,
+    "floor": -0.00285,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pistol · Shoot (ual-pistol-shoot) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-pistol-shoot",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

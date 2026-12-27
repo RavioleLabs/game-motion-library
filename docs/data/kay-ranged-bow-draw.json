@@ -1,0 +1,97 @@
+{
+  "id": "kay-ranged-bow-draw",
+  "label": {
+    "en": "Draw a bow",
+    "fr": "Bander un arc",
+    "es": "Tensar el arco",
+    "de": "Bogen spannen",
+    "it": "Tendere l’arco",
+    "pt": "Esticar o arco",
+    "nl": "Boog spannen",
+    "pl": "Napinanie łuku",
+    "ru": "Натянуть лук",
+    "tr": "Yay germe",
+    "ja": "弓を引く",
+    "ko": "활 당기기",
+    "zh": "拉弓"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Ranged_Bow_Draw",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.333333,
+  "channels": 29,
+  "moving": 24,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 22,
+    "rotationDegrees": 89.999999,
+    "translation": 0.122968,
+    "scale": 0.000001
+  },
+  "maxRotationStepDegrees": 26.1,
+  "keys": 766,
+  "fingerprint": "bf364d2ac01c543aa464d1f0d6cd6ad548eea89565a6637083c5b9932a69ab3a",
+  "files": {
+    "motion": {
+      "path": "clips/kay-ranged-bow-draw.glb",
+      "bytes": 23676,
+      "sha256": "e6a702612875c0c61479f6a77f1eed9c0ecd78d831315572cec7b38aa79e9012",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-ranged-bow-draw.glb"
+    },
+    "model": {
+      "path": "models/kay-ranged-bow-draw.glb",
+      "bytes": 1253564,
+      "sha256": "4c0a95447ed18437d1e372fec27166c78113c1b9233f762a150296513de0ab5b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-ranged-bow-draw.glb"
+    },
+    "poster": {
+      "path": "posters/kay-ranged-bow-draw.webp",
+      "bytes": 8496,
+      "sha256": "5a934bdc896173b3266b807384251c30722044a0ca02337bb34c0ce97aa4f294",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-ranged-bow-draw.webp"
+    },
+    "preview": {
+      "path": "previews/kay-ranged-bow-draw.mp4",
+      "bytes": 91635,
+      "sha256": "fbb9e9910bd1cddcccb8d8cdcb00865300a880c0e6bb46ba9d9e0a149f049343",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-ranged-bow-draw.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00076,
+      0.88349,
+      -0.03341
+    ],
+    "height": 2.1341,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Draw a bow (kay-ranged-bow-draw) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-ranged-bow-draw",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

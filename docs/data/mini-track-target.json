@@ -1,0 +1,97 @@
+{
+  "id": "mini-track-target",
+  "label": {
+    "en": "Track a target",
+    "fr": "Suivre du regard",
+    "es": "Seguir con la mirada",
+    "de": "Ziel verfolgen",
+    "it": "Seguire con lo sguardo",
+    "pt": "Seguir com o olhar",
+    "nl": "Doel volgen",
+    "pl": "Śledzenie celu",
+    "ru": "Следить за целью",
+    "tr": "Hedef takibi",
+    "ja": "視線追従",
+    "ko": "시선 추적",
+    "zh": "目光跟随"
+  },
+  "category": "social",
+  "collection": "mini",
+  "author": "RavioleLabs",
+  "sourceTitle": "Mini",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "track-target",
+  "license": "CC-BY-4.0",
+  "rig": "mini-16",
+  "rigHash": "48f12d9ae23eadad",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.4,
+  "channels": 16,
+  "moving": 14,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 1,
+    "rotationDegrees": 8.576931,
+    "translation": 0.000201,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.7,
+  "keys": 2298,
+  "fingerprint": "73c57b13642f0e892e2f915dc8ceacf240a4b1a5cd8a41d2e658802123f9a76c",
+  "files": {
+    "motion": {
+      "path": "clips/mini-track-target.glb",
+      "bytes": 41704,
+      "sha256": "7b532087a9270f03d69ae4256547d4eefafb8708857c84335a8d82027ad55b13",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/mini-track-target.glb"
+    },
+    "model": {
+      "path": "models/mini-track-target.glb",
+      "bytes": 1269176,
+      "sha256": "8ab50cf07abf1413b27b549d6f80e4762fc21ad5d3ee1ee5b5b6395eabd67f17",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/mini-track-target.glb"
+    },
+    "poster": {
+      "path": "posters/mini-track-target.webp",
+      "bytes": 9974,
+      "sha256": "7d2c6bd7d8968ea8601123b9f99d5748684d6afafb5d2bc146d810067ca7a1c0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/mini-track-target.webp"
+    },
+    "preview": {
+      "path": "previews/mini-track-target.mp4",
+      "bytes": 141270,
+      "sha256": "4b94a1c19e044e14e6247a0269df9b336b81d5d8a8c6df9339892490157eeb00",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 82,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/mini-track-target.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00588,
+      0.87141,
+      0.0062
+    ],
+    "height": 2.13584,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Track a target (mini-track-target) · RavioleLabs, Mini, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=mini-track-target",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

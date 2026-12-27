@@ -1,0 +1,97 @@
+{
+  "id": "ual-zombie-idle-loop",
+  "label": {
+    "en": "Zombie · Idle",
+    "fr": "Zombie · Repos",
+    "es": "Zombi · Reposo",
+    "de": "Zombie · Ruhe",
+    "it": "Zombi · Riposo",
+    "pt": "Zumbi · Repouso",
+    "nl": "Zombie · Rust",
+    "pl": "Zombie · Spoczynek",
+    "ru": "Зомби · Покой",
+    "tr": "Zombi · Bekleme",
+    "ja": "ゾンビ · 待機",
+    "ko": "좀비 · 대기",
+    "zh": "僵尸 · 待机"
+  },
+  "category": "daily",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Zombie_Idle_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.333333,
+  "channels": 50,
+  "moving": 49,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 2,
+    "rotationDegrees": 1.268517,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 10.5,
+  "keys": 2010,
+  "fingerprint": "b9b42e83d4ebe847bd1ff3d24e097fa125a69c12e19b295bcc2b6ec6b07d689e",
+  "files": {
+    "motion": {
+      "path": "clips/ual-zombie-idle-loop.glb",
+      "bytes": 58132,
+      "sha256": "c710b6af3987164f6f2f1b803002b802048c2bb3e9f648b4530565508ec4b5f5",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-zombie-idle-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-zombie-idle-loop.glb",
+      "bytes": 1274404,
+      "sha256": "dfce914e00ea664bebfa2c6b703798aafaa940ed0e0fce5fb27ac4159ebb6463",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-zombie-idle-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-zombie-idle-loop.webp",
+      "bytes": 11042,
+      "sha256": "a428d534cc3834538cdbc0ae2696d3160f0b437a7e46ec220f2ac3a6d8260c88",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-zombie-idle-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-zombie-idle-loop.mp4",
+      "bytes": 85532,
+      "sha256": "f8ee29925f3d504e9838aedd0a627a40a4a2049dbaf91ff6f17bdd76bf0ee070",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-zombie-idle-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0316,
+      0.69515,
+      0.01117
+    ],
+    "height": 1.7959,
+    "floor": -0.03179,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Zombie · Idle (ual-zombie-idle-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-zombie-idle-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

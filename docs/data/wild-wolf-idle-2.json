@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-idle-2",
+  "label": {
+    "en": "Wolf · Idle · 2",
+    "fr": "Loup · Repos · 2",
+    "es": "Lobo · Reposo · 2",
+    "de": "Wolf · Ruhe · 2",
+    "it": "Lupo · Riposo · 2",
+    "pt": "Lobo · Repouso · 2",
+    "nl": "Wolf · Rust · 2",
+    "pl": "Wilk · Spoczynek · 2",
+    "ru": "Волк · Покой · 2",
+    "tr": "Kurt · Bekleme · 2",
+    "ja": "オオカミ · 待機 · 2",
+    "ko": "늑대 · 대기 · 2",
+    "zh": "狼 · 待机 · 2"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 28,
+  "moving": 27,
+  "joints": 51,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.1,
+  "keys": 2188,
+  "fingerprint": "9443b5dd1d07a7a8c9ef8f0cf1c5db49e5e16442645c64b6983b12907ba01743",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-idle-2.glb",
+      "bytes": 56732,
+      "sha256": "a937e97e9e3e02955e85feed2341e786021e14ddcf4d82a97881b7cff0bc185a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-idle-2.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-idle-2.glb",
+      "bytes": 268164,
+      "sha256": "06f7c1d35fe7fc0d4c415b2c50cec71c2925da5e91ef58e3fd0cdd5903329681",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-idle-2.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-idle-2.webp",
+      "bytes": 9114,
+      "sha256": "9fa2f8a40745c702748355b6ca79c575afbc796d677452e5f83e3671d6c69f92",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-idle-2.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-idle-2.mp4",
+      "bytes": 95304,
+      "sha256": "39d23d439b0810ba38b7f997c2cfb2d873cb7d42139660b183254a1d46b6bdc0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-idle-2.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.13874,
+      1.1955,
+      0.05472
+    ],
+    "height": 5.36728,
+    "floor": -0.0102,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Idle · 2 (wild-wolf-idle-2) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-idle-2",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

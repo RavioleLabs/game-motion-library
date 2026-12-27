@@ -1,0 +1,97 @@
+{
+  "id": "stage-net-hunt",
+  "label": {
+    "en": "Chase with net",
+    "fr": "Chasser au filet",
+    "es": "Cazar con red",
+    "de": "Mit Netz jagen",
+    "it": "Caccia con rete",
+    "pt": "Caçar com rede",
+    "nl": "Jagen met net",
+    "pl": "Polowanie z siatką",
+    "ru": "Ловить сачком",
+    "tr": "Ağla avlanma",
+    "ja": "網で捕まえる",
+    "ko": "뜰채로 잡기",
+    "zh": "持网追捕"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Battue au filet",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.45,
+  "channels": 13,
+  "moving": 10,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 8.5,
+  "keys": 453,
+  "fingerprint": "ea1a1e938882c3cc2c88fd7bec43c9a78ac753d722037a8a736860b5a0dc0080",
+  "files": {
+    "motion": {
+      "path": "clips/stage-net-hunt.glb",
+      "bytes": 11284,
+      "sha256": "7e9dc99fa432946b7821ff1beb033805258a110c838973e78798e902ccc46e33",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-net-hunt.glb"
+    },
+    "model": {
+      "path": "models/stage-net-hunt.glb",
+      "bytes": 1248900,
+      "sha256": "3a5105913e4cf6536d581b4a0507e6a33dbf0c387f6425b082033a7b2e91a8fb",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-net-hunt.glb"
+    },
+    "poster": {
+      "path": "posters/stage-net-hunt.webp",
+      "bytes": 9038,
+      "sha256": "63b3b453b9cf6d2b890e210b5f8bdeecdcf422dcf5c514ae420c777226366067",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-net-hunt.webp"
+    },
+    "preview": {
+      "path": "previews/stage-net-hunt.mp4",
+      "bytes": 124820,
+      "sha256": "18ff97e1775771201f9712f80355d18158fa21def9c0fb54e2b749fa28d33dc9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 35,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-net-hunt.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.0162,
+      0.87617,
+      -0.03736
+    ],
+    "height": 2.21383,
+    "floor": -0.01253,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Chase with net (stage-net-hunt) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-net-hunt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

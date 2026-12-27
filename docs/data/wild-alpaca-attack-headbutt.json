@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-attack-headbutt",
+  "label": {
+    "en": "Alpaca · Headbutt",
+    "fr": "Alpaga · Coup de tête",
+    "es": "Alpaca · Cabezazo",
+    "de": "Alpaka · Kopfstoß",
+    "it": "Alpaca · Testata",
+    "pt": "Alpaca · Cabeçada",
+    "nl": "Alpaca · Kopstoot",
+    "pl": "Alpaka · Uderzenie głową",
+    "ru": "Альпака · Удар головой",
+    "tr": "Alpaka · Kafa vuruşu",
+    "ja": "アルパカ · 頭突き",
+    "ko": "알파카 · 박치기",
+    "zh": "羊驼 · 头撞"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Headbutt",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 22,
+  "moving": 22,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 37.2,
+  "keys": 550,
+  "fingerprint": "ae64a4749aacab9db635b66bd54234d4943e9794072e2e768d0b7015b0b0cacf",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-attack-headbutt.glb",
+      "bytes": 27244,
+      "sha256": "1895efcc5de86c3f63c88093ad5842ee34751435829217c5f82d7fded4a85bd4",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-attack-headbutt.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-attack-headbutt.glb",
+      "bytes": 249872,
+      "sha256": "1e772be08ae663c3fb6b9d8a9b9ee9b6fdbc32398d65f84152c052cb851cb149",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-attack-headbutt.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-attack-headbutt.webp",
+      "bytes": 11102,
+      "sha256": "7aac52fbf757778ad1a2efed25353763efce0dfd83f78eaeca26e5dbd6ddc40a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-attack-headbutt.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-attack-headbutt.mp4",
+      "bytes": 83105,
+      "sha256": "c2bd8d7b1c8374c8862c9c2c01ed2905a5e47031d2ce95d913aac4ccc295a2e2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-attack-headbutt.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      -0.09163,
+      2.59531,
+      0.85012
+    ],
+    "height": 6.24414,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Headbutt (wild-alpaca-attack-headbutt) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-attack-headbutt",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

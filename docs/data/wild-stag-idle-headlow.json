@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-idle-headlow",
+  "label": {
+    "en": "Stag · Idle · Head lowered",
+    "fr": "Cerf · Repos · Tête baissée",
+    "es": "Ciervo · Reposo · Cabeza baja",
+    "de": "Hirsch · Ruhe · Kopf gesenkt",
+    "it": "Cervo · Riposo · Testa bassa",
+    "pt": "Veado · Repouso · Cabeça baixa",
+    "nl": "Hert · Rust · Kop omlaag",
+    "pl": "Jeleń · Spoczynek · Głowa w dół",
+    "ru": "Олень · Покой · Голова опущена",
+    "tr": "Geyik · Bekleme · Baş aşağı",
+    "ja": "雄鹿 · 待機 · 頭を下げる",
+    "ko": "수사슴 · 대기 · 머리 숙임",
+    "zh": "雄鹿 · 待机 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_Headlow",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 23,
+  "moving": 22,
+  "joints": 38,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.9,
+  "keys": 1783,
+  "fingerprint": "62d9d37b561498fd3d6ba889f4c04e23fdfb9ab45a8416d4f22767254994ba72",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-idle-headlow.glb",
+      "bytes": 44848,
+      "sha256": "16614c5be834578d9c12ae83149529a91dde050ca675705ef5d4bfb6369bf992",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-idle-headlow.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-idle-headlow.glb",
+      "bytes": 355176,
+      "sha256": "63c3023f1044ef91af3b16dc83eedef9200b9e088b3f20414d55cc8e20bf65a2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-idle-headlow.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-idle-headlow.webp",
+      "bytes": 15370,
+      "sha256": "abeeeedd199990521a3e6ed9d80996fcf6f82b308bc46fd2149245bef44bcce0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-idle-headlow.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-idle-headlow.mp4",
+      "bytes": 210709,
+      "sha256": "b033aed9bf63c3e8f89071fb14dfba7bc29cd930197997f7fc62335b0f5028f7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-idle-headlow.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.04247,
+      2.70103,
+      0.70148
+    ],
+    "height": 6.49971,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Idle · Head lowered (wild-stag-idle-headlow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-idle-headlow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

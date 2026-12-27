@@ -1,0 +1,97 @@
+{
+  "id": "ual-farm-harvest",
+  "label": {
+    "en": "Harvest",
+    "fr": "Récolter",
+    "es": "Cosechar",
+    "de": "Ernten",
+    "it": "Raccogliere il raccolto",
+    "pt": "Colher",
+    "nl": "Oogsten",
+    "pl": "Zbiory",
+    "ru": "Сбор урожая",
+    "tr": "Hasat",
+    "ja": "収穫",
+    "ko": "수확",
+    "zh": "收获"
+  },
+  "category": "work",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Farm_Harvest",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.5,
+  "channels": 50,
+  "moving": 33,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 29.8,
+  "keys": 2525,
+  "fingerprint": "4e76eeb4e42fe75ec2ac41e001441ba74a3400efc15a2b5af193b2c744dce8f2",
+  "files": {
+    "motion": {
+      "path": "clips/ual-farm-harvest.glb",
+      "bytes": 66360,
+      "sha256": "8b56a919db6027bb074ae653f2e5b1063f8440683850012ae0154df272e7a142",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-farm-harvest.glb"
+    },
+    "model": {
+      "path": "models/ual-farm-harvest.glb",
+      "bytes": 1282620,
+      "sha256": "0e4e3cb1075903c79a2cee3688daee63301f03c900446dd9206b40453b51cb8d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-farm-harvest.glb"
+    },
+    "poster": {
+      "path": "posters/ual-farm-harvest.webp",
+      "bytes": 7442,
+      "sha256": "8e76da7b3c74a9162ecdf3000203fc2406d88c2d15cc283b77513c21bcd8acff",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-farm-harvest.webp"
+    },
+    "preview": {
+      "path": "previews/ual-farm-harvest.mp4",
+      "bytes": 161329,
+      "sha256": "2282d164a77fb8d703d4c3744767d396d14a0f1fbb2419e7a662876f92cb2c68",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-farm-harvest.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04791,
+      0.85489,
+      0.04516
+    ],
+    "height": 2.16242,
+    "floor": -0.03263,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Harvest (ual-farm-harvest) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-farm-harvest",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

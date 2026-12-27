@@ -1,0 +1,97 @@
+{
+  "id": "stage-greet",
+  "label": {
+    "en": "Wave",
+    "fr": "Faire signe",
+    "es": "Saludar",
+    "de": "Winken",
+    "it": "Salutare",
+    "pt": "Acenar",
+    "nl": "Zwaaien",
+    "pl": "Machanie",
+    "ru": "Махать рукой",
+    "tr": "El sallama",
+    "ja": "手を振る",
+    "ko": "손 흔들기",
+    "zh": "挥手"
+  },
+  "category": "social",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Saluer",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 4.8,
+  "channels": 10,
+  "moving": 6,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 38.1,
+  "keys": 874,
+  "fingerprint": "3274a9158e4dddf47812dcea36c4dd21c005e4d24fff657787305ff23bd0d998",
+  "files": {
+    "motion": {
+      "path": "clips/stage-greet.glb",
+      "bytes": 17568,
+      "sha256": "1d6a9c838ced9ddde2d67d12d4a61f0fdac5c9366c493c7da052af28f7c2c021",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-greet.glb"
+    },
+    "model": {
+      "path": "models/stage-greet.glb",
+      "bytes": 1258996,
+      "sha256": "0941e605cb70fa134317f8ab9fb3683bf762a4bfc18238595ace2d2a801a6303",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-greet.glb"
+    },
+    "poster": {
+      "path": "posters/stage-greet.webp",
+      "bytes": 10374,
+      "sha256": "6aa932843866296390d4d9f617516f25a5be243d1b5fc4e1b840299b67942f29",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-greet.webp"
+    },
+    "preview": {
+      "path": "previews/stage-greet.mp4",
+      "bytes": 110729,
+      "sha256": "cf676c0e04d15fc269408970ed6e7ba6c926e4f03d9f8b221a9167969be56c50",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 115,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-greet.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.09675,
+      0.90848,
+      0.09884
+    ],
+    "height": 2.16016,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Wave (stage-greet) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-greet",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

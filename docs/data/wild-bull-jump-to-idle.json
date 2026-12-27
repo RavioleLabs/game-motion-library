@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-jump-to-idle",
+  "label": {
+    "en": "Bull · Jump → Idle",
+    "fr": "Taureau · Sauter → Repos",
+    "es": "Toro · Saltar → Reposo",
+    "de": "Stier · Springen → Ruhe",
+    "it": "Toro · Saltare → Riposo",
+    "pt": "Touro · Pular → Repouso",
+    "nl": "Stier · Springen → Rust",
+    "pl": "Byk · Skok → Spoczynek",
+    "ru": "Бык · Прыжок → Покой",
+    "tr": "Boğa · Zıplama → Bekleme",
+    "ja": "雄牛 · ジャンプ → 待機",
+    "ko": "황소 · 점프 → 대기",
+    "zh": "公牛 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_toIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.708333,
+  "channels": 39,
+  "moving": 39,
+  "joints": 42,
+  "endpoints": {
+    "match": false,
+    "failing": 31,
+    "rotationDegrees": 97.457574,
+    "translation": 0.012955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.7,
+  "keys": 1638,
+  "fingerprint": "5267199b61f8af59f9f0e634e0a758ef3935f2d6b6c90fd90efc0f9fefb0fec8",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-jump-to-idle.glb",
+      "bytes": 46008,
+      "sha256": "48c7a4d45dabe0f3c9b64bcc0cc892b0b6113f212024abd742e6a9b516a8c650",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-jump-to-idle.glb",
+      "bytes": 306564,
+      "sha256": "f09e0746bad7c3e2be2796519665655743d330a4d4ad8184eafa606ded7d8e58",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-jump-to-idle.webp",
+      "bytes": 9780,
+      "sha256": "2d7252884a45e0d6b0069d9be49e60a5ff9959557c9e484f56f210c09afe0e19",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-jump-to-idle.mp4",
+      "bytes": 167082,
+      "sha256": "0fec8724663c3aec6fe1013e6ee57f52d54c20bd7b0dfb3711a2979eddad20c0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 41,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.27076,
+      3.29677,
+      0.42309
+    ],
+    "height": 10.9216,
+    "floor": -0.1577,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Jump → Idle (wild-bull-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

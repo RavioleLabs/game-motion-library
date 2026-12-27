@@ -1,0 +1,97 @@
+{
+  "id": "ual-hit-head",
+  "label": {
+    "en": "Hit reaction · Head",
+    "fr": "Réaction à un choc · Tête",
+    "es": "Reacción al golpe · Cabeza",
+    "de": "Trefferreaktion · Kopf",
+    "it": "Reazione al colpo · Testa",
+    "pt": "Reação ao golpe · Cabeça",
+    "nl": "Trefferreactie · Hoofd",
+    "pl": "Reakcja na cios · Głowa",
+    "ru": "Реакция на удар · Голова",
+    "tr": "Darbe tepkisi · Baş",
+    "ja": "被弾 · 頭",
+    "ko": "피격 · 머리",
+    "zh": "受击 · 头部"
+  },
+  "category": "reactions",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Hit_Head",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.433333,
+  "channels": 50,
+  "moving": 45,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 4,
+    "rotationDegrees": 13.702151,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 11.3,
+  "keys": 635,
+  "fingerprint": "fa6dab6daf8cab5353039cb866600cd725c3f607c27125d2689d3536eccb1562",
+  "files": {
+    "motion": {
+      "path": "clips/ual-hit-head.glb",
+      "bytes": 36076,
+      "sha256": "0301232db9aa459efc3581ff4c9af708b054ae5e80f672303283305b7bd58a4e",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-hit-head.glb"
+    },
+    "model": {
+      "path": "models/ual-hit-head.glb",
+      "bytes": 1252380,
+      "sha256": "e9b5314d4696425cb6c878eb835b8e4a05da4bac4df611278fd67ab7d570c043",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-hit-head.glb"
+    },
+    "poster": {
+      "path": "posters/ual-hit-head.webp",
+      "bytes": 9338,
+      "sha256": "d91e686d4ecbd07c78c97db551d4bf33ab5e82dd37f46ea374a4261aacfa75cc",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-hit-head.webp"
+    },
+    "preview": {
+      "path": "previews/ual-hit-head.mp4",
+      "bytes": 26475,
+      "sha256": "7bc177658539bf617a824fffba9e0a48c6e06eec0c6a43050e1058cf16fb83c8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 10,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-hit-head.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01634,
+      0.86418,
+      -0.06931
+    ],
+    "height": 2.1395,
+    "floor": -0.00286,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Hit reaction · Head (ual-hit-head) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-hit-head",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

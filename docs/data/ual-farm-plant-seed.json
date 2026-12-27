@@ -1,0 +1,97 @@
+{
+  "id": "ual-farm-plant-seed",
+  "label": {
+    "en": "Plant a seed",
+    "fr": "Semer",
+    "es": "Sembrar",
+    "de": "Säen",
+    "it": "Seminare",
+    "pt": "Semear",
+    "nl": "Zaaien",
+    "pl": "Sianie",
+    "ru": "Посев",
+    "tr": "Tohum ekme",
+    "ja": "種まき",
+    "ko": "파종",
+    "zh": "播种"
+  },
+  "category": "work",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Farm_PlantSeed",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.766667,
+  "channels": 49,
+  "moving": 29,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000036,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 22.1,
+  "keys": 2539,
+  "fingerprint": "f37d0c7d33deea64ce40c10d9d67a8b1d640fd35dc31c59a9ea88a48e7a3fb79",
+  "files": {
+    "motion": {
+      "path": "clips/ual-farm-plant-seed.glb",
+      "bytes": 66380,
+      "sha256": "97bbfb0ef5a730647644cbff4ab62b43bc9d1148632c09227aba5487807e80c9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-farm-plant-seed.glb"
+    },
+    "model": {
+      "path": "models/ual-farm-plant-seed.glb",
+      "bytes": 1282640,
+      "sha256": "215eb7a324725293f1ebbef5eed656b25d8f1755a84e8f301bda4f7b664a2e45",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-farm-plant-seed.glb"
+    },
+    "poster": {
+      "path": "posters/ual-farm-plant-seed.webp",
+      "bytes": 7402,
+      "sha256": "9d4a71f29a6338e4e49882e481ab19c0b7d04b82788a686b95b16a22e810aadf",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-farm-plant-seed.webp"
+    },
+    "preview": {
+      "path": "previews/ual-farm-plant-seed.mp4",
+      "bytes": 165304,
+      "sha256": "98f25cb434376ff47dcbab26d1a1efbd2f5ea454117f6fad9a4eaf232f17f476",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 66,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-farm-plant-seed.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.04919,
+      0.84022,
+      -0.034
+    ],
+    "height": 2.1608,
+    "floor": -0.09208,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Plant a seed (ual-farm-plant-seed) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-farm-plant-seed",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

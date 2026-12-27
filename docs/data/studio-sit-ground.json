@@ -1,0 +1,97 @@
+{
+  "id": "studio-sit-ground",
+  "label": {
+    "en": "Sit on the ground",
+    "fr": "Assis au sol",
+    "es": "Sentarse en el suelo",
+    "de": "Am Boden sitzen",
+    "it": "Sedersi a terra",
+    "pt": "Sentar no chão",
+    "nl": "Op de grond zitten",
+    "pl": "Siedzenie na ziemi",
+    "ru": "Сидеть на земле",
+    "tr": "Yerde oturma",
+    "ja": "地面に座る",
+    "ko": "바닥에 앉기",
+    "zh": "坐在地上"
+  },
+  "category": "daily",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Assis par terre",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 5.6,
+  "channels": 43,
+  "moving": 14,
+  "joints": 52,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.5,
+  "keys": 2395,
+  "fingerprint": "70c3227d3e28c2260f911bb758aba671a69afea331f2562404fb10b032d62803",
+  "files": {
+    "motion": {
+      "path": "clips/studio-sit-ground.glb",
+      "bytes": 57640,
+      "sha256": "e551edb3d408b7ab338a214f983cf4335bce0d096caffa125cdcf4e1d77bfb2c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-sit-ground.glb"
+    },
+    "model": {
+      "path": "models/studio-sit-ground.glb",
+      "bytes": 1271416,
+      "sha256": "11b16f88661d931af7159f3a8137e2bf6f546089d9aeb2f05a7ff47d6de23d0c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-sit-ground.glb"
+    },
+    "poster": {
+      "path": "posters/studio-sit-ground.webp",
+      "bytes": 11580,
+      "sha256": "6036642b69813d8f2909b125ea1eef8eca138f4b5d5b25de314a281aa676aad0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-sit-ground.webp"
+    },
+    "preview": {
+      "path": "previews/studio-sit-ground.mp4",
+      "bytes": 113343,
+      "sha256": "3e31b6b994704daa286a5f1ca9a5620a7318c0c04c4cf926c8194a6cf9334832",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 134,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-sit-ground.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01047,
+      0.765,
+      0.39735
+    ],
+    "height": 1.43174,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sit on the ground (studio-sit-ground) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-sit-ground",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

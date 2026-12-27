@@ -1,0 +1,108 @@
+{
+  "id": "kay-cheering",
+  "label": {
+    "en": "Cheer",
+    "fr": "Acclamer",
+    "es": "Animar",
+    "de": "Jubeln",
+    "it": "Esultare",
+    "pt": "Comemorar",
+    "nl": "Juichen",
+    "pl": "Wiwaty",
+    "ru": "Ликовать",
+    "tr": "Tezahürat",
+    "ja": "歓声",
+    "ko": "환호",
+    "zh": "欢呼"
+  },
+  "category": "social",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Cheering",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 1.666667,
+  "channels": 25,
+  "moving": 21,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 37.7,
+  "keys": 865,
+  "fingerprint": "0dfa4cc7b1432b8641587bbece4a26415c25d918c0c6b2d672a0798b9c64fa9f",
+  "files": {
+    "motion": {
+      "path": "clips/kay-cheering.glb",
+      "bytes": 24332,
+      "sha256": "cb729b374fbadc41fc0d47dfb521181003ad6f6723debf5b31766c635e7425b9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-cheering.glb"
+    },
+    "model": {
+      "path": "models/kay-cheering.glb",
+      "bytes": 1256592,
+      "sha256": "ed039945b9bf18f954a9d6b28e4f3b5e4b09ae0c27eb1377f7018a02d5d840ee",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-cheering.glb"
+    },
+    "poster": {
+      "path": "posters/kay-cheering.webp",
+      "bytes": 10218,
+      "sha256": "97755ce6033d4197648006d907512141508212db7f67183a01a6c481102ce950",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-cheering.webp"
+    },
+    "preview": {
+      "path": "previews/kay-cheering.mp4",
+      "bytes": 121977,
+      "sha256": "4cda8262c11c1f9f07910ebbe13a84a46f8da8e404fb1f4463c66c879502dde8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 40,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-cheering.mp4"
+    },
+    "hd": {
+      "path": "samples/kay-cheering.mp4",
+      "bytes": 354223,
+      "sha256": "6646443ab6f3c4d02e001724f08a1de27b5194c07880920775f3fcf15c40db86",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 50,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/kay-cheering.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00693,
+      0.90208,
+      0.16171
+    ],
+    "height": 2.12576,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cheer (kay-cheering) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-cheering",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

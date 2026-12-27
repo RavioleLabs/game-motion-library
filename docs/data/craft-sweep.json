@@ -1,0 +1,97 @@
+{
+  "id": "craft-sweep",
+  "label": {
+    "en": "Sweep",
+    "fr": "Balayer",
+    "es": "Barrer",
+    "de": "Fegen",
+    "it": "Spazzare",
+    "pt": "Varrer",
+    "nl": "Vegen",
+    "pl": "Zamiatanie",
+    "ru": "Подметать",
+    "tr": "Süpürme",
+    "ja": "掃く",
+    "ko": "빗자루질",
+    "zh": "扫地"
+  },
+  "category": "work",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Balayer",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 3.5,
+  "channels": 12,
+  "moving": 12,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.30152,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 11.6,
+  "keys": 1272,
+  "fingerprint": "5d74596322fb253c2674bc9421667fd126fe9a02f19242f9153bab2f51269c8d",
+  "files": {
+    "motion": {
+      "path": "clips/craft-sweep.glb",
+      "bytes": 24236,
+      "sha256": "51c3353fe9c67067b6de1eed02c46bf9065602f1f360dee0ce7da87c09ad46e9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-sweep.glb"
+    },
+    "model": {
+      "path": "models/craft-sweep.glb",
+      "bytes": 1266132,
+      "sha256": "60359ca08523d7c5f8d375e8a2d06ee91a5da04e5c4e1797d9d72625fc7f993e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-sweep.glb"
+    },
+    "poster": {
+      "path": "posters/craft-sweep.webp",
+      "bytes": 10380,
+      "sha256": "5de291e70aec51e93cc6d97a53fe5de74dc428d134a523e76454a9be9529e86b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-sweep.webp"
+    },
+    "preview": {
+      "path": "previews/craft-sweep.mp4",
+      "bytes": 164429,
+      "sha256": "75b6c7082af2cd2d2fcb6d58ed7fbd03647da5a98d19e2aea40194e67ea40407",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 84,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-sweep.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.0266,
+      0.89262,
+      0.15133
+    ],
+    "height": 2.16209,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sweep (craft-sweep) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-sweep",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

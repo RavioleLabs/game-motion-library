@@ -1,0 +1,97 @@
+{
+  "id": "kay-ranged-magic-shoot",
+  "label": {
+    "en": "Magic · Shoot",
+    "fr": "Magie · Tirer",
+    "es": "Magia · Disparar",
+    "de": "Magie · Schießen",
+    "it": "Magia · Sparare",
+    "pt": "Magia · Atirar",
+    "nl": "Magie · Schieten",
+    "pl": "Magia · Strzał",
+    "ru": "Магия · Выстрел",
+    "tr": "Büyü · Ateş etme",
+    "ja": "魔法 · 射撃",
+    "ko": "마법 · 사격",
+    "zh": "魔法 · 射击"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Ranged_Magic_Shoot",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.916667,
+  "channels": 25,
+  "moving": 21,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.714323,
+    "translation": 0.000175,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 22.3,
+  "keys": 487,
+  "fingerprint": "ad15deb3c9b00c06b4aa411fc3f279c8a0b428722ba5cb7030194374e1abd15e",
+  "files": {
+    "motion": {
+      "path": "clips/kay-ranged-magic-shoot.glb",
+      "bytes": 18424,
+      "sha256": "ebba47bb9c9ceca7cb1297216185bba535ece6e055ccd989e20d070894f01096",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-ranged-magic-shoot.glb"
+    },
+    "model": {
+      "path": "models/kay-ranged-magic-shoot.glb",
+      "bytes": 1249924,
+      "sha256": "9e41f7ce37947c0b891b3f933b7fee99b93f7a020a174638f5710ac94ccaecae",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-ranged-magic-shoot.glb"
+    },
+    "poster": {
+      "path": "posters/kay-ranged-magic-shoot.webp",
+      "bytes": 10978,
+      "sha256": "2a6033d69618356b3028214ff35e0cd137f5b8e7e2bd7999c1b63c6672528385",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-ranged-magic-shoot.webp"
+    },
+    "preview": {
+      "path": "previews/kay-ranged-magic-shoot.mp4",
+      "bytes": 74820,
+      "sha256": "9b6278437912a76f5ed88e15c4f0b43efc96e091e7d96f9c5fcf4edc1cd5a096",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 22,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-ranged-magic-shoot.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.045,
+      0.88725,
+      0.00035
+    ],
+    "height": 2.13883,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Magic · Shoot (kay-ranged-magic-shoot) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-ranged-magic-shoot",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

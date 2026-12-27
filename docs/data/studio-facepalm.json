@@ -1,0 +1,97 @@
+{
+  "id": "studio-facepalm",
+  "label": {
+    "en": "Facepalm",
+    "fr": "Main sur le visage",
+    "es": "Mano en la cara",
+    "de": "Hand vors Gesicht",
+    "it": "Mano sul viso",
+    "pt": "Mão no rosto",
+    "nl": "Hand voor gezicht",
+    "pl": "Dłoń na twarzy",
+    "ru": "Рука на лице",
+    "tr": "Elini yüzüne kapatma",
+    "ja": "顔を手で覆う",
+    "ko": "얼굴 감싸기",
+    "zh": "捂脸"
+  },
+  "category": "social",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Facepalm",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 4.6,
+  "channels": 43,
+  "moving": 33,
+  "joints": 52,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 13.3,
+  "keys": 4597,
+  "fingerprint": "61ed43f510b22476afe14a2e5c13de28b2269a34d052d5174edd141054059f13",
+  "files": {
+    "motion": {
+      "path": "clips/studio-facepalm.glb",
+      "bytes": 92560,
+      "sha256": "02834540b42d7ac65cc512eddefe191c17ed6bf1d7de837f696d4bde47e34c6b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-facepalm.glb"
+    },
+    "model": {
+      "path": "models/studio-facepalm.glb",
+      "bytes": 1280944,
+      "sha256": "6acca9783486ef6646efcf36decddcc71798025d724cc2796396f841077a70db",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-facepalm.glb"
+    },
+    "poster": {
+      "path": "posters/studio-facepalm.webp",
+      "bytes": 8898,
+      "sha256": "09dd88d208a56d58468db1df0afd6d6b085293ae5e55d9b8691b4c5a81018d40",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-facepalm.webp"
+    },
+    "preview": {
+      "path": "previews/studio-facepalm.mp4",
+      "bytes": 150511,
+      "sha256": "799e773f119b990490010090d0fed0808537e7ee9cd5d3bc9f53a2ff97fd6b60",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 110,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-facepalm.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.06716,
+      0.95702,
+      0.0328
+    ],
+    "height": 2.28465,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Facepalm (studio-facepalm) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-facepalm",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

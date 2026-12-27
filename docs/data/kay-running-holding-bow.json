@@ -1,0 +1,97 @@
+{
+  "id": "kay-running-holding-bow",
+  "label": {
+    "en": "Run · Bow",
+    "fr": "Courir · Arc",
+    "es": "Correr · Arco",
+    "de": "Laufen · Bogen",
+    "it": "Correre · Arco",
+    "pt": "Correr · Arco",
+    "nl": "Rennen · Boog",
+    "pl": "Bieg · Łuk",
+    "ru": "Бег · Лук",
+    "tr": "Koşma · Yay",
+    "ja": "走る · 弓",
+    "ko": "달리기 · 활",
+    "zh": "跑步 · 弓"
+  },
+  "category": "locomotion",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Running_HoldingBow",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 0.791667,
+  "channels": 30,
+  "moving": 20,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 5,
+    "rotationDegrees": 5.165788,
+    "translation": 0.001077,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 89.9,
+  "keys": 410,
+  "fingerprint": "115481cba60d0e5c748495b1fe1638dc0bc501411fd6be3c369a7fd4c1929a7d",
+  "files": {
+    "motion": {
+      "path": "clips/kay-running-holding-bow.glb",
+      "bytes": 18256,
+      "sha256": "fb76aad858060fa930d60be112cdc27acae771b24f4b3a332aca0efae4686a7c",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-running-holding-bow.glb"
+    },
+    "model": {
+      "path": "models/kay-running-holding-bow.glb",
+      "bytes": 1248708,
+      "sha256": "e6d69c22149e53b479a0a6cd5d840085d59476279f3b9ec3e5af6dcc3cbd9cb1",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-running-holding-bow.glb"
+    },
+    "poster": {
+      "path": "posters/kay-running-holding-bow.webp",
+      "bytes": 10348,
+      "sha256": "fbfbc54b881d40929b66e034c8bb750dbe2e7149491aa0e574a2c6fbcf17af2e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-running-holding-bow.webp"
+    },
+    "preview": {
+      "path": "previews/kay-running-holding-bow.mp4",
+      "bytes": 80368,
+      "sha256": "26d2f3c405a16bc2347c870e5fb6d4120382227b61c8fa4abd7b3f23ad5049db",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-running-holding-bow.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03593,
+      0.82316,
+      -0.06936
+    ],
+    "height": 2.31841,
+    "floor": -0.15073,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Run · Bow (kay-running-holding-bow) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-running-holding-bow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

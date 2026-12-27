@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-1h-attack-stab",
+  "label": {
+    "en": "One hand · Thrust",
+    "fr": "Une main · Estoc",
+    "es": "Una mano · Estocada",
+    "de": "Einhändig · Stich",
+    "it": "Una mano · Affondo",
+    "pt": "Uma mão · Estocada",
+    "nl": "Eenhandig · Steek",
+    "pl": "Jedna ręka · Pchnięcie",
+    "ru": "Одной рукой · Укол",
+    "tr": "Tek el · Saplama",
+    "ja": "片手 · 突き",
+    "ko": "한 손 · 찌르기",
+    "zh": "单手 · 刺击"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_1H_Attack_Stab",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.583333,
+  "channels": 25,
+  "moving": 20,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.178288,
+    "translation": 0.000184,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 60.2,
+  "keys": 785,
+  "fingerprint": "ea85d43a2898cbca6fc015f50ccdb47577d776774b0c35ca710dc1985673428b",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-1h-attack-stab.glb",
+      "bytes": 23068,
+      "sha256": "dc68942ce854ea3a35990b8a9701d8f7adcbdee5a98b8da2eec240901ca5ca2f",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-1h-attack-stab.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-1h-attack-stab.glb",
+      "bytes": 1255704,
+      "sha256": "198a0825df719f37c37a4bee1826006cebd171b970fa05a24ab46e772c982999",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-1h-attack-stab.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-1h-attack-stab.webp",
+      "bytes": 11470,
+      "sha256": "284d9c1cfcdbb0511c82957131161b918de754409aa58cb40aa98e671d2f3554",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-1h-attack-stab.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-1h-attack-stab.mp4",
+      "bytes": 124782,
+      "sha256": "dd2231f616aaaf5909ad782329d3edcca5bad918c4521ae4de20241f7e680ad5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 38,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-1h-attack-stab.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.1346,
+      0.88883,
+      0.01776
+    ],
+    "height": 2.14679,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "One hand · Thrust (kay-melee-1h-attack-stab) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-1h-attack-stab",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

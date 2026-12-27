@@ -1,0 +1,97 @@
+{
+  "id": "kay-sneaking",
+  "label": {
+    "en": "Sneak",
+    "fr": "Avancer furtivement",
+    "es": "Caminar a escondidas",
+    "de": "Schleichen",
+    "it": "Muoversi di soppiatto",
+    "pt": "Andar furtivamente",
+    "nl": "Sluipen",
+    "pl": "Skradanie",
+    "ru": "Красться",
+    "tr": "Sessiz ilerleme",
+    "ja": "忍び歩き",
+    "ko": "살금살금 걷기",
+    "zh": "潜行"
+  },
+  "category": "agility",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Sneaking",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.125,
+  "channels": 33,
+  "moving": 20,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.423537,
+    "translation": 0.000799,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 24,
+  "keys": 1053,
+  "fingerprint": "0db0a94be59edf90f1a59c7331b4d80d87db9695d8e427209cdc2b0a034a941f",
+  "files": {
+    "motion": {
+      "path": "clips/kay-sneaking.glb",
+      "bytes": 28900,
+      "sha256": "b3ebb54f2ec8674d5edaba2b181e0dc164ae0f77642b5676897ed20148632c59",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-sneaking.glb"
+    },
+    "model": {
+      "path": "models/kay-sneaking.glb",
+      "bytes": 1260852,
+      "sha256": "a95b6d269798a88a371dfa968c474f4ad0d2f7e65b3f5a5f816ac0f01c24a8af",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-sneaking.glb"
+    },
+    "poster": {
+      "path": "posters/kay-sneaking.webp",
+      "bytes": 11674,
+      "sha256": "f1b8e990d174dd6ad627a64e98aa5dbabc1371417becb3b159ccb996081d12ec",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-sneaking.webp"
+    },
+    "preview": {
+      "path": "previews/kay-sneaking.mp4",
+      "bytes": 228588,
+      "sha256": "755a13c0c1005b4398edb5212306dc3f34a3df041355ed13390f439aa25d2aa8",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 51,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-sneaking.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.03116,
+      0.72913,
+      0.04244
+    ],
+    "height": 1.89614,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sneak (kay-sneaking) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-sneaking",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

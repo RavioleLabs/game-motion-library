@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-death",
+  "label": {
+    "en": "Stag · Death",
+    "fr": "Cerf · Mort",
+    "es": "Ciervo · Muerte",
+    "de": "Hirsch · Tod",
+    "it": "Cervo · Morte",
+    "pt": "Veado · Morte",
+    "nl": "Hert · Dood",
+    "pl": "Jeleń · Śmierć",
+    "ru": "Олень · Смерть",
+    "tr": "Geyik · Ölüm",
+    "ja": "雄鹿 · 死亡",
+    "ko": "수사슴 · 사망",
+    "zh": "雄鹿 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.083333,
+  "channels": 30,
+  "moving": 30,
+  "joints": 38,
+  "endpoints": {
+    "match": false,
+    "failing": 29,
+    "rotationDegrees": 131.724901,
+    "translation": 0.012479,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 22.6,
+  "keys": 810,
+  "fingerprint": "ad140cd3aa3140ddd2f5170e31e3d13547a5c59b8dacf82252af5edd987afdd7",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-death.glb",
+      "bytes": 31052,
+      "sha256": "87dd2ea0cb374d67fe7e4fbc4a9b8263bf59c437b70121dab0433cd6277e4b60",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-death.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-death.glb",
+      "bytes": 341400,
+      "sha256": "2e8fb00ec37d1ea0d59917726fe87513792069bc41c912dbe8dcf3e3eb471f3a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-death.webp",
+      "bytes": 8080,
+      "sha256": "fcfd274cea80753b39088078a7f7232b5c3c5b97336140b19073d6ac34b00c44",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-death.mp4",
+      "bytes": 98572,
+      "sha256": "e4246f4886fc209a23edf3b0dc58b40be346d06a115d50fd5f10a4c30ba5e077",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 26,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-death.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      1.35682,
+      1.75432,
+      0.82727
+    ],
+    "height": 9.03783,
+    "floor": -1.73234,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Death (wild-stag-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

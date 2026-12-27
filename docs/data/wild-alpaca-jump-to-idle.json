@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-jump-to-idle",
+  "label": {
+    "en": "Alpaca · Jump → Idle",
+    "fr": "Alpaga · Sauter → Repos",
+    "es": "Alpaca · Saltar → Reposo",
+    "de": "Alpaka · Springen → Ruhe",
+    "it": "Alpaca · Saltare → Riposo",
+    "pt": "Alpaca · Pular → Repouso",
+    "nl": "Alpaca · Springen → Rust",
+    "pl": "Alpaka · Skok → Spoczynek",
+    "ru": "Альпака · Прыжок → Покой",
+    "tr": "Alpaka · Zıplama → Bekleme",
+    "ja": "アルパカ · ジャンプ → 待機",
+    "ko": "알파카 · 점프 → 대기",
+    "zh": "羊驼 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_toIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.916667,
+  "channels": 41,
+  "moving": 41,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 33,
+    "rotationDegrees": 97.457556,
+    "translation": 0.012955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 60.8,
+  "keys": 1927,
+  "fingerprint": "502e0f9309aaa5706e12de0474996d98da6bd33f8fd7e1129e6212735ee5ec69",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-jump-to-idle.glb",
+      "bytes": 51756,
+      "sha256": "b517b6c325b180fc6e30878af77c7ea058a43468cde0fbfaf9030fb3d6b39de7",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-jump-to-idle.glb",
+      "bytes": 274408,
+      "sha256": "ace519c4a5dcae05ccd564229e38c77cb2a733cbf9dc1bd3c26202c2298a3360",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-jump-to-idle.webp",
+      "bytes": 9048,
+      "sha256": "d68153521ba77a44bb5016e0c319324a724caa13fa711e06cda74733e15576eb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-jump-to-idle.mp4",
+      "bytes": 162328,
+      "sha256": "e134ff0eca5ca3673715c159dfc3ae564e73f3ea90070c91c293bac8fcb363ef",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 46,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      -0.04465,
+      3.10317,
+      0.53599
+    ],
+    "height": 7.77529,
+    "floor": -0.08323,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Jump → Idle (wild-alpaca-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

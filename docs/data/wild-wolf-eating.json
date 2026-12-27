@@ -1,0 +1,97 @@
+{
+  "id": "wild-wolf-eating",
+  "label": {
+    "en": "Wolf · Eat",
+    "fr": "Loup · Manger",
+    "es": "Lobo · Comer",
+    "de": "Wolf · Essen",
+    "it": "Lupo · Mangiare",
+    "pt": "Lobo · Comer",
+    "nl": "Wolf · Eten",
+    "pl": "Wilk · Jedzenie",
+    "ru": "Волк · Есть",
+    "tr": "Kurt · Yeme",
+    "ja": "オオカミ · 食べる",
+    "ko": "늑대 · 먹기",
+    "zh": "狼 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-wolf",
+  "rigHash": "60c50641ae20f5f1",
+  "species": "wolf",
+  "props": [],
+  "angle": 1.02,
+  "duration": 2.5,
+  "channels": 29,
+  "moving": 27,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 3,
+    "rotationDegrees": 1.228406,
+    "translation": 0.000075,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 22.6,
+  "keys": 1649,
+  "fingerprint": "6dc92807a114cf6552575c0e6f2ee0555466ca0bb5c457ff2b26b26853a01113",
+  "files": {
+    "motion": {
+      "path": "clips/wild-wolf-eating.glb",
+      "bytes": 48356,
+      "sha256": "cc49e9b813b57f61780f3a32707fd9a670a6ae3837c53f52639914de12a0ad29",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-wolf-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-wolf-eating.glb",
+      "bytes": 259792,
+      "sha256": "7c3b0e32cce036bdbf39929b2ab080d4f47c527ca2df3a3df2905a879191ccf5",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-wolf-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-wolf-eating.webp",
+      "bytes": 8472,
+      "sha256": "9936b437d8abff4d67c38481107480d8184152a8fa5e1e7c150710450c98f588",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-wolf-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-wolf-eating.mp4",
+      "bytes": 163920,
+      "sha256": "eb98e0833e2870dd0b74cffe9ecd0b49e8aa4c585ab928147ce61d02ee9e3672",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-wolf-eating.mp4"
+    }
+  },
+  "previewRig": "wild-wolf",
+  "display": {
+    "center": [
+      0.06599,
+      1.23146,
+      -0.03621
+    ],
+    "height": 5.84654,
+    "floor": -0.0102,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Wolf · Eat (wild-wolf-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-wolf-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

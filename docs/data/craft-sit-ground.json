@@ -1,0 +1,97 @@
+{
+  "id": "craft-sit-ground",
+  "label": {
+    "en": "Sit on the ground",
+    "fr": "Assis au sol",
+    "es": "Sentarse en el suelo",
+    "de": "Am Boden sitzen",
+    "it": "Sedersi a terra",
+    "pt": "Sentar no chão",
+    "nl": "Op de grond zitten",
+    "pl": "Siedzenie na ziemi",
+    "ru": "Сидеть на земле",
+    "tr": "Yerde oturma",
+    "ja": "地面に座る",
+    "ko": "바닥에 앉기",
+    "zh": "坐在地上"
+  },
+  "category": "daily",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Assis par terre",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 5.3,
+  "channels": 9,
+  "moving": 5,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 4,
+    "rotationDegrees": 3.948291,
+    "translation": 0.015657,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.1,
+  "keys": 804,
+  "fingerprint": "4b4c6e6232442ac5f3510119ae1106f621085f6e027a5a8a3b0fe78252425201",
+  "files": {
+    "motion": {
+      "path": "clips/craft-sit-ground.glb",
+      "bytes": 16240,
+      "sha256": "4e5d59378a281d9ebba996f502fd4beadfcabfecc7a0b3d9270dd70e32ed3e6e",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-sit-ground.glb"
+    },
+    "model": {
+      "path": "models/craft-sit-ground.glb",
+      "bytes": 1260816,
+      "sha256": "2d09dc780438180e7e16b07bf3f0d479e79f66666a60714353ab7dd5d7df3aab",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-sit-ground.glb"
+    },
+    "poster": {
+      "path": "posters/craft-sit-ground.webp",
+      "bytes": 14482,
+      "sha256": "17a1723a3871abe51051eae5068e2b6460c6b0a1a32708df1e720435aa3e9535",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-sit-ground.webp"
+    },
+    "preview": {
+      "path": "previews/craft-sit-ground.mp4",
+      "bytes": 272969,
+      "sha256": "9889de5cc2f4765432b4cf84daf2348a674b7f27ddbf413c0599a6067097d777",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 127,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-sit-ground.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.00701,
+      0.83851,
+      0.38078
+    ],
+    "height": 1.72726,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sit on the ground (craft-sit-ground) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-sit-ground",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

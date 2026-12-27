@@ -1,0 +1,97 @@
+{
+  "id": "kay-ranged-bow-aiming-idle",
+  "label": {
+    "en": "Bow · Aim",
+    "fr": "Arc · Viser",
+    "es": "Arco · Apuntar",
+    "de": "Bogen · Zielen",
+    "it": "Arco · Mirare",
+    "pt": "Arco · Mirar",
+    "nl": "Boog · Richten",
+    "pl": "Łuk · Celowanie",
+    "ru": "Лук · Прицелиться",
+    "tr": "Yay · Nişan alma",
+    "ja": "弓 · 狙う",
+    "ko": "활 · 조준",
+    "zh": "弓 · 瞄准"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Ranged_Bow_Aiming_Idle",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.833333,
+  "channels": 23,
+  "moving": 22,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.2,
+  "keys": 991,
+  "fingerprint": "591cebeb5c8a9ce8584bd29c39a217456c73efe4431695420b86724dc2e56f90",
+  "files": {
+    "motion": {
+      "path": "clips/kay-ranged-bow-aiming-idle.glb",
+      "bytes": 25760,
+      "sha256": "04fa9391700790571450f3730ee546626620827d1697579988b0b0aa6a75ff6c",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-ranged-bow-aiming-idle.glb"
+    },
+    "model": {
+      "path": "models/kay-ranged-bow-aiming-idle.glb",
+      "bytes": 1258372,
+      "sha256": "75836da5256f9e7f64d906dbbc234c31f8c2a12b16fc4546f76751ba1e114f8b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-ranged-bow-aiming-idle.glb"
+    },
+    "poster": {
+      "path": "posters/kay-ranged-bow-aiming-idle.webp",
+      "bytes": 9208,
+      "sha256": "f0aae4613a5e6bc8a98851be1ebc2b8c8137ea9dfc605a03103e918620561036",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-ranged-bow-aiming-idle.webp"
+    },
+    "preview": {
+      "path": "previews/kay-ranged-bow-aiming-idle.mp4",
+      "bytes": 77761,
+      "sha256": "e38f77303227c482bee7eecc603f29366f11b5c9408dba33f53607f8d068c829",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 44,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-ranged-bow-aiming-idle.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.04617,
+      0.88325,
+      0.00012
+    ],
+    "height": 2.12861,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Bow · Aim (kay-ranged-bow-aiming-idle) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-ranged-bow-aiming-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

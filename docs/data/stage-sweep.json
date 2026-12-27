@@ -1,0 +1,97 @@
+{
+  "id": "stage-sweep",
+  "label": {
+    "en": "Sweep",
+    "fr": "Balayer",
+    "es": "Barrer",
+    "de": "Fegen",
+    "it": "Spazzare",
+    "pt": "Varrer",
+    "nl": "Vegen",
+    "pl": "Zamiatanie",
+    "ru": "Подметать",
+    "tr": "Süpürme",
+    "ja": "掃く",
+    "ko": "빗자루질",
+    "zh": "扫地"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Balayer",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 3,
+  "channels": 12,
+  "moving": 8,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 4.2,
+  "keys": 732,
+  "fingerprint": "7937769630b87f913133e663f4630557e928a22145065325473ecbb2afbb5396",
+  "files": {
+    "motion": {
+      "path": "clips/stage-sweep.glb",
+      "bytes": 15704,
+      "sha256": "b1537dedb9d6535fb2a94ae9a909ed634baee05c9866841a5dd3b61b20c79047",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-sweep.glb"
+    },
+    "model": {
+      "path": "models/stage-sweep.glb",
+      "bytes": 1253520,
+      "sha256": "311f6183fc2e6228c96e6c1d3e56dbdb254c50c22e9d975387dcae4591ef22b5",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-sweep.glb"
+    },
+    "poster": {
+      "path": "posters/stage-sweep.webp",
+      "bytes": 10036,
+      "sha256": "36ca008337c585a2c8bc910b30c7adbcbe42ed150e76414cf620de5b1e164506",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-sweep.webp"
+    },
+    "preview": {
+      "path": "previews/stage-sweep.mp4",
+      "bytes": 88499,
+      "sha256": "9f860d3c91dfde8369ba46408d583d6e1b118c32fad2f5a994250f662b8d4c5b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 72,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-sweep.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05418,
+      0.88779,
+      0.08418
+    ],
+    "height": 2.16251,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sweep (stage-sweep) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-sweep",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

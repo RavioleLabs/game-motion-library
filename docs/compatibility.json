@@ -1,0 +1,365 @@
+{
+  "version": "1.0.0",
+  "retainedFiles": [
+    {
+      "path": "clips/studio-sleep.glb",
+      "bytes": 52436,
+      "sha256": "6f5556a3d5413e08ee66aa52c0e56a83ccbaad6990789f427aa3f3df7fb855f1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "models/studio-sleep.glb",
+      "bytes": 301912,
+      "sha256": "1905991981c731eb933445108280e6f2fde55ac59336549420dcef699ce5fb5a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/studio-sleep.webp",
+      "bytes": 16292,
+      "sha256": "4ce2cde330d07a7465751c15215b5e290d957c52b887042bd0231e037bc7bfdd",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/studio-sleep.mp4",
+      "bytes": 28024,
+      "sha256": "75eebe247355dca42d226b5d617c32676369d162918d8fb35ade9aee7467cf64",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 119,
+      "fps": 18
+    },
+    {
+      "path": "clips/studio-flatten.glb",
+      "bytes": 22056,
+      "sha256": "14e9855c3f1bf8e7f7ae3517a40dd0aa9549364510a0b870c953dc1ce7426dac",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "models/studio-flatten.glb",
+      "bytes": 268224,
+      "sha256": "68dbb95336e349451dbb24e471ae3a685503046fe65ca4a68886224729c1cc58",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/studio-flatten.webp",
+      "bytes": 12996,
+      "sha256": "5db0db3ba4b77135f404d30dfbc05961f80cc98a769034309c4b0f2a577d10f9",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/studio-flatten.mp4",
+      "bytes": 8145,
+      "sha256": "19d5e42d68d099a6283ed3703831c59ea87a22a7564996d2c1028ead1f96a150",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 29,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-cow-death.glb",
+      "bytes": 189772,
+      "sha256": "51e6c524161171243506371427012f7163c678120dcf37d86a7e7e00bd4f1b9a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-cow-death.webp",
+      "bytes": 9326,
+      "sha256": "94429d64f7f081fe038bf96280cec59d987123698a2f1f62ec2ebbb802c78d8a",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-cow-death.mp4",
+      "bytes": 31292,
+      "sha256": "8efc94c8edab6e1dad880b2316832bcae93f241299af01fa74001e9b52d09aa0",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 23,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-cow-idle.glb",
+      "bytes": 208080,
+      "sha256": "f2308e7ccc8af9beb0e6920b273fb99d96c34e498842cb40fccad4083478ee9f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-cow-idle.webp",
+      "bytes": 18252,
+      "sha256": "746fd35566c6eb4a1697608248379db004b4e170c5f4c915bbe34c010ccd36f6",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-cow-idle.mp4",
+      "bytes": 78971,
+      "sha256": "2706635d51c6df18b0601e9b5452feccc28f856a4f79cf9857190cdf92fc69cf",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 113,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-cow-jump.glb",
+      "bytes": 196056,
+      "sha256": "8292fb2c3b23c33c99f0a94ad56da1b15aff1cbae258dfaccf6ca30bea8ff4c1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-cow-jump.webp",
+      "bytes": 16072,
+      "sha256": "69a571118213a251611d29ed0b4ceb874e7209428a3e5bb8055653f698f57372",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-cow-jump.mp4",
+      "bytes": 62037,
+      "sha256": "70ee7904c1bb60b4858cda99d9d9d08b1ebe4f27ebc9594775dadcaf760f9019",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 31,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-cow-run.glb",
+      "bytes": 193168,
+      "sha256": "46dea7c68e18bcf7a0b3178340ec7ba7585b563f42d7872baa8d1e141c28725c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-cow-run.webp",
+      "bytes": 15662,
+      "sha256": "ab9c0e4d21c0789b0463e54a0de3d9c15a73f0e561fcfb28f9a69be35ed96817",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-cow-run.mp4",
+      "bytes": 48614,
+      "sha256": "3a5622244696d39d68d98ae121f2303b81f2a8dae4353a5d88f9145f9e9cee8c",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 26,
+      "fps": 18
+    },
+    {
+      "path": "clips/wild-cow-walk.glb",
+      "bytes": 55144,
+      "sha256": "47abd0f1d960f3080f6b17909284b77f5b8218a82527c7cb5ba63a58b82c45b5",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "models/wild-cow-walk.glb",
+      "bytes": 214456,
+      "sha256": "b48ae8ca74073726ea920fb6398604a1c548a57b737a363970d33aba721a60ad",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-cow-walk.webp",
+      "bytes": 17318,
+      "sha256": "09d8a63e10009cbc884bbefc6c2d40908b9c9875757edd04c33cafa4ab47c6fa",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-cow-walk.mp4",
+      "bytes": 68023,
+      "sha256": "d1c85dc619c722aac898d0a9450dc4a1d167741e685a9cf6162c497a3d7f3504",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 60,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-cow-walk-slow.glb",
+      "bytes": 197948,
+      "sha256": "015edd615c6fbbd2f573365aa7470bcc2ab1dc6f5785961f21992a1018525002",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-cow-walk-slow.webp",
+      "bytes": 17876,
+      "sha256": "9e34b9ee3ce7efbeeaa07867a0c026f2df6f91311481c5b113482c7b714e02c9",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-cow-walk-slow.mp4",
+      "bytes": 63652,
+      "sha256": "26064fa20875c50100e5b0c1e17daf3b69bb7eaac69d7db9f7c3422857ab5c52",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 37,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-zebra-death.glb",
+      "bytes": 187736,
+      "sha256": "0049b9e8bc1528133a9c37e434d51fe8b520b74cb5a3df8c1b57b5ddd5e11cf6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-zebra-death.webp",
+      "bytes": 9802,
+      "sha256": "708fcef279e18677e08c3b1885f203711cac00b1c80bc3b2d393a1c476464599",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-zebra-death.mp4",
+      "bytes": 27666,
+      "sha256": "9fe948b6183a24980083e6b120c0a4e578fce8d0e182bb20132a2a9afe457493",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 19,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-zebra-idle.glb",
+      "bytes": 207904,
+      "sha256": "bb1338a00653a72c6919cc5ab1ad271b7b919cbdb030b8ee36fdadf60a5a021a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-zebra-idle.webp",
+      "bytes": 17970,
+      "sha256": "d8e8e00e3da9d0fd540708e36d788390b839c395961746fa040dc6849a6c7d8c",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-zebra-idle.mp4",
+      "bytes": 73298,
+      "sha256": "3dfaa67ed0827cebc719a9041495897d10de04c48bc45e41fedf2932b502f8ab",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 113,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-zebra-jump.glb",
+      "bytes": 192636,
+      "sha256": "d188a3dea37a4a1aae06d10c89556ff1d7ae584ed762fc76ea1b6ff8cbe081c0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-zebra-jump.webp",
+      "bytes": 16738,
+      "sha256": "07cc04ab617186d97449a6f4f9b1f45e0e862b819d6c6a0e011afd272ca9d9b9",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-zebra-jump.mp4",
+      "bytes": 58593,
+      "sha256": "91dcb9be4737eacfcee9c24e5c8546a2bc5c832beae870b607a934964181a4a5",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 27,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-zebra-run.glb",
+      "bytes": 186140,
+      "sha256": "cdbc0a50cd322f1b7629e3c4837106f3b022b8955ab19550515149edefc5b849",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-zebra-run.webp",
+      "bytes": 17474,
+      "sha256": "14b0e865c92f558d96b342a81f3d8268a39af7ef54f7e351e4195cd4c640c4f7",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-zebra-run.mp4",
+      "bytes": 35278,
+      "sha256": "2e64ba4baecc5e83fd8941329161ff0aeb971f62e1c12fff1f5640d98aec4f31",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 15,
+      "fps": 18
+    },
+    {
+      "path": "clips/wild-zebra-walk.glb",
+      "bytes": 47352,
+      "sha256": "73d0436f83d258d63392d07c2c46d4380b85f97124e1df518c5f4efa021f4816",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "models/wild-zebra-walk.glb",
+      "bytes": 206664,
+      "sha256": "6f269caa4f362d7295aedb2c6b7a0e966aa9b01b91e2bc9b2e95cd1847f8f150",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-zebra-walk.webp",
+      "bytes": 18134,
+      "sha256": "51825e0e6e5f0d7fb7adb16ef3c9f2d8ba1e2073b2be1fc450795702605f4776",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-zebra-walk.mp4",
+      "bytes": 63026,
+      "sha256": "f5acf0f32adfdd4fa320383370844a5ee3777d1224c2ce9247f98503d2a1951d",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 48,
+      "fps": 18
+    },
+    {
+      "path": "models/wild-zebra-walk-slow.glb",
+      "bytes": 196892,
+      "sha256": "dc14a0f841dab4bf4e739764d1742362aab8e226b163e8606e7440e1afaa598f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "posters/wild-zebra-walk-slow.webp",
+      "bytes": 18716,
+      "sha256": "eea2badfd83c7d402203cf7830c84cc1f97a2d40294130dc2ca1faa594ec15aa",
+      "license": "CC-BY-4.0",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "path": "previews/wild-zebra-walk-slow.mp4",
+      "bytes": 69118,
+      "sha256": "8ba58a24072b932db33aa63d41897d695b6bab2c4742e34b3bd7d1a0b10abc14",
+      "license": "CC-BY-4.0",
+      "width": 384,
+      "height": 384,
+      "frames": 36,
+      "fps": 18
+    }
+  ]
+}

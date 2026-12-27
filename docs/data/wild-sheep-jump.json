@@ -1,0 +1,97 @@
+{
+  "id": "wild-sheep-jump",
+  "label": {
+    "en": "Sheep · Jump",
+    "fr": "Mouton · Sauter",
+    "es": "Oveja · Saltar",
+    "de": "Schaf · Springen",
+    "it": "Pecora · Saltare",
+    "pt": "Ovelha · Pular",
+    "nl": "Schaap · Springen",
+    "pl": "Owca · Skok",
+    "ru": "Овца · Прыжок",
+    "tr": "Koyun · Zıplama",
+    "ja": "羊 · ジャンプ",
+    "ko": "양 · 점프",
+    "zh": "绵羊 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-sheep",
+  "rigHash": "f1075edabd800188",
+  "species": "sheep",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.125,
+  "channels": 33,
+  "moving": 33,
+  "joints": 24,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 68,
+  "keys": 924,
+  "fingerprint": "5eb7497dbfcd662209b3255fb99d93179577f744df8d297ea512f80fe2a0261d",
+  "files": {
+    "motion": {
+      "path": "clips/wild-sheep-jump.glb",
+      "bytes": 29008,
+      "sha256": "387c96dc3a1991886708dcdca2d10f3f95d44a1eb5944853f87f3c034300b43d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-sheep-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-sheep-jump.glb",
+      "bytes": 117648,
+      "sha256": "0465d2776865df8f056508fa207531adc2e8aa57ee95825597baa936aa3149f0",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-sheep-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-sheep-jump.webp",
+      "bytes": 6138,
+      "sha256": "d1f463a3fce2afa7812264fa9c740ff2cc22c19032a90d2bf4006b1e45b9fbe9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-sheep-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-sheep-jump.mp4",
+      "bytes": 75260,
+      "sha256": "08a93519be6114ebf6d6b418731d187d3020638d1c9cde4633c5dc8ba8c74c92",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 27,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-sheep-jump.mp4"
+    }
+  },
+  "previewRig": "wild-sheep",
+  "display": {
+    "center": [
+      -0.22596,
+      1.86695,
+      0.18482
+    ],
+    "height": 9.97158,
+    "floor": -0.0654,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Sheep · Jump (wild-sheep-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-sheep-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

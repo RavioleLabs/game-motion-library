@@ -1,0 +1,97 @@
+{
+  "id": "wild-bull-eating",
+  "label": {
+    "en": "Bull · Eat",
+    "fr": "Taureau · Manger",
+    "es": "Toro · Comer",
+    "de": "Stier · Essen",
+    "it": "Toro · Mangiare",
+    "pt": "Touro · Comer",
+    "nl": "Stier · Eten",
+    "pl": "Byk · Jedzenie",
+    "ru": "Бык · Есть",
+    "tr": "Boğa · Yeme",
+    "ja": "雄牛 · 食べる",
+    "ko": "황소 · 먹기",
+    "zh": "公牛 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-bull",
+  "rigHash": "c66fa0109e7bbc40",
+  "species": "bull",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6,
+  "channels": 24,
+  "moving": 23,
+  "joints": 42,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.8,
+  "keys": 3336,
+  "fingerprint": "ae2482f17d0acf4c71d41b095b2f1ffb4b1e9ce6d8b888630a2c828163648e97",
+  "files": {
+    "motion": {
+      "path": "clips/wild-bull-eating.glb",
+      "bytes": 70768,
+      "sha256": "75d26b7fd969b8f33e9cee136a41370bf9791bda248f3766c5f9d36b081518b6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-bull-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-bull-eating.glb",
+      "bytes": 331276,
+      "sha256": "942c9c1b760d8d5f167ca48741068674fbd4b3267f41ef69c9cc8f03bb57dd2f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-bull-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-bull-eating.webp",
+      "bytes": 10372,
+      "sha256": "ac61f100491ecf8c8c843cd4b6b6a151e45d96b854f5cf796b10ea03e717c822",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-bull-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-bull-eating.mp4",
+      "bytes": 253486,
+      "sha256": "cbb3487908d03f89a00bfd7c2472f781475d8eb090e7c2c1098acbb4d86cba82",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 144,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-bull-eating.mp4"
+    }
+  },
+  "previewRig": "wild-bull",
+  "display": {
+    "center": [
+      0.01572,
+      2.22022,
+      0.74399
+    ],
+    "height": 9.4978,
+    "floor": -0.05551,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Bull · Eat (wild-bull-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-bull-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

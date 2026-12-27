@@ -1,0 +1,97 @@
+{
+  "id": "craft-greet",
+  "label": {
+    "en": "Wave",
+    "fr": "Faire signe",
+    "es": "Saludar",
+    "de": "Winken",
+    "it": "Salutare",
+    "pt": "Acenar",
+    "nl": "Zwaaien",
+    "pl": "Machanie",
+    "ru": "Махать рукой",
+    "tr": "El sallama",
+    "ja": "手を振る",
+    "ko": "손 흔들기",
+    "zh": "挥手"
+  },
+  "category": "social",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Saluer",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 4.6,
+  "channels": 9,
+  "moving": 8,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 9.4,
+  "keys": 1113,
+  "fingerprint": "6ea169d36531c72f6a8a92321bf329be7bf35015e3b38fe8856d0f9cdb86e155",
+  "files": {
+    "motion": {
+      "path": "clips/craft-greet.glb",
+      "bytes": 21188,
+      "sha256": "ff54f287afbe9dd67a17dd40babfcb2bb2749afdb7a8c049c55a72fcce13b265",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-greet.glb"
+    },
+    "model": {
+      "path": "models/craft-greet.glb",
+      "bytes": 1264288,
+      "sha256": "46a00944c86434a063fcfe943b301427be8a037038e51b8019c48c2261f1302a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-greet.glb"
+    },
+    "poster": {
+      "path": "posters/craft-greet.webp",
+      "bytes": 9202,
+      "sha256": "160021da41fc9fbb37fab6066c729a616b0018fdb961754fad60640737550bd1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-greet.webp"
+    },
+    "preview": {
+      "path": "previews/craft-greet.mp4",
+      "bytes": 121993,
+      "sha256": "da2ddc5734affd7cfaa9c6b0b6bdb4ce2d179b6b4dfad2a878319524e6686244",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 110,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-greet.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.12063,
+      1.05751,
+      0.25506
+    ],
+    "height": 2.47826,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Wave (craft-greet) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-greet",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

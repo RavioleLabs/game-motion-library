@@ -1,0 +1,97 @@
+{
+  "id": "kay-lockpicking",
+  "label": {
+    "en": "Pick a lock · Repeated",
+    "fr": "Crocheter une serrure · Répété",
+    "es": "Abrir cerradura · Repetido",
+    "de": "Schloss knacken · Wiederholt",
+    "it": "Scassinare · Ripetuto",
+    "pt": "Abrir fechadura · Repetido",
+    "nl": "Slot openen · Herhaald",
+    "pl": "Otwieranie zamka · Powtarzane",
+    "ru": "Вскрыть замок · Повтор",
+    "tr": "Kilit açma · Tekrarlı",
+    "ja": "解錠 · 反復",
+    "ko": "자물쇠 따기 · 반복",
+    "zh": "开锁 · 重复"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Lockpicking",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.333333,
+  "channels": 20,
+  "moving": 15,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 10,
+  "keys": 860,
+  "fingerprint": "61ccc5bd38d8eaa4e559a1cd28622f99cc38e543e6f0a44a55e20ff288fb57f6",
+  "files": {
+    "motion": {
+      "path": "clips/kay-lockpicking.glb",
+      "bytes": 23744,
+      "sha256": "759a656eb105b13cd77c19f27707a1d3ef39cb5d93681d746ccb6e59cb03ffd3",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-lockpicking.glb"
+    },
+    "model": {
+      "path": "models/kay-lockpicking.glb",
+      "bytes": 1260448,
+      "sha256": "5dc453446eb1175f1e0fc2cc263a80b29d0e225439342f1b8d32d5565c76fb3b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-lockpicking.glb"
+    },
+    "poster": {
+      "path": "posters/kay-lockpicking.webp",
+      "bytes": 10724,
+      "sha256": "32567250fd510e5c13c8de66c5f64ddb156005f6a83f56b42a3dcf8f227c4fc6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-lockpicking.webp"
+    },
+    "preview": {
+      "path": "previews/kay-lockpicking.mp4",
+      "bytes": 111918,
+      "sha256": "24674461a09760069651860e703785ff0a12cc31104bee8ee5084208b43fbddf",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 56,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-lockpicking.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04535,
+      0.83862,
+      0.22604
+    ],
+    "height": 1.95764,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Pick a lock · Repeated (kay-lockpicking) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-lockpicking",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

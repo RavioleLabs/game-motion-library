@@ -1,0 +1,97 @@
+{
+  "id": "stage-stir-pot",
+  "label": {
+    "en": "Stir a pot",
+    "fr": "Remuer la marmite",
+    "es": "Remover la olla",
+    "de": "Im Topf rühren",
+    "it": "Mescolare in pentola",
+    "pt": "Mexer a panela",
+    "nl": "In de pan roeren",
+    "pl": "Mieszanie w garnku",
+    "ru": "Мешать в котле",
+    "tr": "Karıştırma",
+    "ja": "鍋をかき混ぜる",
+    "ko": "냄비 젓기",
+    "zh": "搅拌"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Cuisiner",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 4.9,
+  "channels": 10,
+  "moving": 4,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 1.7,
+  "keys": 598,
+  "fingerprint": "dade5b959b683861dc4eb6d1267117250b9a245f70bd544900ae928a822b6b5d",
+  "files": {
+    "motion": {
+      "path": "clips/stage-stir-pot.glb",
+      "bytes": 13144,
+      "sha256": "ed7c88d82da59465b55372aa7174c5a8647d25f3560ae0b2cc4b1bebd85ff98d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-stir-pot.glb"
+    },
+    "model": {
+      "path": "models/stage-stir-pot.glb",
+      "bytes": 1249972,
+      "sha256": "3fc96ccc88eb3a4477aaa4ff8348d7c56ad07c751f4c0705b965e84b054135bb",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-stir-pot.glb"
+    },
+    "poster": {
+      "path": "posters/stage-stir-pot.webp",
+      "bytes": 10450,
+      "sha256": "2b9d87675045c2168f5254e6e4c49164a32a2f0ee2ce9b52e25a6fd877c4a53a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-stir-pot.webp"
+    },
+    "preview": {
+      "path": "previews/stage-stir-pot.mp4",
+      "bytes": 67317,
+      "sha256": "39cd0ff3e3117ac2c4b850b16b49f9fc51e1d0fd2b8f2472f9ca74e9310323f7",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 118,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-stir-pot.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03132,
+      0.8934,
+      0.23629
+    ],
+    "height": 2.12112,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Stir a pot (stage-stir-pot) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-stir-pot",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

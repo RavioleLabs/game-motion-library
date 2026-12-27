@@ -1,0 +1,97 @@
+{
+  "id": "ual-tree-chopping-loop",
+  "label": {
+    "en": "Fell a tree",
+    "fr": "Abattre un arbre",
+    "es": "Talar un árbol",
+    "de": "Baum fällen",
+    "it": "Abbattere un albero",
+    "pt": "Derrubar uma árvore",
+    "nl": "Boom vellen",
+    "pl": "Ściąć drzewo",
+    "ru": "Рубить дерево",
+    "tr": "Ağaç kesme",
+    "ja": "木を切り倒す",
+    "ko": "나무 베기",
+    "zh": "砍树"
+  },
+  "category": "work",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "TreeChopping_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.966667,
+  "channels": 50,
+  "moving": 34,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 36.9,
+  "keys": 1268,
+  "fingerprint": "42fa697195af9d62f08283d8ed6892a0b19d6d4a11336cacd57cd00acc8c741b",
+  "files": {
+    "motion": {
+      "path": "clips/ual-tree-chopping-loop.glb",
+      "bytes": 46240,
+      "sha256": "167cb91d5093ce11bea765b8a7d5d47f065cca248706675143fcf933bd51dcf8",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-tree-chopping-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-tree-chopping-loop.glb",
+      "bytes": 1262524,
+      "sha256": "33df516a2da9ec77d64f3f17edb7bbb5d4c7f5d0fc3d694ba909496102e43500",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-tree-chopping-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-tree-chopping-loop.webp",
+      "bytes": 8866,
+      "sha256": "ae75be0970a5d5b79792c85e0371703b404143471a117a737321a6a00bda2f4f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-tree-chopping-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-tree-chopping-loop.mp4",
+      "bytes": 74747,
+      "sha256": "64ccb9a105a94b1f8ef46cdefe3de417800f6783b1dca0ad5c7de01857d9015e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 23,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-tree-chopping-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00316,
+      0.88252,
+      0.02821
+    ],
+    "height": 2.23586,
+    "floor": -0.03079,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fell a tree (ual-tree-chopping-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-tree-chopping-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

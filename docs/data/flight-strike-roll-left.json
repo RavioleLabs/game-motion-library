@@ -1,0 +1,97 @@
+{
+  "id": "flight-strike-roll-left",
+  "label": {
+    "en": "Attack · Roll · Left",
+    "fr": "Attaquer · Roulade · Gauche",
+    "es": "Atacar · Rodar · Izquierda",
+    "de": "Angriff · Rolle · Links",
+    "it": "Attacco · Capriola · Sinistra",
+    "pt": "Ataque · Rolamento · Esquerda",
+    "nl": "Aanval · Koprol · Links",
+    "pl": "Atak · Przewrót · Lewo",
+    "ru": "Атака · Кувырок · Влево",
+    "tr": "Saldırı · Takla · Sol",
+    "ja": "攻撃 · ローリング · 左",
+    "ko": "공격 · 구르기 · 왼쪽",
+    "zh": "攻击 · 翻滚 · 左"
+  },
+  "category": "flight",
+  "collection": "flight",
+  "author": "RavioleLabs",
+  "sourceTitle": "Flight",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "strike-roll-left",
+  "license": "CC-BY-4.0",
+  "rig": "pilot-16",
+  "rigHash": "bdccf1a85d0d4913",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.88,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 16,
+    "rotationDegrees": 11.675556,
+    "translation": 0.056955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.6,
+  "keys": 688,
+  "fingerprint": "5678e0781917936315f5adcb32b45a0df175c86da23bc2dd528f5fcc21e9ffb2",
+  "files": {
+    "motion": {
+      "path": "clips/flight-strike-roll-left.glb",
+      "bytes": 15772,
+      "sha256": "a0ab2ff2925f37ff8ec3fb87c630f78e7053e1253506aed6472339d2ab68c070",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/flight-strike-roll-left.glb"
+    },
+    "model": {
+      "path": "models/flight-strike-roll-left.glb",
+      "bytes": 1249320,
+      "sha256": "4926ca27d6e75faa0fbbc37f0528670d70c10cc06a4537f5c055cbc0b8c1d5a3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/flight-strike-roll-left.glb"
+    },
+    "poster": {
+      "path": "posters/flight-strike-roll-left.webp",
+      "bytes": 9494,
+      "sha256": "d1730f0ebcd3332775354f663b7fb31e9f7d373aeb20a166c1a77132fb923e96",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/flight-strike-roll-left.webp"
+    },
+    "preview": {
+      "path": "previews/flight-strike-roll-left.mp4",
+      "bytes": 107242,
+      "sha256": "a7d176fa25d9e76ee352cb63e4dd16aa2b099ff3f20ebbf240f3bb146a3b13aa",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 21,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/flight-strike-roll-left.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01073,
+      0.86937,
+      0.07139
+    ],
+    "height": 2.22579,
+    "floor": -0.05718,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Attack · Roll · Left (flight-strike-roll-left) · RavioleLabs, Flight, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=flight-strike-roll-left",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

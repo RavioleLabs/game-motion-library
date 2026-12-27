@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-jump-to-idle",
+  "label": {
+    "en": "Stag · Jump → Idle",
+    "fr": "Cerf · Sauter → Repos",
+    "es": "Ciervo · Saltar → Reposo",
+    "de": "Hirsch · Springen → Ruhe",
+    "it": "Cervo · Saltare → Riposo",
+    "pt": "Veado · Pular → Repouso",
+    "nl": "Hert · Springen → Rust",
+    "pl": "Jeleń · Skok → Spoczynek",
+    "ru": "Олень · Прыжок → Покой",
+    "tr": "Geyik · Zıplama → Bekleme",
+    "ja": "雄鹿 · ジャンプ → 待機",
+    "ko": "수사슴 · 점프 → 대기",
+    "zh": "雄鹿 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_toIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.5,
+  "channels": 35,
+  "moving": 35,
+  "joints": 38,
+  "endpoints": {
+    "match": false,
+    "failing": 27,
+    "rotationDegrees": 97.457556,
+    "translation": 0.012955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 55.6,
+  "keys": 1295,
+  "fingerprint": "e378ec02072f92e3ed7988559f7bd4675794690af0797d4cba3f0c836e5fa455",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-jump-to-idle.glb",
+      "bytes": 38824,
+      "sha256": "aff12dd45ffacbf9b871b3fb180d127f1c44b51bb72ccfd2471feccfbc7aa22b",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-jump-to-idle.glb",
+      "bytes": 349180,
+      "sha256": "dd40a273d3b4dc55e344cbe07e1e48efaa65effbf653d0615dc3d05e46de02a4",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-jump-to-idle.webp",
+      "bytes": 13024,
+      "sha256": "63ba9d19372195d8b871d4083e73ab721a3c5d64785c4f5f67515482da620cb4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-jump-to-idle.mp4",
+      "bytes": 184485,
+      "sha256": "9cfe2f3124fcb76859e631de71225fa46b77e090db175e02ce57b441ba7cb017",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 36,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.10456,
+      3.0621,
+      0.68691
+    ],
+    "height": 7.58528,
+    "floor": -0.08038,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Jump → Idle (wild-stag-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

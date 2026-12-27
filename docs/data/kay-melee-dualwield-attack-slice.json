@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-dualwield-attack-slice",
+  "label": {
+    "en": "Dual wield · Slash",
+    "fr": "Deux armes · Entaille",
+    "es": "Dos armas · Tajo",
+    "de": "Zwei Waffen · Hieb",
+    "it": "Due armi · Fendente",
+    "pt": "Duas armas · Corte",
+    "nl": "Twee wapens · Houw",
+    "pl": "Dwie bronie · Cięcie",
+    "ru": "Два оружия · Рубящий удар",
+    "tr": "Çift silah · Kesme",
+    "ja": "二刀流 · 斬撃",
+    "ko": "쌍수 · 베기",
+    "zh": "双持 · 斩击"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Dualwield_Attack_Slice",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.166667,
+  "channels": 21,
+  "moving": 21,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 48.3,
+  "keys": 609,
+  "fingerprint": "86d84f5e85608230b3e06cd713e9bbbed63903f8b0b62aff887f6e642fd2b644",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-dualwield-attack-slice.glb",
+      "bytes": 19616,
+      "sha256": "a66ed92b851304c5471ea1f97c5e6150e457251a4fa8e6aa87034153b1164763",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-dualwield-attack-slice.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-dualwield-attack-slice.glb",
+      "bytes": 1252072,
+      "sha256": "a42e674399ca22788a093a60f273ca94d3f958d35fe6f340ef09b8f5426be2f1",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-dualwield-attack-slice.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-dualwield-attack-slice.webp",
+      "bytes": 10118,
+      "sha256": "5bf079141f981421a16e67c8088ad1dc3d99c847b01abd46e153c406100bcb4f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-dualwield-attack-slice.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-dualwield-attack-slice.mp4",
+      "bytes": 111719,
+      "sha256": "cb9762fdb3203e41684166fe3ca24a155a7d2e4163cd66fa224f8d0e298bda73",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-dualwield-attack-slice.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02161,
+      0.91361,
+      0.39423
+    ],
+    "height": 2.13296,
+    "floor": -0.00133,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dual wield · Slash (kay-melee-dualwield-attack-slice) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-dualwield-attack-slice",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

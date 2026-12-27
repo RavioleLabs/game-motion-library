@@ -1,0 +1,97 @@
+{
+  "id": "kay-sawing",
+  "label": {
+    "en": "Saw · Repeated",
+    "fr": "Scier · Répété",
+    "es": "Serrar · Repetido",
+    "de": "Sägen · Wiederholt",
+    "it": "Segare · Ripetuto",
+    "pt": "Serrar · Repetido",
+    "nl": "Zagen · Herhaald",
+    "pl": "Piłowanie · Powtarzane",
+    "ru": "Пилить · Повтор",
+    "tr": "Testereyle kesme · Tekrarlı",
+    "ja": "のこぎりで切る · 反復",
+    "ko": "톱질 · 반복",
+    "zh": "锯木 · 重复"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Sawing",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.666667,
+  "channels": 19,
+  "moving": 19,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 17.7,
+  "keys": 323,
+  "fingerprint": "144e5198f4237fb97f3fb7cd3ae91888aba4f47d12c58b299b9beb032ac941ef",
+  "files": {
+    "motion": {
+      "path": "clips/kay-sawing.glb",
+      "bytes": 14588,
+      "sha256": "f2d8664b410b5397c2af8bc114c9b95193b7d2c52d77397fc183633d850af348",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-sawing.glb"
+    },
+    "model": {
+      "path": "models/kay-sawing.glb",
+      "bytes": 1247468,
+      "sha256": "90622ab09c2254c7d7c9b569fadc8f06c83789abba8f5661e9f6a7a527b9a69c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-sawing.glb"
+    },
+    "poster": {
+      "path": "posters/kay-sawing.webp",
+      "bytes": 9764,
+      "sha256": "5a424e1416c73cf61776834ca9f7f1896f03f9b69fbcd3895d929698ea48b95e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-sawing.webp"
+    },
+    "preview": {
+      "path": "previews/kay-sawing.mp4",
+      "bytes": 53090,
+      "sha256": "2d1211af0d729d2c0d5b4201beb6fd0323247a11b223223697eb92f40ee92af4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-sawing.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.14723,
+      0.87632,
+      0.12097
+    ],
+    "height": 2.12742,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Saw · Repeated (kay-sawing) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-sawing",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

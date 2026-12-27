@@ -1,0 +1,97 @@
+{
+  "id": "stage-sleep",
+  "label": {
+    "en": "Sleep",
+    "fr": "Dormir",
+    "es": "Dormir",
+    "de": "Schlafen",
+    "it": "Dormire",
+    "pt": "Dormir",
+    "nl": "Slapen",
+    "pl": "Sen",
+    "ru": "Сон",
+    "tr": "Uyuma",
+    "ja": "眠る",
+    "ko": "자기",
+    "zh": "睡觉"
+  },
+  "category": "daily",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Dormir",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 6.1,
+  "channels": 13,
+  "moving": 3,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.1,
+  "keys": 562,
+  "fingerprint": "09eefc7b9060a05c52dcf50cad2140cbb0d06447e3d15c76d32a4b6c0bfd62d3",
+  "files": {
+    "motion": {
+      "path": "clips/stage-sleep.glb",
+      "bytes": 12448,
+      "sha256": "6b1ac38da96f73b3e8ec2f3b309639ab9733fd32c7e0f62c1d8c3dd9a2edb510",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-sleep.glb"
+    },
+    "model": {
+      "path": "models/stage-sleep.glb",
+      "bytes": 1258280,
+      "sha256": "93a909fdd27d18a31e3da9c13e54c552334f232193ce5a4b6e6743d244980659",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-sleep.glb"
+    },
+    "poster": {
+      "path": "posters/stage-sleep.webp",
+      "bytes": 12634,
+      "sha256": "14738296e7260a5bae6af4eb54e587465aae5391ecaaed0e32d43757cc0b514e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-sleep.webp"
+    },
+    "preview": {
+      "path": "previews/stage-sleep.mp4",
+      "bytes": 41006,
+      "sha256": "715b5cc23b571460827bb0d7343d05959f0a2adf70bff1d00ba8b08c4178e489",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 146,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-sleep.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02487,
+      0.98793,
+      -0.53447
+    ],
+    "height": 1.46665,
+    "floor": 0,
+    "pitch": 0.24
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sleep (stage-sleep) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-sleep",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

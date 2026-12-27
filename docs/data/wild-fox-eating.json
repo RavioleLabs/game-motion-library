@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-eating",
+  "label": {
+    "en": "Fox · Eat",
+    "fr": "Renard · Manger",
+    "es": "Zorro · Comer",
+    "de": "Fuchs · Essen",
+    "it": "Volpe · Mangiare",
+    "pt": "Raposa · Comer",
+    "nl": "Vos · Eten",
+    "pl": "Lis · Jedzenie",
+    "ru": "Лиса · Есть",
+    "tr": "Tilki · Yeme",
+    "ja": "キツネ · 食べる",
+    "ko": "여우 · 먹기",
+    "zh": "狐狸 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 2.5,
+  "channels": 28,
+  "moving": 27,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 3,
+    "rotationDegrees": 1.228406,
+    "translation": 0.000075,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 22.6,
+  "keys": 1648,
+  "fingerprint": "da6de5d88a1fe8f3060e58684a016389eaf5e2f1b5cebba024a3bdadd19a426d",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-eating.glb",
+      "bytes": 48404,
+      "sha256": "dcfa8ad8271e3da4cd5bb0098fb1898f617ca502a9682bf43afd43be66011b4f",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-eating.glb",
+      "bytes": 248588,
+      "sha256": "c90e8149cc8ed05ddd759f3676315ac4f60b616caf1d51894c7671912f2af456",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-eating.webp",
+      "bytes": 9900,
+      "sha256": "f2c7f4ffd30d1dfe5b9c9da1bbe78eed88f563583e7a4efe294ceb7400d4e95c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-eating.mp4",
+      "bytes": 163887,
+      "sha256": "092820e85fd796b2a70e0b371a32ebd6ea751b35d56c82cd30b1635d8fd7f0d2",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 60,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-eating.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.10659,
+      1.25484,
+      -0.06071
+    ],
+    "height": 6.19737,
+    "floor": -0.00193,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Eat (wild-fox-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

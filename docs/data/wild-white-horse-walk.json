@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-walk",
+  "label": {
+    "en": "White horse · Walk",
+    "fr": "Cheval blanc · Marcher",
+    "es": "Caballo blanco · Caminar",
+    "de": "Weißes Pferd · Gehen",
+    "it": "Cavallo bianco · Camminare",
+    "pt": "Cavalo branco · Caminhar",
+    "nl": "Wit paard · Lopen",
+    "pl": "Biały koń · Chód",
+    "ru": "Белая лошадь · Ходьба",
+    "tr": "Beyaz at · Yürüme",
+    "ja": "白馬 · 歩く",
+    "ko": "백마 · 걷기",
+    "zh": "白马 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.166667,
+  "channels": 39,
+  "moving": 37,
+  "joints": 50,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.3,
+  "keys": 1075,
+  "fingerprint": "81251fc2e933a0cc1d35ccbc899c4c36f8f654e910d0b9973b921adc4031340a",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-walk.glb",
+      "bytes": 40216,
+      "sha256": "4ec47da740724a94938abe7bd59f66e8ca99141318d25455128ae8f94f955747",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-walk.glb",
+      "bytes": 275616,
+      "sha256": "fa25578c53c4107cca5b80556a11e9a1777d5e8e10604b435df115f8c3dce4e7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-walk.webp",
+      "bytes": 8540,
+      "sha256": "321bc28c9b147a972a1c3c8280093612cd5977a07d66a420a57fafa756fe9acc",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-walk.mp4",
+      "bytes": 93134,
+      "sha256": "843af6ba81ffd8e423d6ddc81922f7a35ad7004af0856dbaaccfc33cd8029ebf",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 28,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-walk.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      -0.10367,
+      2.1106,
+      0.29384
+    ],
+    "height": 6.28442,
+    "floor": -0.04316,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Walk (wild-white-horse-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

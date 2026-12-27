@@ -1,0 +1,97 @@
+{
+  "id": "stage-talk",
+  "label": {
+    "en": "Talk",
+    "fr": "Parler",
+    "es": "Hablar",
+    "de": "Sprechen",
+    "it": "Parlare",
+    "pt": "Falar",
+    "nl": "Praten",
+    "pl": "Rozmowa",
+    "ru": "Разговор",
+    "tr": "Konuşma",
+    "ja": "話す",
+    "ko": "말하기",
+    "zh": "交谈"
+  },
+  "category": "social",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Parler",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 6.4,
+  "channels": 11,
+  "moving": 9,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 13.4,
+  "keys": 1739,
+  "fingerprint": "3c17a443ca309169df78774afc73770f81cf86859990973fac132af783bbc6fe",
+  "files": {
+    "motion": {
+      "path": "clips/stage-talk.glb",
+      "bytes": 31636,
+      "sha256": "d2877d97c7dc9f4e7f48fd37e2604067208b34a062e76cf054454cc331483703",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-talk.glb"
+    },
+    "model": {
+      "path": "models/stage-talk.glb",
+      "bytes": 1274788,
+      "sha256": "15575bd9aac90bc51590fa935b8524c9a597dcd6d85467bf289661ad8657fbd9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-talk.glb"
+    },
+    "poster": {
+      "path": "posters/stage-talk.webp",
+      "bytes": 9996,
+      "sha256": "f70ac6eee64f57a8c8787081b09043e0e5639ecbb6822037cdb36e210dac547e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-talk.webp"
+    },
+    "preview": {
+      "path": "previews/stage-talk.mp4",
+      "bytes": 142298,
+      "sha256": "cc66801861f5e82f81fdbc53fd86c50ed74b8fde1cdb10aff6d1ee3a3e83d513",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 154,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-talk.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05,
+      0.908,
+      0.11289
+    ],
+    "height": 2.16094,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Talk (stage-talk) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-talk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

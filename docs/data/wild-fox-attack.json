@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-attack",
+  "label": {
+    "en": "Fox · Attack",
+    "fr": "Renard · Attaquer",
+    "es": "Zorro · Atacar",
+    "de": "Fuchs · Angriff",
+    "it": "Volpe · Attacco",
+    "pt": "Raposa · Ataque",
+    "nl": "Vos · Aanval",
+    "pl": "Lis · Atak",
+    "ru": "Лиса · Атака",
+    "tr": "Tilki · Saldırı",
+    "ja": "キツネ · 攻撃",
+    "ko": "여우 · 공격",
+    "zh": "狐狸 · 攻击"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.333333,
+  "channels": 32,
+  "moving": 26,
+  "joints": 51,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 48,
+  "keys": 864,
+  "fingerprint": "92e621f7c71e39519a981c8a2a5e25bdca2bebd1c14b8298bd8e1148256f2b5c",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-attack.glb",
+      "bytes": 36580,
+      "sha256": "6f1bf7783a608db9018bc0942484ce2e7d7c2e672aeaf40757c43660460ac59a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-attack.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-attack.glb",
+      "bytes": 236772,
+      "sha256": "f2fe7df31aa6ee99dd99ed7b02aced2de6a8100a3f9178de5fb9b33831a0a288",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-attack.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-attack.webp",
+      "bytes": 9576,
+      "sha256": "f497ef62a656d0f22b6d6b96eecefc6f0def8e88b4657a40e0650f1d59fe6f47",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-attack.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-attack.mp4",
+      "bytes": 103799,
+      "sha256": "c5643e1d4349d42faa06ddc4299bc7e8589803ac42fe0d235d3e99f70df5d96c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-attack.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.04887,
+      1.1426,
+      -0.02604
+    ],
+    "height": 6.28596,
+    "floor": -0.0162,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Attack (wild-fox-attack) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-attack",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

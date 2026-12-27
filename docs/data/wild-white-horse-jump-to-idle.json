@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-jump-to-idle",
+  "label": {
+    "en": "White horse · Jump → Idle",
+    "fr": "Cheval blanc · Sauter → Repos",
+    "es": "Caballo blanco · Saltar → Reposo",
+    "de": "Weißes Pferd · Springen → Ruhe",
+    "it": "Cavallo bianco · Saltare → Riposo",
+    "pt": "Cavalo branco · Pular → Repouso",
+    "nl": "Wit paard · Springen → Rust",
+    "pl": "Biały koń · Skok → Spoczynek",
+    "ru": "Белая лошадь · Прыжок → Покой",
+    "tr": "Beyaz at · Zıplama → Bekleme",
+    "ja": "白馬 · ジャンプ → 待機",
+    "ko": "백마 · 점프 → 대기",
+    "zh": "白马 · 跳跃 → 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump_toIdle",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.708333,
+  "channels": 45,
+  "moving": 45,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 37,
+    "rotationDegrees": 97.457567,
+    "translation": 0.012955,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 45.7,
+  "keys": 1890,
+  "fingerprint": "d5d38d35e8194f7855a33a52ad41d158186fd46870e217a3bdb720422c47f21e",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-jump-to-idle.glb",
+      "bytes": 53416,
+      "sha256": "cbd35ba5e2fe7f631cf6719852d354cb706dfc384a486c10f6252cd521128360",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-jump-to-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-jump-to-idle.glb",
+      "bytes": 288824,
+      "sha256": "0f5d7e850ba2fab69e940f0739d3827b57c216681df0b1ad3f9fd750a1323500",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-jump-to-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-jump-to-idle.webp",
+      "bytes": 7412,
+      "sha256": "42fcbd8d2885442f0fbf902348f5376824725f4cf9e8e2e07e6d5df21c0795b1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-jump-to-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-jump-to-idle.mp4",
+      "bytes": 127138,
+      "sha256": "30efc86003671d5e6409e9813f14d7e1b3856be24f5a3b0801ecb6e7f07bfbb6",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 41,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-jump-to-idle.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      0.04971,
+      2.78887,
+      0.30201
+    ],
+    "height": 8.0967,
+    "floor": -0.10554,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Jump → Idle (wild-white-horse-jump-to-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-jump-to-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

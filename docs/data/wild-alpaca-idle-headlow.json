@@ -1,0 +1,97 @@
+{
+  "id": "wild-alpaca-idle-headlow",
+  "label": {
+    "en": "Alpaca · Idle · Head lowered",
+    "fr": "Alpaga · Repos · Tête baissée",
+    "es": "Alpaca · Reposo · Cabeza baja",
+    "de": "Alpaka · Ruhe · Kopf gesenkt",
+    "it": "Alpaca · Riposo · Testa bassa",
+    "pt": "Alpaca · Repouso · Cabeça baixa",
+    "nl": "Alpaca · Rust · Kop omlaag",
+    "pl": "Alpaka · Spoczynek · Głowa w dół",
+    "ru": "Альпака · Покой · Голова опущена",
+    "tr": "Alpaka · Bekleme · Baş aşağı",
+    "ja": "アルパカ · 待機 · 頭を下げる",
+    "ko": "알파카 · 대기 · 머리 숙임",
+    "zh": "羊驼 · 待机 · 低头"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_Headlow",
+  "license": "CC0-1.0",
+  "rig": "wild-alpaca",
+  "rigHash": "8f803dc657cf9823",
+  "species": "alpaca",
+  "props": [],
+  "angle": 1.02,
+  "duration": 4.166667,
+  "channels": 23,
+  "moving": 22,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 20.5,
+  "keys": 2223,
+  "fingerprint": "9ce03b13b7495856a15a5e37c92f26dc0d9f4b563a6440e97e930c932534be22",
+  "files": {
+    "motion": {
+      "path": "clips/wild-alpaca-idle-headlow.glb",
+      "bytes": 53624,
+      "sha256": "b9906f7e5f3be23ff679b300f77248ea9c86d359156c015d4bdc812720ba4004",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-alpaca-idle-headlow.glb"
+    },
+    "model": {
+      "path": "models/wild-alpaca-idle-headlow.glb",
+      "bytes": 276236,
+      "sha256": "10a869603ff04fc21d6205ce13dd3353b7fddc841daace05e8a04a38ff6f3eef",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-alpaca-idle-headlow.glb"
+    },
+    "poster": {
+      "path": "posters/wild-alpaca-idle-headlow.webp",
+      "bytes": 11046,
+      "sha256": "6ca91c97d0acc72f144bee34eaabcedede9af1b8921800a958bd1e69e8fbdf5a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-alpaca-idle-headlow.webp"
+    },
+    "preview": {
+      "path": "previews/wild-alpaca-idle-headlow.mp4",
+      "bytes": 163882,
+      "sha256": "4a8f268c8b467760e1b44f93422531839fd6286ae3dec57a21a49544046ac8cb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 100,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-alpaca-idle-headlow.mp4"
+    }
+  },
+  "previewRig": "wild-alpaca",
+  "display": {
+    "center": [
+      -0.09431,
+      2.55884,
+      0.49114
+    ],
+    "height": 6.23756,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Alpaca · Idle · Head lowered (wild-alpaca-idle-headlow) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-alpaca-idle-headlow",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

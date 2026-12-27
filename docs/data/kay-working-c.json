@@ -1,0 +1,97 @@
+{
+  "id": "kay-working-c",
+  "label": {
+    "en": "Work · Repeated · C",
+    "fr": "Travailler · Répété · C",
+    "es": "Trabajar · Repetido · C",
+    "de": "Arbeiten · Wiederholt · C",
+    "it": "Lavorare · Ripetuto · C",
+    "pt": "Trabalhar · Repetido · C",
+    "nl": "Werken · Herhaald · C",
+    "pl": "Praca · Powtarzane · C",
+    "ru": "Работать · Повтор · C",
+    "tr": "Çalışma · Tekrarlı · C",
+    "ja": "作業 · 反復 · C",
+    "ko": "작업 · 반복 · C",
+    "zh": "工作 · 重复 · C"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Working_C",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2,
+  "channels": 21,
+  "moving": 16,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5,
+  "keys": 789,
+  "fingerprint": "4ab4a6cb3b5e4c6c64f1c830baef5035519e532aff3be42adaa585c74b3c0948",
+  "files": {
+    "motion": {
+      "path": "clips/kay-working-c.glb",
+      "bytes": 22584,
+      "sha256": "8b6c8abe8088895b511d2fa4ba2a8e009b2e24e6ef7973548c5701efe36e1e9a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-working-c.glb"
+    },
+    "model": {
+      "path": "models/kay-working-c.glb",
+      "bytes": 1257692,
+      "sha256": "0c0c2c1dfcbd7e594428a47f49d13614b050c877d6b45ffbce9c7914c791e37d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-working-c.glb"
+    },
+    "poster": {
+      "path": "posters/kay-working-c.webp",
+      "bytes": 10680,
+      "sha256": "1c313388458428f0e15616a0cb5b0dcd4ad3da88a34be339e7682c971c5c86e0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-working-c.webp"
+    },
+    "preview": {
+      "path": "previews/kay-working-c.mp4",
+      "bytes": 115091,
+      "sha256": "80fdb302d9e57a93ec623bfcf88db9e694e0f66d1ea30b10186b54d3646b2eac",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 48,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-working-c.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.02,
+      0.84965,
+      0.10581
+    ],
+    "height": 2.04156,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Work · Repeated · C (kay-working-c) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-working-c",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

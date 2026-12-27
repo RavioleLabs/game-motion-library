@@ -1,0 +1,97 @@
+{
+  "id": "stage-split-log",
+  "label": {
+    "en": "Split wood",
+    "fr": "Fendre une bûche",
+    "es": "Partir leña",
+    "de": "Holz spalten",
+    "it": "Spaccare legna",
+    "pt": "Rachar lenha",
+    "nl": "Hout kloven",
+    "pl": "Rąbanie drewna",
+    "ru": "Колоть дрова",
+    "tr": "Odun yarma",
+    "ja": "薪割り",
+    "ko": "장작 패기",
+    "zh": "劈柴"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Bûcheron",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 3.6,
+  "channels": 14,
+  "moving": 10,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 24.5,
+  "keys": 1094,
+  "fingerprint": "1725fde5e5582820338ebb05eb522900e79ee01eff5ebe5c48d45ea31812d6ad",
+  "files": {
+    "motion": {
+      "path": "clips/stage-split-log.glb",
+      "bytes": 21532,
+      "sha256": "4c869ff99e97a345f3ab960c04d5fec54821309a2a5dbd5ac71af8f5a367c51c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-split-log.glb"
+    },
+    "model": {
+      "path": "models/stage-split-log.glb",
+      "bytes": 1260148,
+      "sha256": "e7b680edd3624e88c0411cf0b3f13faf184331519992510eb4da37e9b5152fbc",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-split-log.glb"
+    },
+    "poster": {
+      "path": "posters/stage-split-log.webp",
+      "bytes": 10570,
+      "sha256": "2202917b4fc76656e4dc0005571fa3826b5bc3af4e7901bfc888d1be5825cefe",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-split-log.webp"
+    },
+    "preview": {
+      "path": "previews/stage-split-log.mp4",
+      "bytes": 111264,
+      "sha256": "aedb03cfe2d0338563f578cec3714e512a4155a499b54f9d83291472295fea77",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 86,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-split-log.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04533,
+      0.89223,
+      0.11658
+    ],
+    "height": 2.16947,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Split wood (stage-split-log) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-split-log",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

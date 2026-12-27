@@ -1,0 +1,97 @@
+{
+  "id": "wild-zebra-jump",
+  "label": {
+    "en": "Zebra · Jump",
+    "fr": "Zèbre · Sauter",
+    "es": "Cebra · Saltar",
+    "de": "Zebra · Springen",
+    "it": "Zebra · Saltare",
+    "pt": "Zebra · Pular",
+    "nl": "Zebra · Springen",
+    "pl": "Zebra · Skok",
+    "ru": "Зебра · Прыжок",
+    "tr": "Zebra · Zıplama",
+    "ja": "シマウマ · ジャンプ",
+    "ko": "얼룩말 · 점프",
+    "zh": "斑马 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-zebra",
+  "rigHash": "143b87a66b9a411f",
+  "species": "zebra",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.5,
+  "channels": 32,
+  "moving": 32,
+  "joints": 28,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 49.6,
+  "keys": 1184,
+  "fingerprint": "f67875f5d4520defde2f85e07f00b33c92ea1169e39159368863a36cafa49c00",
+  "files": {
+    "motion": {
+      "path": "clips/wild-zebra-jump.glb",
+      "bytes": 33324,
+      "sha256": "b1c883699192b7abfb19ad079c5fb7fe48e2cff222fbccdadfd19dc09887d1a3",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-zebra-jump.glb"
+    },
+    "model": {
+      "path": "r2/models/wild-zebra-jump.glb",
+      "bytes": 223696,
+      "sha256": "182c5057678f3ee2b1ddf2e26f3211840fbd9f402632fcb12611927abc9ea393",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/models/wild-zebra-jump.glb"
+    },
+    "poster": {
+      "path": "r2/posters/wild-zebra-jump.webp",
+      "bytes": 15806,
+      "sha256": "6afcff57c8bb20462dd84032bee5b5b1ccf311b53b80c183842f074d1d16f66c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/posters/wild-zebra-jump.webp"
+    },
+    "preview": {
+      "path": "r2/previews/wild-zebra-jump.mp4",
+      "bytes": 218763,
+      "sha256": "b48dcb3c1f32769a830971e7042b6efbfa526c540e58772f9305658815c94f0f",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 36,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/r2/previews/wild-zebra-jump.mp4"
+    }
+  },
+  "previewRig": "wild-zebra",
+  "display": {
+    "center": [
+      -0.28138,
+      3.04216,
+      0.05357
+    ],
+    "height": 12.49487,
+    "floor": -0.1809,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Zebra · Jump (wild-zebra-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-zebra-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ual-idle-talking-phone-loop",
+  "label": {
+    "en": "Talk · Phone",
+    "fr": "Parler · Téléphone",
+    "es": "Hablar · Teléfono",
+    "de": "Sprechen · Telefon",
+    "it": "Parlare · Telefono",
+    "pt": "Falar · Telefone",
+    "nl": "Praten · Telefoon",
+    "pl": "Rozmowa · Telefon",
+    "ru": "Разговор · Телефон",
+    "tr": "Konuşma · Telefon",
+    "ja": "話す · 電話",
+    "ko": "말하기 · 전화",
+    "zh": "交谈 · 电话"
+  },
+  "category": "social",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Idle_TalkingPhone_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.933333,
+  "channels": 48,
+  "moving": 27,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 11.4,
+  "keys": 3480,
+  "fingerprint": "aa7b1c362f00e5cd23fd6632e1ddc0d718a4cb13da460298d28d50e0ea061cdc",
+  "files": {
+    "motion": {
+      "path": "clips/ual-idle-talking-phone-loop.glb",
+      "bytes": 81256,
+      "sha256": "fb205798922ec74c6557213115747a9af48f8c4eb01f84c29838d22ef94f0b3d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-idle-talking-phone-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-idle-talking-phone-loop.glb",
+      "bytes": 1297524,
+      "sha256": "25cff816e072862739329e43c52810d254ea7cd3358c2d50bf63dd5fc3fa4dd2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-idle-talking-phone-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-idle-talking-phone-loop.webp",
+      "bytes": 9480,
+      "sha256": "46405008695867cda634364d67234e98e168b68d56cc31459a1fec5711b49f17",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-idle-talking-phone-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-idle-talking-phone-loop.mp4",
+      "bytes": 127201,
+      "sha256": "2c05e9dec852a6c3ff724366a07de5ea4bd09e4de5d6d9cf480c9b20e76e046a",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 70,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-idle-talking-phone-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.05601,
+      0.85254,
+      -0.00649
+    ],
+    "height": 2.13986,
+    "floor": -0.01517,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Talk · Phone (ual-idle-talking-phone-loop) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-idle-talking-phone-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

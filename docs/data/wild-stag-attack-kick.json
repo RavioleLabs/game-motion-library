@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-attack-kick",
+  "label": {
+    "en": "Stag · Kick",
+    "fr": "Cerf · Coup de pied",
+    "es": "Ciervo · Patada",
+    "de": "Hirsch · Tritt",
+    "it": "Cervo · Calcio",
+    "pt": "Veado · Chute",
+    "nl": "Hert · Trap",
+    "pl": "Jeleń · Kopnięcie",
+    "ru": "Олень · Удар ногой",
+    "tr": "Geyik · Tekme",
+    "ja": "雄鹿 · キック",
+    "ko": "수사슴 · 발차기",
+    "zh": "雄鹿 · 踢腿"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Kick",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.791667,
+  "channels": 28,
+  "moving": 28,
+  "joints": 38,
+  "endpoints": {
+    "match": false,
+    "failing": 13,
+    "rotationDegrees": 7.33053,
+    "translation": 0.0004,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 61.7,
+  "keys": 560,
+  "fingerprint": "a9237ce8cf611bc3744213fca561775837710416215b6235bf29d1a41bd0f61d",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-attack-kick.glb",
+      "bytes": 26836,
+      "sha256": "4937ac811e5fb7ba045046e3ecec87eecd2d3cb1bab4ccbe599fa6bd4756e871",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-attack-kick.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-attack-kick.glb",
+      "bytes": 337196,
+      "sha256": "6ad536f845a06882ec232ae8cdf2baad52fe7d878c06196bc8acded8f6d78a64",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-attack-kick.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-attack-kick.webp",
+      "bytes": 11866,
+      "sha256": "51487674d7241fc9451cb7fa4c833d17748f6352a7004d7cd79c4f1e5228a236",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-attack-kick.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-attack-kick.mp4",
+      "bytes": 93644,
+      "sha256": "c5ec62cdf241593ed4243d5a1288c60ae63cfd4d328ece6adf9525f8bce16e03",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-attack-kick.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      0.12828,
+      2.78286,
+      0.27292
+    ],
+    "height": 8.11786,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Kick (wild-stag-attack-kick) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-attack-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-running-b",
+  "label": {
+    "en": "Run · B",
+    "fr": "Courir · B",
+    "es": "Correr · B",
+    "de": "Laufen · B",
+    "it": "Correre · B",
+    "pt": "Correr · B",
+    "nl": "Rennen · B",
+    "pl": "Bieg · B",
+    "ru": "Бег · B",
+    "tr": "Koşma · B",
+    "ja": "走る · B",
+    "ko": "달리기 · B",
+    "zh": "跑步 · B"
+  },
+  "category": "locomotion",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Running_B",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 0.791667,
+  "channels": 31,
+  "moving": 25,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 7,
+    "rotationDegrees": 5.165788,
+    "translation": 0.001077,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 89.9,
+  "keys": 506,
+  "fingerprint": "fcbb97caf0e2a71f82049683ea33c2ead07de8f9aba7c0cdc76a689a35bc3f7b",
+  "files": {
+    "motion": {
+      "path": "clips/kay-running-b.glb",
+      "bytes": 19856,
+      "sha256": "b70b24bdff2dbb1379a0debcd09981b8e2319456efb6f49af46869785f33d33f",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-running-b.glb"
+    },
+    "model": {
+      "path": "models/kay-running-b.glb",
+      "bytes": 1248688,
+      "sha256": "553d174f82366caef2c4f2c15e9158fe0e646358dba28d09b49c342322ba2d15",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-running-b.glb"
+    },
+    "poster": {
+      "path": "posters/kay-running-b.webp",
+      "bytes": 10310,
+      "sha256": "98670559021d5323cb6e16c0231e1d85f87433cdf1738d17f375883f526d629b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-running-b.webp"
+    },
+    "preview": {
+      "path": "previews/kay-running-b.mp4",
+      "bytes": 88929,
+      "sha256": "07f171c8e881a6f440206e05ebfa83350e5e951bb3cc66b7ac682422c8c8d527",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-running-b.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.03445,
+      0.84276,
+      0.01976
+    ],
+    "height": 2.34294,
+    "floor": -0.15073,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Run · B (kay-running-b) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-running-b",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

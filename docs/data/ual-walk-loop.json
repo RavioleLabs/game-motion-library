@@ -1,0 +1,97 @@
+{
+  "id": "ual-walk-loop",
+  "label": {
+    "en": "Walk",
+    "fr": "Marcher",
+    "es": "Caminar",
+    "de": "Gehen",
+    "it": "Camminare",
+    "pt": "Caminhar",
+    "nl": "Lopen",
+    "pl": "Chód",
+    "ru": "Ходьба",
+    "tr": "Yürüme",
+    "ja": "歩く",
+    "ko": "걷기",
+    "zh": "行走"
+  },
+  "category": "locomotion",
+  "collection": "ual1",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 1",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "sourceClip": "Walk_Loop",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 1.333333,
+  "channels": 52,
+  "moving": 22,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 12.8,
+  "keys": 972,
+  "fingerprint": "5e8276378a08aafdff0178923d0cd38ffc1c6c253c5909cb4eee9ec260b0da2b",
+  "files": {
+    "motion": {
+      "path": "clips/ual-walk-loop.glb",
+      "bytes": 41896,
+      "sha256": "7e897f8f1320f6963c5df2d999691a121cc451682cb7c9dddb82c030c5bb3ddc",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-walk-loop.glb"
+    },
+    "model": {
+      "path": "models/ual-walk-loop.glb",
+      "bytes": 1258164,
+      "sha256": "526fd04eb9dc012d5cd120d41aa3a8b0e1fb19e7429d5ef71864c74b66d3139c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-walk-loop.glb"
+    },
+    "poster": {
+      "path": "posters/ual-walk-loop.webp",
+      "bytes": 8610,
+      "sha256": "b9be8d603554c079e9cf5c7d6d4d27e43f9aa903740a7fc1a357db62a6c11163",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-walk-loop.webp"
+    },
+    "preview": {
+      "path": "previews/ual-walk-loop.mp4",
+      "bytes": 112465,
+      "sha256": "a77b7c3eff7b0b93d0c8707051e32e8a761d628040bfcb830eb072e73ab818da",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 32,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-walk-loop.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.01013,
+      0.88123,
+      0.02849
+    ],
+    "height": 2.14676,
+    "floor": -0.02243,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Walk (ual-walk-loop) · Quaternius, Universal Animation Library 1, https://quaternius.com/packs/universalanimationlibrary.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-walk-loop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

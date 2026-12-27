@@ -1,0 +1,97 @@
+{
+  "id": "dance-electro",
+  "label": {
+    "en": "Electro dance",
+    "fr": "Danse électro",
+    "es": "Baile electro",
+    "de": "Elektrotanz",
+    "it": "Danza electro",
+    "pt": "Dança eletrônica",
+    "nl": "Electrodans",
+    "pl": "Taniec elektro",
+    "ru": "Электродэнс",
+    "tr": "Elektro dans",
+    "ja": "エレクトロダンス",
+    "ko": "일렉트로 댄스",
+    "zh": "电子舞"
+  },
+  "category": "dance",
+  "collection": "dance",
+  "author": "RavioleLabs",
+  "sourceTitle": "Dance",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "electro",
+  "license": "CC-BY-4.0",
+  "rig": "biped-16",
+  "rigHash": "74d932008738f2dd",
+  "species": null,
+  "props": [],
+  "angle": 0.38,
+  "duration": 4,
+  "channels": 16,
+  "moving": 16,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 43.6,
+  "keys": 3088,
+  "fingerprint": "26daec399bade4d9cf897978f55eccec999ccd5d22aecda988961aea9c6db0ce",
+  "files": {
+    "motion": {
+      "path": "clips/dance-electro.glb",
+      "bytes": 54152,
+      "sha256": "218ce3f44d5bf321a087269b442147b7b070d44bd137f8a59a5e98014cfea4bb",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/dance-electro.glb"
+    },
+    "model": {
+      "path": "models/dance-electro.glb",
+      "bytes": 1277896,
+      "sha256": "7b155e2fe2ac32a42efcc15666106245345c6b71ec2d525823f48024cd6b9fae",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/dance-electro.glb"
+    },
+    "poster": {
+      "path": "posters/dance-electro.webp",
+      "bytes": 9102,
+      "sha256": "0663fe5c4bfbe6088f7d5e5f282fd101b5a4ea045be2b6b827f9b8a80b4448c1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/dance-electro.webp"
+    },
+    "preview": {
+      "path": "previews/dance-electro.mp4",
+      "bytes": 321172,
+      "sha256": "a5b0dbe0568ea8f3065f46f6f3ccbe009a25f41bf8069ad5632b8617001da1aa",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 96,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-electro.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.12247,
+      0.9879,
+      0.07855
+    ],
+    "height": 2.34839,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Electro dance (dance-electro) · RavioleLabs, Dance, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=dance-electro",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

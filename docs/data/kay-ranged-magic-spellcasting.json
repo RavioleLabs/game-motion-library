@@ -1,0 +1,97 @@
+{
+  "id": "kay-ranged-magic-spellcasting",
+  "label": {
+    "en": "Cast a spell",
+    "fr": "Lancer un sort",
+    "es": "Lanzar hechizo",
+    "de": "Zaubern",
+    "it": "Lanciare un incantesimo",
+    "pt": "Lançar feitiço",
+    "nl": "Spreuk uitspreken",
+    "pl": "Rzucanie zaklęcia",
+    "ru": "Заклинание",
+    "tr": "Büyü yapma",
+    "ja": "詠唱",
+    "ko": "주문 시전",
+    "zh": "施法"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Ranged_Magic_Spellcasting",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.666667,
+  "channels": 22,
+  "moving": 15,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 6.9,
+  "keys": 262,
+  "fingerprint": "efd70ba6b231766869e7dae1607c91bbec0c9696c193cbded98cf5cd56432348",
+  "files": {
+    "motion": {
+      "path": "clips/kay-ranged-magic-spellcasting.glb",
+      "bytes": 14368,
+      "sha256": "f30cfcc98dd0df48cacb25dc9fea1f3c9dff8cc3637ed85597cea7fac071d875",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-ranged-magic-spellcasting.glb"
+    },
+    "model": {
+      "path": "models/kay-ranged-magic-spellcasting.glb",
+      "bytes": 1244784,
+      "sha256": "68ff8653051b4cb260e2333020363d5d71917031fd70e99dce6ce21d4165d04d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-ranged-magic-spellcasting.glb"
+    },
+    "poster": {
+      "path": "posters/kay-ranged-magic-spellcasting.webp",
+      "bytes": 10362,
+      "sha256": "b9bdbbbf916e33b597ec088bc3662febe7995787d50c6a9aefe61e71ac6b4669",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-ranged-magic-spellcasting.webp"
+    },
+    "preview": {
+      "path": "previews/kay-ranged-magic-spellcasting.mp4",
+      "bytes": 44072,
+      "sha256": "bce6296e3ac3a5cbf9156f159ff86b654b3279995995522702c86b12b2c02e77",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-ranged-magic-spellcasting.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01614,
+      0.89861,
+      0.06424
+    ],
+    "height": 2.13501,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Cast a spell (kay-ranged-magic-spellcasting) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-ranged-magic-spellcasting",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

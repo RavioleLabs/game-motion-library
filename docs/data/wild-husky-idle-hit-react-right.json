@@ -1,0 +1,97 @@
+{
+  "id": "wild-husky-idle-hit-react-right",
+  "label": {
+    "en": "Husky · Hit reaction · Right",
+    "fr": "Husky · Réaction à un choc · Droite",
+    "es": "Husky · Reacción al golpe · Derecha",
+    "de": "Husky · Trefferreaktion · Rechts",
+    "it": "Husky · Reazione al colpo · Destra",
+    "pt": "Husky · Reação ao golpe · Direita",
+    "nl": "Husky · Trefferreactie · Rechts",
+    "pl": "Husky · Reakcja na cios · Prawo",
+    "ru": "Хаски · Реакция на удар · Вправо",
+    "tr": "Husky · Darbe tepkisi · Sağ",
+    "ja": "ハスキー · 被弾 · 右",
+    "ko": "허스키 · 피격 · 오른쪽",
+    "zh": "哈士奇 · 受击 · 右"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_HitReact_Right",
+  "license": "CC0-1.0",
+  "rig": "wild-husky",
+  "rigHash": "e19266f3f9cc1c76",
+  "species": "husky",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.666667,
+  "channels": 29,
+  "moving": 25,
+  "joints": 49,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 15,
+  "keys": 429,
+  "fingerprint": "0020b4f101b3a363b98cb540d3912c0ca11d46cd09fd8c6d2210b847d86bc3e5",
+  "files": {
+    "motion": {
+      "path": "clips/wild-husky-idle-hit-react-right.glb",
+      "bytes": 28700,
+      "sha256": "c182dff93c42eb97c6c967be37242206b0d78159744036b6ee3e0f9604e60cd0",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-husky-idle-hit-react-right.glb"
+    },
+    "model": {
+      "path": "models/wild-husky-idle-hit-react-right.glb",
+      "bytes": 236344,
+      "sha256": "adf4ccdd3215a994644a34d7d93349b2b2046109526a0f6a2b3038703598ae7f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-husky-idle-hit-react-right.glb"
+    },
+    "poster": {
+      "path": "posters/wild-husky-idle-hit-react-right.webp",
+      "bytes": 10238,
+      "sha256": "e00d9db5e67a8ca2be288a223f4b70c31be6388252239545be8ec12431252fcb",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-husky-idle-hit-react-right.webp"
+    },
+    "preview": {
+      "path": "previews/wild-husky-idle-hit-react-right.mp4",
+      "bytes": 61200,
+      "sha256": "9fc2b219a8a7792d445bea593ddf00757f6350529902dea8c0d443a326d65d39",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 16,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-husky-idle-hit-react-right.mp4"
+    }
+  },
+  "previewRig": "wild-husky",
+  "display": {
+    "center": [
+      0.0591,
+      1.5498,
+      0.23953
+    ],
+    "height": 4.52814,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Husky · Hit reaction · Right (wild-husky-idle-hit-react-right) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-husky-idle-hit-react-right",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "studio-dine",
+  "label": {
+    "en": "Dine at a table",
+    "fr": "Manger à table",
+    "es": "Comer a la mesa",
+    "de": "Am Tisch essen",
+    "it": "Mangiare a tavola",
+    "pt": "Comer à mesa",
+    "nl": "Aan tafel eten",
+    "pl": "Posiłek przy stole",
+    "ru": "Есть за столом",
+    "tr": "Masada yemek",
+    "ja": "食卓で食べる",
+    "ko": "식탁에서 먹기",
+    "zh": "用餐"
+  },
+  "category": "daily",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "À table",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "fork",
+    "table",
+    "stool"
+  ],
+  "angle": 0.62,
+  "duration": 4.8,
+  "channels": 45,
+  "moving": 15,
+  "joints": 53,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 3,
+  "keys": 2205,
+  "fingerprint": "c4e598da982f2be92576bd4bcefc095c1aee6e8f7e49c656b52e3ff44d50c1f6",
+  "files": {
+    "motion": {
+      "path": "clips/studio-dine.glb",
+      "bytes": 54536,
+      "sha256": "20f4839a1d522c8d37b09af2a760cdf0f8e82b8b9421c5a8a580634b9b2ceff6",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-dine.glb"
+    },
+    "model": {
+      "path": "models/studio-dine.glb",
+      "bytes": 1344732,
+      "sha256": "8ba53642acc2bbaccc211c8d1dc918ab72e47bc7869a2f54f3f07ed3a9b13a44",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-dine.glb"
+    },
+    "poster": {
+      "path": "posters/studio-dine.webp",
+      "bytes": 13656,
+      "sha256": "3e9527e18c90bd2f7176c0ac0119a599b56d385bc1c0d5407c9b087ce43a63f4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-dine.webp"
+    },
+    "preview": {
+      "path": "previews/studio-dine.mp4",
+      "bytes": 94773,
+      "sha256": "a7f9710b4f63a13c09d6b5ce1aa9a7929345025817a8b4cbe08ccb9f4ad706ad",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 115,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-dine.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.06661,
+      0.82298,
+      0.432
+    ],
+    "height": 2.07854,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dine at a table (studio-dine) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-dine",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

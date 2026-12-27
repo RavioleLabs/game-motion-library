@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-dualwield-attack-stab",
+  "label": {
+    "en": "Dual wield · Thrust",
+    "fr": "Deux armes · Estoc",
+    "es": "Dos armas · Estocada",
+    "de": "Zwei Waffen · Stich",
+    "it": "Due armi · Affondo",
+    "pt": "Duas armas · Estocada",
+    "nl": "Twee wapens · Steek",
+    "pl": "Dwie bronie · Pchnięcie",
+    "ru": "Два оружия · Укол",
+    "tr": "Çift silah · Saplama",
+    "ja": "二刀流 · 突き",
+    "ko": "쌍수 · 찌르기",
+    "zh": "双持 · 刺击"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_Dualwield_Attack_Stab",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.583333,
+  "channels": 25,
+  "moving": 23,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.381165,
+    "translation": 0.000225,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 58.2,
+  "keys": 899,
+  "fingerprint": "0872d52e72425d3947f2163bcefa7ffe1796642c8e4744135cba112b974cdbdc",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-dualwield-attack-stab.glb",
+      "bytes": 24928,
+      "sha256": "d85a590b969e9bd0097d3e0bcb1e2eb38114d8f998c00d37cd4d725cea8dc4fe",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-dualwield-attack-stab.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-dualwield-attack-stab.glb",
+      "bytes": 1255716,
+      "sha256": "dca89174c2fd66c02f7855e2145818e8a33efda55a513db122f2c271e703e64a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-dualwield-attack-stab.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-dualwield-attack-stab.webp",
+      "bytes": 9238,
+      "sha256": "65773d05de8caed96f1445eb9488deef5330dc09000278d92e419eb9291067ec",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-dualwield-attack-stab.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-dualwield-attack-stab.mp4",
+      "bytes": 124400,
+      "sha256": "2b381ddffae428ceda24482ea6ea53e9fcf9f2bbbbd6c463432ce4920e2eed43",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 38,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-dualwield-attack-stab.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05701,
+      0.88659,
+      -0.0313
+    ],
+    "height": 2.12975,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Dual wield · Thrust (kay-melee-dualwield-attack-stab) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-dualwield-attack-stab",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

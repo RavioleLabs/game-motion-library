@@ -1,0 +1,97 @@
+{
+  "id": "craft-read",
+  "label": {
+    "en": "Read",
+    "fr": "Lire",
+    "es": "Leer",
+    "de": "Lesen",
+    "it": "Leggere",
+    "pt": "Ler",
+    "nl": "Lezen",
+    "pl": "Czytanie",
+    "ru": "Читать",
+    "tr": "Okuma",
+    "ja": "読む",
+    "ko": "읽기",
+    "zh": "阅读"
+  },
+  "category": "daily",
+  "collection": "craft",
+  "author": "RavioleLabs",
+  "sourceTitle": "Craft",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Lire",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 8.6,
+  "channels": 11,
+  "moving": 7,
+  "joints": 16,
+  "endpoints": {
+    "match": false,
+    "failing": 3,
+    "rotationDegrees": 1.560244,
+    "translation": 0.013691,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 10.9,
+  "keys": 1817,
+  "fingerprint": "1f8e196c02d2936ccf319cfb73857f5e7578e61ff5715ca8de2c7c45c907803d",
+  "files": {
+    "motion": {
+      "path": "clips/craft-read.glb",
+      "bytes": 32880,
+      "sha256": "5ba678effe8df56695929ae52ef1522a238d0aec3064d501f79b537d8de79673",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/craft-read.glb"
+    },
+    "model": {
+      "path": "models/craft-read.glb",
+      "bytes": 1278408,
+      "sha256": "81700d0c9935a4d8f7f1fa420e0392513a7176ee41bc08c44cd239616e87f518",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/craft-read.glb"
+    },
+    "poster": {
+      "path": "posters/craft-read.webp",
+      "bytes": 11862,
+      "sha256": "0149d709b2d0dcea5cb6a33dd0d1f8beb1f5fb8bca85d19c96ba9d3dc28a443d",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/craft-read.webp"
+    },
+    "preview": {
+      "path": "previews/craft-read.mp4",
+      "bytes": 194463,
+      "sha256": "128b1c7e5f8c009a5c7098e67f5dc96466fd0b3ec570c2d6edf4af95b6677164",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 206,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/craft-read.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.01436,
+      0.70469,
+      0.22445
+    ],
+    "height": 1.73656,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Read (craft-read) · RavioleLabs, Craft, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=craft-read",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

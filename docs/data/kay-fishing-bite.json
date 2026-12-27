@@ -1,0 +1,97 @@
+{
+  "id": "kay-fishing-bite",
+  "label": {
+    "en": "Fish · Bite",
+    "fr": "Pêcher · Touche",
+    "es": "Pescar · Picada",
+    "de": "Angeln · Biss",
+    "it": "Pescare · Abboccata",
+    "pt": "Pescar · Fisgada",
+    "nl": "Vissen · Beet",
+    "pl": "Łowienie ryb · Branie",
+    "ru": "Рыбачить · Поклёвка",
+    "tr": "Balık tutma · Isırma",
+    "ja": "釣り · アタリ",
+    "ko": "낚시 · 입질",
+    "zh": "钓鱼 · 咬钩"
+  },
+  "category": "work",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Fishing_Bite",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 2.208333,
+  "channels": 25,
+  "moving": 20,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.063533,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 16.3,
+  "keys": 1085,
+  "fingerprint": "a189a9c2168e9d3421c286cb939fb0a97f7e54e804474a8e0c4e5aad47ce209b",
+  "files": {
+    "motion": {
+      "path": "clips/kay-fishing-bite.glb",
+      "bytes": 28172,
+      "sha256": "e1432951d22cfa5a59a4616d1731a65f16b89f4d980dc9c67ba6dff631a1cf6d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-fishing-bite.glb"
+    },
+    "model": {
+      "path": "models/kay-fishing-bite.glb",
+      "bytes": 1261480,
+      "sha256": "3014615b1ec26539d466022119d8d7d2cffae6249f305b064e7f2b7653741cad",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-fishing-bite.glb"
+    },
+    "poster": {
+      "path": "posters/kay-fishing-bite.webp",
+      "bytes": 9316,
+      "sha256": "8e7881b8c3ed8b38b0d1cc58d1b805acddd575e46b0f8d09f8e4acefbcb84d41",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-fishing-bite.webp"
+    },
+    "preview": {
+      "path": "previews/kay-fishing-bite.mp4",
+      "bytes": 121551,
+      "sha256": "dc09bd946b39288b5ed440d753533125d446a78fe9500858a5134fa5f0893472",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 53,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-fishing-bite.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03734,
+      0.90342,
+      0.20339
+    ],
+    "height": 2.13509,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fish · Bite (kay-fishing-bite) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-fishing-bite",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

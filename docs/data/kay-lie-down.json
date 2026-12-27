@@ -1,0 +1,97 @@
+{
+  "id": "kay-lie-down",
+  "label": {
+    "en": "Lie down",
+    "fr": "S’allonger",
+    "es": "Tumbarse",
+    "de": "Hinlegen",
+    "it": "Sdraiarsi",
+    "pt": "Deitar",
+    "nl": "Gaan liggen",
+    "pl": "Położenie się",
+    "ru": "Лечь",
+    "tr": "Uzanma",
+    "ja": "横になる",
+    "ko": "눕기",
+    "zh": "躺下"
+  },
+  "category": "daily",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Lie_Down",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3,
+  "channels": 31,
+  "moving": 28,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 24,
+    "rotationDegrees": 119.178033,
+    "translation": 0.149312,
+    "scale": 0.000003
+  },
+  "maxRotationStepDegrees": 25.3,
+  "keys": 1976,
+  "fingerprint": "af965ddf462a317c23126c2707dde7b78772df0b68e1f990906162dc6b44b677",
+  "files": {
+    "motion": {
+      "path": "clips/kay-lie-down.glb",
+      "bytes": 42136,
+      "sha256": "b4d773de4620ca4febd646ea495914a06f7e6981a34a49e4699f9583fd0a3ed4",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-lie-down.glb"
+    },
+    "model": {
+      "path": "models/kay-lie-down.glb",
+      "bytes": 1268752,
+      "sha256": "0e47b6b0836cdaec154a373d5deada0faa4ec842181aed67fe094bf48686ffda",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-lie-down.glb"
+    },
+    "poster": {
+      "path": "posters/kay-lie-down.webp",
+      "bytes": 9910,
+      "sha256": "07b07d6b4988426aeb47d37a10a3e04dc4f0a7e674ad7920fc58a872a775aced",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-lie-down.webp"
+    },
+    "preview": {
+      "path": "previews/kay-lie-down.mp4",
+      "bytes": 213201,
+      "sha256": "f11a6c7df15aacde75f095976f37f1dea9f903776fda335713274cbe75c2bb16",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 72,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-lie-down.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.05422,
+      0.8559,
+      0.136
+    ],
+    "height": 2.22762,
+    "floor": -0.10388,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Lie down (kay-lie-down) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-lie-down",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

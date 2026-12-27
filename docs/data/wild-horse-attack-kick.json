@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-attack-kick",
+  "label": {
+    "en": "Horse · Kick",
+    "fr": "Cheval · Coup de pied",
+    "es": "Caballo · Patada",
+    "de": "Pferd · Tritt",
+    "it": "Cavallo · Calcio",
+    "pt": "Cavalo · Chute",
+    "nl": "Paard · Trap",
+    "pl": "Koń · Kopnięcie",
+    "ru": "Лошадь · Удар ногой",
+    "tr": "At · Tekme",
+    "ja": "馬 · キック",
+    "ko": "말 · 발차기",
+    "zh": "马 · 踢腿"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Attack_Kick",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 36,
+  "moving": 35,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 13,
+    "rotationDegrees": 8.971298,
+    "translation": 0.000358,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 52.6,
+  "keys": 876,
+  "fingerprint": "ece28ba63c68494fee989ac2449ba4c10845b72f77917beaeabb9d44326595a0",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-attack-kick.glb",
+      "bytes": 36848,
+      "sha256": "9366a6e8247cb175335f4f57378a11d61acf72fcc23a48a6a24137fd05541ba6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-attack-kick.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-attack-kick.glb",
+      "bytes": 273316,
+      "sha256": "18fd700b3b9d14a6a935dc86666e9052cd6c298733da66f584a961f41a60973f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-attack-kick.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-attack-kick.webp",
+      "bytes": 10414,
+      "sha256": "77859f0f797ef1b73e8f23df1460ee6db80e57de97386e001fd0ca9b38c98487",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-attack-kick.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-attack-kick.mp4",
+      "bytes": 96592,
+      "sha256": "36734ed688515518a61fb47cf50b8a41e2d2b7a19e2e256959b181b46449f301",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-attack-kick.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      0.04996,
+      2.19213,
+      -0.12257
+    ],
+    "height": 8.02569,
+    "floor": -0.01122,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Kick (wild-horse-attack-kick) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-attack-kick",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

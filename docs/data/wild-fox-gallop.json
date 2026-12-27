@@ -1,0 +1,97 @@
+{
+  "id": "wild-fox-gallop",
+  "label": {
+    "en": "Fox · Gallop",
+    "fr": "Renard · Galoper",
+    "es": "Zorro · Galopar",
+    "de": "Fuchs · Galopp",
+    "it": "Volpe · Galoppo",
+    "pt": "Raposa · Galope",
+    "nl": "Vos · Galop",
+    "pl": "Lis · Galop",
+    "ru": "Лиса · Галоп",
+    "tr": "Tilki · Dörtnala",
+    "ja": "キツネ · ギャロップ",
+    "ko": "여우 · 전력 질주",
+    "zh": "狐狸 · 疾驰"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Gallop",
+  "license": "CC0-1.0",
+  "rig": "wild-fox",
+  "rigHash": "5403e9f34fe0c14f",
+  "species": "fox",
+  "props": [],
+  "angle": 1.02,
+  "duration": 0.541667,
+  "channels": 45,
+  "moving": 42,
+  "joints": 51,
+  "endpoints": {
+    "match": false,
+    "failing": 17,
+    "rotationDegrees": 27.324594,
+    "translation": 0.002347,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 84.3,
+  "keys": 591,
+  "fingerprint": "b96f098d9648be69cbc23dffe0f8441506a29b640c28379e5a3ca05cbf000748",
+  "files": {
+    "motion": {
+      "path": "clips/wild-fox-gallop.glb",
+      "bytes": 35112,
+      "sha256": "1ebd3397d25a4907ef750a956df3222713545ed4c49e3b4281b274985e9260f0",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-fox-gallop.glb"
+    },
+    "model": {
+      "path": "models/wild-fox-gallop.glb",
+      "bytes": 235364,
+      "sha256": "7a504286e2bf1b69a2f5da79535e232afd379b071cbf464adcd68bf1802cf4a3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-fox-gallop.glb"
+    },
+    "poster": {
+      "path": "posters/wild-fox-gallop.webp",
+      "bytes": 10090,
+      "sha256": "e2c6e4c47b68075145c2c8eec74a3975bf3bd54992d7a4dad764ccae6bae7721",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-fox-gallop.webp"
+    },
+    "preview": {
+      "path": "previews/wild-fox-gallop.mp4",
+      "bytes": 67259,
+      "sha256": "b9a8a56aeb398375f9622a5dfa8f3b79dea567e5d39b157c658f49d3a36894b0",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-fox-gallop.mp4"
+    }
+  },
+  "previewRig": "wild-fox",
+  "display": {
+    "center": [
+      0.12289,
+      1.50923,
+      0.12381
+    ],
+    "height": 5.87559,
+    "floor": -0.04103,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Fox · Gallop (wild-fox-gallop) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-fox-gallop",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

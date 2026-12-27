@@ -1,0 +1,97 @@
+{
+  "id": "kay-running-strafe-left",
+  "label": {
+    "en": "Run · Strafe · Left",
+    "fr": "Courir · Pas de côté · Gauche",
+    "es": "Correr · Paso lateral · Izquierda",
+    "de": "Laufen · Seitwärtsschritt · Links",
+    "it": "Correre · Passo laterale · Sinistra",
+    "pt": "Correr · Passo lateral · Esquerda",
+    "nl": "Rennen · Zijpas · Links",
+    "pl": "Bieg · Krok w bok · Lewo",
+    "ru": "Бег · Шаг вбок · Влево",
+    "tr": "Koşma · Yan adım · Sol",
+    "ja": "走る · 横移動 · 左",
+    "ko": "달리기 · 옆걸음 · 왼쪽",
+    "zh": "跑步 · 横移 · 左"
+  },
+  "category": "agility",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Running_Strafe_Left",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": -1.03,
+  "duration": 0.791667,
+  "channels": 30,
+  "moving": 25,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 3,
+    "rotationDegrees": 3.534153,
+    "translation": 0.000167,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 41,
+  "keys": 505,
+  "fingerprint": "99bc11ffa44a7f1168b9f0dd0518f002aef74d076e43c65e5029963026131269",
+  "files": {
+    "motion": {
+      "path": "clips/kay-running-strafe-left.glb",
+      "bytes": 19648,
+      "sha256": "3343788a55a2011df8b41ab431aee9bf8d1b3aa084425dc192783b03db5393ef",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-running-strafe-left.glb"
+    },
+    "model": {
+      "path": "models/kay-running-strafe-left.glb",
+      "bytes": 1248708,
+      "sha256": "fd9fa39c2bab25752affd42a4d9d50131b3e631eff48ae953b8b5ef242f8f64d",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-running-strafe-left.glb"
+    },
+    "poster": {
+      "path": "posters/kay-running-strafe-left.webp",
+      "bytes": 10044,
+      "sha256": "036f4a4a4796dc9adafeeec98f6f41343320648ed1710f1457698d46473bb092",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-running-strafe-left.webp"
+    },
+    "preview": {
+      "path": "previews/kay-running-strafe-left.mp4",
+      "bytes": 82458,
+      "sha256": "29845bf8bca7117daa70a1ec2d50edb66e8628d4e093d7ccde6d04c030feb068",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 19,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-running-strafe-left.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.03382,
+      0.87869,
+      -0.00091
+    ],
+    "height": 2.08665,
+    "floor": -0.00608,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Run · Strafe · Left (kay-running-strafe-left) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-running-strafe-left",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

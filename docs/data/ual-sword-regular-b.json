@@ -1,0 +1,97 @@
+{
+  "id": "ual-sword-regular-b",
+  "label": {
+    "en": "Sword · B",
+    "fr": "Épée · B",
+    "es": "Espada · B",
+    "de": "Schwert · B",
+    "it": "Spada · B",
+    "pt": "Espada · B",
+    "nl": "Zwaard · B",
+    "pl": "Miecz · B",
+    "ru": "Меч · B",
+    "tr": "Kılıç · B",
+    "ja": "剣 · B",
+    "ko": "검 · B",
+    "zh": "剑 · B"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Sword_Regular_B",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.533333,
+  "channels": 52,
+  "moving": 37,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 36,
+    "rotationDegrees": 140.690129,
+    "translation": 0.052585,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 64.2,
+  "keys": 820,
+  "fingerprint": "0261d94314fb55eb99bedf345bdaefbaa371a6aa901c36d4af8c94fa0ef3a18e",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sword-regular-b.glb",
+      "bytes": 39428,
+      "sha256": "c5bc5837515e0eb795fa935ddbc6fb98afeb955d0c674c2ea43af6c5e14e0222",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sword-regular-b.glb"
+    },
+    "model": {
+      "path": "models/ual-sword-regular-b.glb",
+      "bytes": 1255728,
+      "sha256": "f63e5b9540202361a1744888c0d4201f39c8494332170def38cb1e5b3eb8ae3f",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sword-regular-b.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sword-regular-b.webp",
+      "bytes": 8186,
+      "sha256": "ef750dd433715b105ccd1675f44805574f767dae30762734b28e6f6c72c97856",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sword-regular-b.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sword-regular-b.mp4",
+      "bytes": 54217,
+      "sha256": "b1bcfd8eea1cc4cfd760ef10bf98614f70940bc76a0e9d1de4c051f1fa428087",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 13,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sword-regular-b.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.05378,
+      0.71209,
+      0.96471
+    ],
+    "height": 2.06281,
+    "floor": -0.04025,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sword · B (ual-sword-regular-b) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sword-regular-b",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

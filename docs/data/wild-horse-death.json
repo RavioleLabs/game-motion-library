@@ -1,0 +1,97 @@
+{
+  "id": "wild-horse-death",
+  "label": {
+    "en": "Horse · Death",
+    "fr": "Cheval · Mort",
+    "es": "Caballo · Muerte",
+    "de": "Pferd · Tod",
+    "it": "Cavallo · Morte",
+    "pt": "Cavalo · Morte",
+    "nl": "Paard · Dood",
+    "pl": "Koń · Śmierć",
+    "ru": "Лошадь · Смерть",
+    "tr": "At · Ölüm",
+    "ja": "馬 · 死亡",
+    "ko": "말 · 사망",
+    "zh": "马 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-horse",
+  "rigHash": "26a0e7170b12e6a3",
+  "species": "horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 34,
+  "moving": 34,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 33,
+    "rotationDegrees": 131.724907,
+    "translation": 0.012479,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.6,
+  "keys": 850,
+  "fingerprint": "b55c1ba46eb28fbfd2fa323d470b68f48045a34cf92c1c252828310f52ccdd28",
+  "files": {
+    "motion": {
+      "path": "clips/wild-horse-death.glb",
+      "bytes": 35764,
+      "sha256": "14010066318016473135cda9cd632414c4cd9fcbc6003241a94f310b957092b6",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-horse-death.glb"
+    },
+    "model": {
+      "path": "models/wild-horse-death.glb",
+      "bytes": 272220,
+      "sha256": "1d28341cb3a6752a754f732e1d0847cae8cfa6a9799e8dc860cbdc1c9e42737b",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-horse-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-horse-death.webp",
+      "bytes": 6776,
+      "sha256": "8d324732e56db3172dccb9928cf596b66b80ffb2608cf74157749e787cdb215b",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-horse-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-horse-death.mp4",
+      "bytes": 86824,
+      "sha256": "039f33184482ef6d25f6f2293f70c8c7583432584d3496fd4a179a7510c99f35",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-horse-death.mp4"
+    }
+  },
+  "previewRig": "wild-horse",
+  "display": {
+    "center": [
+      1.31695,
+      2.06743,
+      0.5609
+    ],
+    "height": 7.55616,
+    "floor": -0.13947,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Horse · Death (wild-horse-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

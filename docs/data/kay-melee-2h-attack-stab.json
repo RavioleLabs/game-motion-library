@@ -1,0 +1,97 @@
+{
+  "id": "kay-melee-2h-attack-stab",
+  "label": {
+    "en": "Two hands · Thrust",
+    "fr": "Deux mains · Estoc",
+    "es": "Dos manos · Estocada",
+    "de": "Beidhändig · Stich",
+    "it": "Due mani · Affondo",
+    "pt": "Duas mãos · Estocada",
+    "nl": "Tweehandig · Steek",
+    "pl": "Dwie ręce · Pchnięcie",
+    "ru": "Двумя руками · Укол",
+    "tr": "Çift el · Saplama",
+    "ja": "両手 · 突き",
+    "ko": "두 손 · 찌르기",
+    "zh": "双手 · 刺击"
+  },
+  "category": "combat",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Melee_2H_Attack_Stab",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.583333,
+  "channels": 23,
+  "moving": 21,
+  "joints": 23,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.15916,
+    "translation": 0.000195,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 49.1,
+  "keys": 821,
+  "fingerprint": "436e5255b823bfcd350ef5b003a97083c74659464833b1f21412847ba3a6065c",
+  "files": {
+    "motion": {
+      "path": "clips/kay-melee-2h-attack-stab.glb",
+      "bytes": 23404,
+      "sha256": "4f833166ac9332d2c1c23abe646d946f64b983bdb7ec2569d2b5e27bda0b015f",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-melee-2h-attack-stab.glb"
+    },
+    "model": {
+      "path": "models/kay-melee-2h-attack-stab.glb",
+      "bytes": 1255704,
+      "sha256": "35da4c6f336165ec175a65225a0371f8a7a24a3286919b7ca9692054bec205d3",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-melee-2h-attack-stab.glb"
+    },
+    "poster": {
+      "path": "posters/kay-melee-2h-attack-stab.webp",
+      "bytes": 9442,
+      "sha256": "f78f134f11144c1f5f6071f3516a66ca6e97324bf19636e935fadb8c7d541f58",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-melee-2h-attack-stab.webp"
+    },
+    "preview": {
+      "path": "previews/kay-melee-2h-attack-stab.mp4",
+      "bytes": 111055,
+      "sha256": "23813c44b70fe6562450a2a0741c3dd583af0c8384f54a8b764f88dac835aa00",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 38,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-melee-2h-attack-stab.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.12778,
+      0.86248,
+      0.08048
+    ],
+    "height": 2.11774,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Two hands · Thrust (kay-melee-2h-attack-stab) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-melee-2h-attack-stab",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

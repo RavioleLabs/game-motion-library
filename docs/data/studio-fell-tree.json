@@ -1,0 +1,100 @@
+{
+  "id": "studio-fell-tree",
+  "label": {
+    "en": "Fell a tree",
+    "fr": "Abattre un arbre",
+    "es": "Talar un árbol",
+    "de": "Baum fällen",
+    "it": "Abbattere un albero",
+    "pt": "Derrubar uma árvore",
+    "nl": "Boom vellen",
+    "pl": "Ściąć drzewo",
+    "ru": "Рубить дерево",
+    "tr": "Ağaç kesme",
+    "ja": "木を切り倒す",
+    "ko": "나무 베기",
+    "zh": "砍树"
+  },
+  "category": "work",
+  "collection": "studio",
+  "author": "RavioleLabs",
+  "sourceTitle": "Studio",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Abattre un arbre",
+  "license": "CC-BY-4.0",
+  "rig": "studio-52",
+  "rigHash": "3f1906f12dc0f94a",
+  "species": null,
+  "props": [
+    "axe",
+    "log"
+  ],
+  "angle": -0.91,
+  "duration": 3.7,
+  "channels": 47,
+  "moving": 27,
+  "joints": 53,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 4.8,
+  "keys": 3044,
+  "fingerprint": "1b0d0d3abeaccd3d54fd2d4bab10708c9a19732fce5888e688cb8ad13138554c",
+  "files": {
+    "motion": {
+      "path": "clips/studio-fell-tree.glb",
+      "bytes": 68312,
+      "sha256": "adf38851ff16f36c21073241e63c954c4ffe6e76446568b2557535f4f68586c9",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/studio-fell-tree.glb"
+    },
+    "model": {
+      "path": "models/studio-fell-tree.glb",
+      "bytes": 1282008,
+      "sha256": "79777fc5d74999fa065d659654be34f800ae8a4391dafbd305c4996053cd26ee",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/studio-fell-tree.glb"
+    },
+    "poster": {
+      "path": "posters/studio-fell-tree.webp",
+      "bytes": 14820,
+      "sha256": "cf6f738fe32b011720fca719a9f62befe530f0c31c044a01bafda3a4c6fe3fa1",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/studio-fell-tree.webp"
+    },
+    "preview": {
+      "path": "previews/studio-fell-tree.mp4",
+      "bytes": 144232,
+      "sha256": "36b584b06966f708376522bd952cdcdec018c470f8210fa94b3daa7073a9f074",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 89,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/studio-fell-tree.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.00463,
+      1.00254,
+      0.63421
+    ],
+    "height": 2.39728,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Fell a tree (studio-fell-tree) · RavioleLabs, Studio, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=studio-fell-tree",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

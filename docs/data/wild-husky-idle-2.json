@@ -1,0 +1,97 @@
+{
+  "id": "wild-husky-idle-2",
+  "label": {
+    "en": "Husky · Idle · 2",
+    "fr": "Husky · Repos · 2",
+    "es": "Husky · Reposo · 2",
+    "de": "Husky · Ruhe · 2",
+    "it": "Husky · Riposo · 2",
+    "pt": "Husky · Repouso · 2",
+    "nl": "Husky · Rust · 2",
+    "pl": "Husky · Spoczynek · 2",
+    "ru": "Хаски · Покой · 2",
+    "tr": "Husky · Bekleme · 2",
+    "ja": "ハスキー · 待機 · 2",
+    "ko": "허스키 · 대기 · 2",
+    "zh": "哈士奇 · 待机 · 2"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle_2",
+  "license": "CC0-1.0",
+  "rig": "wild-husky",
+  "rigHash": "e19266f3f9cc1c76",
+  "species": "husky",
+  "props": [],
+  "angle": 1.02,
+  "duration": 3.333333,
+  "channels": 26,
+  "moving": 25,
+  "joints": 49,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 5.1,
+  "keys": 2026,
+  "fingerprint": "699097eb323d88a6ffb6c86a72fbcf3cb3c9ef030114be15866655cb75e5b145",
+  "files": {
+    "motion": {
+      "path": "clips/wild-husky-idle-2.glb",
+      "bytes": 53456,
+      "sha256": "d6d1db960635e98472c54717fb0bab1aa8ca59b88b8dd3504c5cdda0cc6f63f1",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-husky-idle-2.glb"
+    },
+    "model": {
+      "path": "models/wild-husky-idle-2.glb",
+      "bytes": 261052,
+      "sha256": "12b6c9abb8729265883a8ca8a5eb3839affcf280503470ca8f5b8180afb59149",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-husky-idle-2.glb"
+    },
+    "poster": {
+      "path": "posters/wild-husky-idle-2.webp",
+      "bytes": 11638,
+      "sha256": "eb43c28d16a013dbe320f6762653919b4f0ba99a870ffe5f7a217aba13dd6d87",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-husky-idle-2.webp"
+    },
+    "preview": {
+      "path": "previews/wild-husky-idle-2.mp4",
+      "bytes": 147801,
+      "sha256": "939096f63f3077a761294f24da70bc6de21b9ec1ef6380d6ee8357c4fb201699",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 80,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-husky-idle-2.mp4"
+    }
+  },
+  "previewRig": "wild-husky",
+  "display": {
+    "center": [
+      -0.00773,
+      1.52791,
+      0.49737
+    ],
+    "height": 4.10143,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Husky · Idle · 2 (wild-husky-idle-2) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-husky-idle-2",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

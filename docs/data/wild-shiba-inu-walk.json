@@ -1,0 +1,97 @@
+{
+  "id": "wild-shiba-inu-walk",
+  "label": {
+    "en": "Shiba Inu · Walk",
+    "fr": "Shiba inu · Marcher",
+    "es": "Shiba inu · Caminar",
+    "de": "Shiba Inu · Gehen",
+    "it": "Shiba inu · Camminare",
+    "pt": "Shiba inu · Caminhar",
+    "nl": "Shiba inu · Lopen",
+    "pl": "Shiba inu · Chód",
+    "ru": "Сиба-ину · Ходьба",
+    "tr": "Shiba Inu · Yürüme",
+    "ja": "柴犬 · 歩く",
+    "ko": "시바견 · 걷기",
+    "zh": "柴犬 · 行走"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Walk",
+  "license": "CC0-1.0",
+  "rig": "wild-shiba-inu",
+  "rigHash": "98150e70ebe363e0",
+  "species": "shiba-inu",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.041667,
+  "channels": 35,
+  "moving": 34,
+  "joints": 46,
+  "endpoints": {
+    "match": false,
+    "failing": 11,
+    "rotationDegrees": 8.437239,
+    "translation": 0.000957,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 19.4,
+  "keys": 885,
+  "fingerprint": "9a97ccd75b40d877bbdfefa3672f3f0f3902a2258fc20dc195e1a7f94d6f130a",
+  "files": {
+    "motion": {
+      "path": "clips/wild-shiba-inu-walk.glb",
+      "bytes": 35856,
+      "sha256": "150ccf89740b97fcc7dc45dcfa34162ba8ceee80f858fcdda10e86e7a96f3254",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-shiba-inu-walk.glb"
+    },
+    "model": {
+      "path": "models/wild-shiba-inu-walk.glb",
+      "bytes": 247684,
+      "sha256": "64784c805c4aaa1e2bc0cda75606555e06156516d10a30259cc3902ece7800f7",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-shiba-inu-walk.glb"
+    },
+    "poster": {
+      "path": "posters/wild-shiba-inu-walk.webp",
+      "bytes": 13396,
+      "sha256": "a4849dba0467da660fb055c1542c736d153b89fcaa3f9774efc94139e77884b4",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-shiba-inu-walk.webp"
+    },
+    "preview": {
+      "path": "previews/wild-shiba-inu-walk.mp4",
+      "bytes": 113151,
+      "sha256": "358125bac35c6bfa291ab76fa7c36b195f67aeb711f7d02a5bc66a33ac193d83",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-shiba-inu-walk.mp4"
+    }
+  },
+  "previewRig": "wild-shiba-inu",
+  "display": {
+    "center": [
+      0.00353,
+      1.2761,
+      0.3272
+    ],
+    "height": 4.45917,
+    "floor": -0.09568,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Shiba Inu · Walk (wild-shiba-inu-walk) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-shiba-inu-walk",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kay-hit-b",
+  "label": {
+    "en": "Hit reaction · B",
+    "fr": "Réaction à un choc · B",
+    "es": "Reacción al golpe · B",
+    "de": "Trefferreaktion · B",
+    "it": "Reazione al colpo · B",
+    "pt": "Reação ao golpe · B",
+    "nl": "Trefferreactie · B",
+    "pl": "Reakcja na cios · B",
+    "ru": "Реакция на удар · B",
+    "tr": "Darbe tepkisi · B",
+    "ja": "被弾 · B",
+    "ko": "피격 · B",
+    "zh": "受击 · B"
+  },
+  "category": "reactions",
+  "collection": "kay",
+  "author": "Kay Lousberg",
+  "sourceTitle": "KayKit Character Animations",
+  "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "sourceClip": "Hit_B",
+  "license": "CC0-1.0",
+  "rig": "medium-23",
+  "rigHash": "1404dff7158801dc",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 0.833333,
+  "channels": 21,
+  "moving": 17,
+  "joints": 23,
+  "endpoints": {
+    "match": false,
+    "failing": 4,
+    "rotationDegrees": 6.015881,
+    "translation": 0.002028,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 41.2,
+  "keys": 361,
+  "fingerprint": "65d0ca7030e8d6cb0494a46e85f1a64abaa7229ccd9579d39c8f304f1b74158b",
+  "files": {
+    "motion": {
+      "path": "clips/kay-hit-b.glb",
+      "bytes": 15716,
+      "sha256": "171f7f14e3f3a7c5f741861fbd1557abd977c30e416a97b6374ee1e1d7fdf361",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/kay-hit-b.glb"
+    },
+    "model": {
+      "path": "models/kay-hit-b.glb",
+      "bytes": 1247080,
+      "sha256": "2b4365fc6ffbf0fe2a05e6cc3f9a588a81a657feb95293c866cfc6bb67331341",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/kay-hit-b.glb"
+    },
+    "poster": {
+      "path": "posters/kay-hit-b.webp",
+      "bytes": 10034,
+      "sha256": "7d511b8cbb5f4b7d12753fd9395a943b652c924d4f1c6f1d92511e826981be63",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/kay-hit-b.webp"
+    },
+    "preview": {
+      "path": "previews/kay-hit-b.mp4",
+      "bytes": 81644,
+      "sha256": "149a39071a354e29f75436fe8fc1adc4ff7c1796de9fbe4b98028bd1681e91f5",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 20,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/kay-hit-b.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.02142,
+      0.88541,
+      -0.00292
+    ],
+    "height": 2.13296,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Hit reaction · B (kay-hit-b) · Kay Lousberg, KayKit Character Animations, https://kaylousberg.itch.io/kaykit-character-animations · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=kay-hit-b",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

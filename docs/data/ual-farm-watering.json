@@ -1,0 +1,97 @@
+{
+  "id": "ual-farm-watering",
+  "label": {
+    "en": "Water plants",
+    "fr": "Arroser les plantes",
+    "es": "Regar plantas",
+    "de": "Pflanzen gießen",
+    "it": "Innaffiare",
+    "pt": "Regar plantas",
+    "nl": "Planten water geven",
+    "pl": "Podlewanie",
+    "ru": "Полив растений",
+    "tr": "Bitki sulama",
+    "ja": "水やり",
+    "ko": "물 주기",
+    "zh": "浇水"
+  },
+  "category": "work",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Farm_Watering",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 3.8,
+  "channels": 50,
+  "moving": 18,
+  "joints": 65,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 6.5,
+  "keys": 2558,
+  "fingerprint": "31df9b1387917b041543206ed1096a6d97bd1407372cbad489399451c9944cd7",
+  "files": {
+    "motion": {
+      "path": "clips/ual-farm-watering.glb",
+      "bytes": 66900,
+      "sha256": "66a491bff32684b97a8ae46bb5a497cfcbc9c89dd07212c6bbef6c203171f531",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-farm-watering.glb"
+    },
+    "model": {
+      "path": "models/ual-farm-watering.glb",
+      "bytes": 1283156,
+      "sha256": "7775b23af6fc36e9bd6c0874ed56d8d439e012980df0dd2572a23c987061cfea",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-farm-watering.glb"
+    },
+    "poster": {
+      "path": "posters/ual-farm-watering.webp",
+      "bytes": 9394,
+      "sha256": "28be91fde1da5eff7629f7db157f1e2ba0b962ce6a6f08635050bd2db826b211",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-farm-watering.webp"
+    },
+    "preview": {
+      "path": "previews/ual-farm-watering.mp4",
+      "bytes": 180444,
+      "sha256": "739776d3fa7fe4a87806d211bdb1b918aa93a95ef8e6fc9511a2a25d5d061068",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 91,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-farm-watering.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      -0.06546,
+      0.84971,
+      0.01596
+    ],
+    "height": 2.1394,
+    "floor": -0.01886,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Water plants (ual-farm-watering) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-farm-watering",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

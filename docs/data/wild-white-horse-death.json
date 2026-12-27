@@ -1,0 +1,97 @@
+{
+  "id": "wild-white-horse-death",
+  "label": {
+    "en": "White horse · Death",
+    "fr": "Cheval blanc · Mort",
+    "es": "Caballo blanco · Muerte",
+    "de": "Weißes Pferd · Tod",
+    "it": "Cavallo bianco · Morte",
+    "pt": "Cavalo branco · Morte",
+    "nl": "Wit paard · Dood",
+    "pl": "Biały koń · Śmierć",
+    "ru": "Белая лошадь · Смерть",
+    "tr": "Beyaz at · Ölüm",
+    "ja": "白馬 · 死亡",
+    "ko": "백마 · 사망",
+    "zh": "白马 · 死亡"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Death",
+  "license": "CC0-1.0",
+  "rig": "wild-white-horse",
+  "rigHash": "0276d1a31c3944a5",
+  "species": "white-horse",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1,
+  "channels": 35,
+  "moving": 34,
+  "joints": 50,
+  "endpoints": {
+    "match": false,
+    "failing": 33,
+    "rotationDegrees": 131.724907,
+    "translation": 0.012479,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.6,
+  "keys": 851,
+  "fingerprint": "dd18386c588140d506ccff21fcf09f57f1acb49f5d5fd3dffaf848a0fe871bf7",
+  "files": {
+    "motion": {
+      "path": "clips/wild-white-horse-death.glb",
+      "bytes": 36060,
+      "sha256": "786816ad3cdda01228a6a7ac9c01f1adf2f75379801f60db00389d61c7369a75",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-white-horse-death.glb"
+    },
+    "model": {
+      "path": "models/wild-white-horse-death.glb",
+      "bytes": 271456,
+      "sha256": "2b4508adbb6f26c5958231e850608ed66bcf91daccfc25c87ab22e93aeddb702",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-white-horse-death.glb"
+    },
+    "poster": {
+      "path": "posters/wild-white-horse-death.webp",
+      "bytes": 5108,
+      "sha256": "b664d9658790a632c0066d97e32f28992a062119bc14ed1ed2a084b95ef18793",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-white-horse-death.webp"
+    },
+    "preview": {
+      "path": "previews/wild-white-horse-death.mp4",
+      "bytes": 71311,
+      "sha256": "b14563310f8f78a66c5b231f8775df2370d33884a62df19b5f6644f25cced50c",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 24,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-white-horse-death.mp4"
+    }
+  },
+  "previewRig": "wild-white-horse",
+  "display": {
+    "center": [
+      1.31695,
+      2.06743,
+      0.5609
+    ],
+    "height": 7.55616,
+    "floor": -0.13947,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "White horse · Death (wild-white-horse-death) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-white-horse-death",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

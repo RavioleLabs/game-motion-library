@@ -1,0 +1,97 @@
+{
+  "id": "stage-mine",
+  "label": {
+    "en": "Mine ore",
+    "fr": "Miner",
+    "es": "Picar mineral",
+    "de": "Erz abbauen",
+    "it": "Estrarre minerale",
+    "pt": "Minerar",
+    "nl": "Erts delven",
+    "pl": "Wydobycie rudy",
+    "ru": "Добывать руду",
+    "tr": "Maden çıkarma",
+    "ja": "採掘",
+    "ko": "채광",
+    "zh": "采矿"
+  },
+  "category": "work",
+  "collection": "stage",
+  "author": "RavioleLabs",
+  "sourceTitle": "Stage",
+  "sourceUrl": "https://github.com/RavioleLabs/game-motion-library#collections",
+  "sourceClip": "Miner",
+  "license": "CC-BY-4.0",
+  "rig": "stage-16",
+  "rigHash": "bf1aab7bea81b856",
+  "species": null,
+  "props": [],
+  "angle": -0.8,
+  "duration": 3.1,
+  "channels": 14,
+  "moving": 10,
+  "joints": 16,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 31.5,
+  "keys": 944,
+  "fingerprint": "0340af31f471a7c2afbf2c5f37f1eb9dfa7b526e560297206ad985a6ce4d3769",
+  "files": {
+    "motion": {
+      "path": "clips/stage-mine.glb",
+      "bytes": 19172,
+      "sha256": "0c639cd921302e05244dda672ba332333b6425535a5b5c31055718fd8674b43c",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/stage-mine.glb"
+    },
+    "model": {
+      "path": "models/stage-mine.glb",
+      "bytes": 1257424,
+      "sha256": "351c0063214e4793178e7e687f737e19bdaed58b972bd01a1160360245ef7001",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/stage-mine.glb"
+    },
+    "poster": {
+      "path": "posters/stage-mine.webp",
+      "bytes": 10534,
+      "sha256": "7af0246b65033f399e301f35936eb9f091e88631e30f68802ee4649e9a3b0937",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/stage-mine.webp"
+    },
+    "preview": {
+      "path": "previews/stage-mine.mp4",
+      "bytes": 94717,
+      "sha256": "33075e179072b386444ca837cf07820d5f321feb0b4b57b9338fa7253fc250f9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 74,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/stage-mine.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.04504,
+      0.89611,
+      0.12133
+    ],
+    "height": 2.17285,
+    "floor": 0,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Mine ore (stage-mine) · RavioleLabs, Stage, https://github.com/RavioleLabs/game-motion-library#collections · CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=stage-mine",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

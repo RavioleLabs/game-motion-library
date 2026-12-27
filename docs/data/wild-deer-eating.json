@@ -1,0 +1,97 @@
+{
+  "id": "wild-deer-eating",
+  "label": {
+    "en": "Deer · Eat",
+    "fr": "Biche · Manger",
+    "es": "Cierva · Comer",
+    "de": "Hirschkuh · Essen",
+    "it": "Cerva · Mangiare",
+    "pt": "Corça · Comer",
+    "nl": "Hinde · Eten",
+    "pl": "Łania · Jedzenie",
+    "ru": "Лань · Есть",
+    "tr": "Dişi geyik · Yeme",
+    "ja": "雌鹿 · 食べる",
+    "ko": "암사슴 · 먹기",
+    "zh": "母鹿 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-deer",
+  "rigHash": "6fa20eb6289ebfbb",
+  "species": "deer",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6,
+  "channels": 23,
+  "moving": 22,
+  "joints": 46,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 23.2,
+  "keys": 3191,
+  "fingerprint": "3b49d661154c2ca1241000bee3b7f7465cd96542b4f27a6646201eae74e0cc4c",
+  "files": {
+    "motion": {
+      "path": "clips/wild-deer-eating.glb",
+      "bytes": 69028,
+      "sha256": "aa29bd55cd6d876d4e39c08de0cf3d50d9ddc30725dfb0d22639c73430d7746a",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-deer-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-deer-eating.glb",
+      "bytes": 367064,
+      "sha256": "72b061c0836a19a5fdc976fb378f48e2adcb745770db1a924683860831e976f2",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-deer-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-deer-eating.webp",
+      "bytes": 12504,
+      "sha256": "55f09dc156891c230889f1d7417721986ad770ee48e39c235ea1a8e62a1e5b17",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-deer-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-deer-eating.mp4",
+      "bytes": 234113,
+      "sha256": "68f962812e89f20bd053136532aff9f1e39c97b93ec28ac0956cede2d583df6e",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 144,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-deer-eating.mp4"
+    }
+  },
+  "previewRig": "wild-deer",
+  "display": {
+    "center": [
+      -0.04495,
+      2.05139,
+      0.81065
+    ],
+    "height": 5.36721,
+    "floor": -0.01311,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Deer · Eat (wild-deer-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-deer-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

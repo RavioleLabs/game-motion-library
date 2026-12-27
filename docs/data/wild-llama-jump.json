@@ -1,0 +1,97 @@
+{
+  "id": "wild-llama-jump",
+  "label": {
+    "en": "Llama · Jump",
+    "fr": "Lama · Sauter",
+    "es": "Llama · Saltar",
+    "de": "Lama · Springen",
+    "it": "Lama · Saltare",
+    "pt": "Lhama · Pular",
+    "nl": "Lama · Springen",
+    "pl": "Lama · Skok",
+    "ru": "Лама · Прыжок",
+    "tr": "Lama · Zıplama",
+    "ja": "ラマ · ジャンプ",
+    "ko": "라마 · 점프",
+    "zh": "美洲驼 · 跳跃"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Jump",
+  "license": "CC0-1.0",
+  "rig": "wild-llama",
+  "rigHash": "614451a1d8da46ed",
+  "species": "llama",
+  "props": [],
+  "angle": 1.02,
+  "duration": 1.125,
+  "channels": 32,
+  "moving": 32,
+  "joints": 24,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000003,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 67.1,
+  "keys": 896,
+  "fingerprint": "4fe1ee79439e98c2b0304c8090d7846fc318bc73cccbab4a027d9b0d52c7c8e4",
+  "files": {
+    "motion": {
+      "path": "clips/wild-llama-jump.glb",
+      "bytes": 28312,
+      "sha256": "41cc00510f259046002245c1bb44ebdbf8f7371062f0d73401232dc9cd954dc9",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-llama-jump.glb"
+    },
+    "model": {
+      "path": "models/wild-llama-jump.glb",
+      "bytes": 125116,
+      "sha256": "01d5fd43cd2e5ddbb7dddc7d63cebf11e257e9bf7a6bccaa3d4b65f30c44cc19",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-llama-jump.glb"
+    },
+    "poster": {
+      "path": "posters/wild-llama-jump.webp",
+      "bytes": 7546,
+      "sha256": "67c8a7194dbe092aae41687c243c48024af15adecb58b17a8958fcec3b3ab2e9",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-llama-jump.webp"
+    },
+    "preview": {
+      "path": "previews/wild-llama-jump.mp4",
+      "bytes": 79442,
+      "sha256": "a8a4ab9089375a5c85e7e8f5069e0390fa726edb9bcc213abd6907425b9294e3",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 27,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-llama-jump.mp4"
+    }
+  },
+  "previewRig": "wild-llama",
+  "display": {
+    "center": [
+      -0.30395,
+      2.5685,
+      0.15246
+    ],
+    "height": 9.15371,
+    "floor": -0.072,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Llama · Jump (wild-llama-jump) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-llama-jump",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

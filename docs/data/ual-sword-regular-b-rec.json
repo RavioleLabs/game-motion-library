@@ -1,0 +1,97 @@
+{
+  "id": "ual-sword-regular-b-rec",
+  "label": {
+    "en": "Sword · B · Recovery",
+    "fr": "Épée · B · Retour en garde",
+    "es": "Espada · B · Recuperación",
+    "de": "Schwert · B · Erholung",
+    "it": "Spada · B · Recupero",
+    "pt": "Espada · B · Recuperação",
+    "nl": "Zwaard · B · Herstel",
+    "pl": "Miecz · B · Powrót",
+    "ru": "Меч · B · Возврат",
+    "tr": "Kılıç · B · Toparlanma",
+    "ja": "剣 · B · 復帰",
+    "ko": "검 · B · 회복",
+    "zh": "剑 · B · 收招"
+  },
+  "category": "combat",
+  "collection": "ual2",
+  "author": "Quaternius",
+  "sourceTitle": "Universal Animation Library 2",
+  "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "sourceClip": "Sword_Regular_B_Rec",
+  "license": "CC0-1.0",
+  "rig": "universal-65",
+  "rigHash": "811847689e7b7c10",
+  "species": null,
+  "props": [],
+  "angle": 0.62,
+  "duration": 1.033333,
+  "channels": 52,
+  "moving": 37,
+  "joints": 65,
+  "endpoints": {
+    "match": false,
+    "failing": 37,
+    "rotationDegrees": 124.927067,
+    "translation": 0.369789,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 18.9,
+  "keys": 1385,
+  "fingerprint": "37d552d1593169385366ac1646989987bdfb5477a35abd7ace0f06151e380386",
+  "files": {
+    "motion": {
+      "path": "clips/ual-sword-regular-b-rec.glb",
+      "bytes": 48428,
+      "sha256": "48cc6865851bd7fb9a9facc3e811e01d6bee856c039899112bc8b7c4ed6d7f6d",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/ual-sword-regular-b-rec.glb"
+    },
+    "model": {
+      "path": "models/ual-sword-regular-b-rec.glb",
+      "bytes": 1264708,
+      "sha256": "f54b87cfa7c84e785978a5a9664ba21b15d58eeab7bb893f703bf48c37019a0a",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/ual-sword-regular-b-rec.glb"
+    },
+    "poster": {
+      "path": "posters/ual-sword-regular-b-rec.webp",
+      "bytes": 8384,
+      "sha256": "f5f41c68592863910369a04ab81be1532a9a1915ba2c44b0918b276cdebccf66",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/ual-sword-regular-b-rec.webp"
+    },
+    "preview": {
+      "path": "previews/ual-sword-regular-b-rec.mp4",
+      "bytes": 78519,
+      "sha256": "a21e30c681ce936f00ac71a9ad0a0b701f0174e78a3d164f4b6ec5fa3f4c4a20",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 25,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/ual-sword-regular-b-rec.mp4"
+    }
+  },
+  "previewRig": "universal-65",
+  "display": {
+    "center": [
+      0.07596,
+      0.83059,
+      0.79116
+    ],
+    "height": 2.14561,
+    "floor": -0.03289,
+    "pitch": 0.087
+  },
+  "modelSource": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "credit": "Sword · B · Recovery (ual-sword-regular-b-rec) · Quaternius, Universal Animation Library 2, https://quaternius.com/packs/universalanimationlibrary2.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Base mannequin by Quaternius · CC0 1.0 · https://quaternius.com/packs/universalanimationlibrary2.html · Mannequin finish, adaptation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=ual-sword-regular-b-rec",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

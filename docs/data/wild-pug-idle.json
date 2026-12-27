@@ -1,0 +1,97 @@
+{
+  "id": "wild-pug-idle",
+  "label": {
+    "en": "Pug · Idle",
+    "fr": "Carlin · Repos",
+    "es": "Pug · Reposo",
+    "de": "Mops · Ruhe",
+    "it": "Carlino · Riposo",
+    "pt": "Pug · Repouso",
+    "nl": "Mopshond · Rust",
+    "pl": "Mops · Spoczynek",
+    "ru": "Мопс · Покой",
+    "tr": "Pug · Bekleme",
+    "ja": "パグ · 待機",
+    "ko": "퍼그 · 대기",
+    "zh": "巴哥犬 · 待机"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Idle",
+  "license": "CC0-1.0",
+  "rig": "wild-pug",
+  "rigHash": "2a6abe833b472ae2",
+  "species": "pug",
+  "props": [],
+  "angle": 1.02,
+  "duration": 6.25,
+  "channels": 15,
+  "moving": 13,
+  "joints": 24,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.000002,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 0.8,
+  "keys": 1965,
+  "fingerprint": "5d0850ae16d2d8677f23fdfe3e23224899714c4c1fa769dce211975a10d8055e",
+  "files": {
+    "motion": {
+      "path": "clips/wild-pug-idle.glb",
+      "bytes": 43156,
+      "sha256": "6eb8b82ee7a3096e993856757f87f78b3e42efb1ede710f65edf0147830687b5",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-pug-idle.glb"
+    },
+    "model": {
+      "path": "models/wild-pug-idle.glb",
+      "bytes": 112560,
+      "sha256": "1e1a4f07840ef608d042550b3c25b89bde56788ffd5d6ba2960693f828e58583",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-pug-idle.glb"
+    },
+    "poster": {
+      "path": "posters/wild-pug-idle.webp",
+      "bytes": 11874,
+      "sha256": "54cc25d11000ba66bef583973b10f2981aaca17f25b752eb3ce6c3ebf7395868",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-pug-idle.webp"
+    },
+    "preview": {
+      "path": "previews/wild-pug-idle.mp4",
+      "bytes": 127556,
+      "sha256": "805629310115554f4c26bce8634faaa745d9d24a658c8bd5539a66c275a02d29",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 150,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-pug-idle.mp4"
+    }
+  },
+  "previewRig": "wild-pug",
+  "display": {
+    "center": [
+      -0.01205,
+      1.19503,
+      0.28836
+    ],
+    "height": 3.68228,
+    "floor": -0.01816,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Pug · Idle (wild-pug-idle) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-pug-idle",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

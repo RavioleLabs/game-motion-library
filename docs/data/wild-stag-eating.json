@@ -1,0 +1,97 @@
+{
+  "id": "wild-stag-eating",
+  "label": {
+    "en": "Stag · Eat",
+    "fr": "Cerf · Manger",
+    "es": "Ciervo · Comer",
+    "de": "Hirsch · Essen",
+    "it": "Cervo · Mangiare",
+    "pt": "Veado · Comer",
+    "nl": "Hert · Eten",
+    "pl": "Jeleń · Jedzenie",
+    "ru": "Олень · Есть",
+    "tr": "Geyik · Yeme",
+    "ja": "雄鹿 · 食べる",
+    "ko": "수사슴 · 먹기",
+    "zh": "雄鹿 · 进食"
+  },
+  "category": "animals",
+  "collection": "wild",
+  "author": "Quaternius",
+  "sourceTitle": "Ultimate Animated Animal Pack",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "sourceClip": "Eating",
+  "license": "CC0-1.0",
+  "rig": "wild-stag",
+  "rigHash": "910c8dbbb621613d",
+  "species": "stag",
+  "props": [],
+  "angle": 1.02,
+  "duration": 12.083333,
+  "channels": 19,
+  "moving": 18,
+  "joints": 38,
+  "endpoints": {
+    "match": true,
+    "failing": 0,
+    "rotationDegrees": 0.018592,
+    "translation": 0,
+    "scale": 0
+  },
+  "maxRotationStepDegrees": 2.5,
+  "keys": 5239,
+  "fingerprint": "b45e206e331fd79e96e9bb80a6c4e1a37b479e05a3f705a6bf9ffcf662f30538",
+  "files": {
+    "motion": {
+      "path": "clips/wild-stag-eating.glb",
+      "bytes": 100264,
+      "sha256": "6f797036daa50801dd1d7e6fbe012f0f59c93e556b6c9d6219ae81a2a064fa15",
+      "license": "CC0-1.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/clips/wild-stag-eating.glb"
+    },
+    "model": {
+      "path": "models/wild-stag-eating.glb",
+      "bytes": 410568,
+      "sha256": "160acbe602b2f345afb756049a164cee8e93ac1be22191a8f3e02fecb5b466af",
+      "license": "CC-BY-4.0",
+      "url": "https://raviolelabs.github.io/game-motion-library/models/wild-stag-eating.glb"
+    },
+    "poster": {
+      "path": "posters/wild-stag-eating.webp",
+      "bytes": 14754,
+      "sha256": "6733d0037b3232c45f6fdf8d31c0924291fb73a41b16c05c3442e30f4de05daa",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "url": "https://raviolelabs.github.io/game-motion-library/posters/wild-stag-eating.webp"
+    },
+    "preview": {
+      "path": "previews/wild-stag-eating.mp4",
+      "bytes": 626695,
+      "sha256": "daac5d817880b6086919da0de8c9c0f4243246de92aa6bf58bdf2c1d7e734e44",
+      "license": "CC-BY-4.0",
+      "width": 600,
+      "height": 600,
+      "frames": 290,
+      "fps": 24,
+      "url": "https://raviolelabs.github.io/game-motion-library/previews/wild-stag-eating.mp4"
+    }
+  },
+  "previewRig": "wild-stag",
+  "display": {
+    "center": [
+      -0.00262,
+      2.71809,
+      1.11813
+    ],
+    "height": 6.46563,
+    "floor": 0,
+    "pitch": 0.175
+  },
+  "modelSource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "credit": "Stag · Eat (wild-stag-eating) · Quaternius, Ultimate Animated Animal Pack, https://quaternius.com/packs/ultimateanimatedanimals.html · CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ · Animal by Quaternius · CC0 1.0 · https://quaternius.com/packs/ultimateanimatedanimals.html · Scene preparation and renders by RavioleLabs · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · https://raviolelabs.github.io/game-motion-library/?clip=wild-stag-eating",
+  "licenses": {
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}
