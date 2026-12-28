@@ -6,7 +6,7 @@ const help = `Raviole Motion · Node.js 22+
   motion-mcp http [--port 7313]      Local Streamable HTTP at /mcp
   motion-mcp facets
   motion-mcp search [terms] [--lang fr] [--license CC0-1.0] [--limit 6]
-      [--offset N] [--category work] [--rig studio-52] [--collection studio]
+      [--offset N] [--category combat] [--rig universal-65] [--collection flight]
       [--min N] [--max N] [--matching] [--hd] [--props] [--sort duration]
   motion-mcp get ID [--lang fr]
   motion-mcp compare ID ID

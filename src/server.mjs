@@ -15,7 +15,7 @@ const db = facets();
 const id = z
   .string()
   .regex(/^[a-z0-9-]{2,100}$/)
-  .describe('Exact ID from motion_search, for example studio-forge.');
+  .describe('Exact ID from motion_search, for example flight-vault.');
 const lang = z
   .enum(languages)
   .optional()
@@ -31,7 +31,7 @@ const inputSearch = z
       .string()
       .max(160)
       .optional()
-      .describe('Action, animal, prop or ID. For example forge, cheval, caminar or 跳跃.'),
+      .describe('Action, animal or ID. For example gallop, cheval, caminar or 跳跃.'),
     lang,
     category: z.enum(categories).optional(),
     collection: z.enum(Object.keys(db.collection)).optional(),
@@ -98,7 +98,7 @@ export function makeServer() {
   add(
     'motion_search',
     'Search game motions',
-    'Find actions, characters and props in the versioned catalog. Results are paginated. Returns titles and preview links.',
+    'Find actions and animals in the versioned catalog. Results are paginated. Returns titles and preview links.',
     inputSearch,
     find,
     true,

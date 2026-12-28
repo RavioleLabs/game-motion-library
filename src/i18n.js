@@ -27,7 +27,6 @@ const words = {
   duration: ['Duration', 'Durée'],
   match: ['Matching endpoints', 'Extrémités raccordées'],
   onlyHd: ['1080p samples', 'Exemples 1080p'],
-  withProps: ['With props', 'Avec accessoires'],
   clear: ['Reset filters', 'Réinitialiser'],
   categories: ['More categories', 'Autres catégories'],
   empty: ['No results', 'Aucun résultat'],
@@ -51,7 +50,7 @@ const words = {
   details: ['Details', 'Détails'],
   download: ['Download', 'Télécharger'],
   close: ['Close', 'Fermer'],
-  search: ['Search motions and props…', 'Geste, animal, accessoire…'],
+  search: ['Search motions and animals…', 'Geste, animal, style…'],
   all: ['All', 'Tout'],
   work: ['Work', 'Métiers'],
   locomotion: ['Locomotion', 'Déplacements'],
@@ -102,7 +101,6 @@ const words = {
   shift: ['Position gap', 'Écart de position'],
   scale: ['Scale gap', 'Écart d’échelle'],
   keyCount: ['Keyframes', 'Clés'],
-  props: ['Props', 'Accessoires'],
   matchHelp: [
     'Endpoints are compared per local track, within 1° of rotation and 0.001 units of translation or scale. A match does not test velocity or foot contact.',
     'Le contrôle compare chaque piste locale avec une tolérance de 1° en rotation et de 0,001 en translation ou en échelle. Il ne vérifie ni la vitesse ni les contacts au sol.',
@@ -116,8 +114,8 @@ const words = {
     'Les mouvements originaux de RavioleLabs, les textes du catalogue, nos modifications du mannequin, les images et les vidéos sont sous CC BY 4.0. Cite le créateur, ajoute un lien vers la licence et indique les modifications.',
   ],
   rightsThird: [
-    'Quaternius supplied the base mannequin, animals and 239 motions. Kay Lousberg supplied 115 motions. Their original CC0 files remain CC0.',
-    'Le mannequin de base, les animaux et 239 mouvements viennent de Quaternius. Kay Lousberg a créé 115 mouvements. Leurs fichiers d’origine restent sous CC0.',
+    'Quaternius supplied the base mannequin, animals and 239 motions. The original CC0 files remain CC0.',
+    'Le mannequin de base, les animaux et 239 mouvements viennent de Quaternius. Les fichiers d’origine restent sous CC0.',
   ],
   rightsCode: [
     'Viewer and tools are MIT. Fonts are OFL 1.1.',

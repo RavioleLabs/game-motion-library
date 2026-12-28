@@ -39,18 +39,16 @@ let index,
   limit = 36,
   dialogName,
   toastId;
-const form = { rig: '', author: '', license: '', duration: '', seam: false, props: false, hd: false };
+const form = { rig: '', author: '', license: '', duration: '', seam: false, hd: false };
 const length = (s) => s.toFixed(2) + 's';
 const formatSize = (bytes) =>
   bytes >= 1e6 ? (bytes / 1e6).toFixed(2) + ' MB' : (bytes / 1e3).toFixed(1) + ' kB';
 const group = (e) =>
   e.collection === 'wild'
     ? 'Wild'
-    : e.collection === 'kay'
-      ? 'KayKit'
-      : e.collection.startsWith('ual')
-        ? e.collection.toUpperCase()
-        : e.sourceTitle;
+    : e.collection.startsWith('ual')
+      ? e.collection.toUpperCase()
+      : e.sourceTitle;
 const pressed = (id, b) => $(id).setAttribute('aria-pressed', String(b));
 const tip = (element, name) => {
   element.title = t(name);
@@ -114,7 +112,6 @@ function filters() {
     author: form.author,
     license: form.license,
     matchingEndpoints: form.seam || undefined,
-    withProps: form.props || undefined,
     hd: form.hd || undefined,
     ...(form.duration.startsWith('lt')
       ? { maxSeconds: Number(form.duration.slice(2)) - 1e-7 }
@@ -478,7 +475,6 @@ function showDialog(kind) {
       ['num', e.joints],
       ['moving', e.moving + ' / ' + e.channels],
       ['keyCount', e.keys],
-      ['props', esc(e.props.join(', ')) || '∅'],
       ['rotation', Number(e.endpoints.rotationDegrees.toFixed(4)) + '°'],
       ['shift', Number(e.endpoints.translation.toFixed(5))],
       ['scale', Number(e.endpoints.scale.toFixed(5))],
@@ -501,7 +497,7 @@ function showDialog(kind) {
       attribution;
   } else if (kind === 'connect') {
     const command =
-      'npx --yes --package=https://github.com/RavioleLabs/game-motion-library/releases/download/v2.0.0/raviolelabs-game-motion-library-2.0.0.tgz motion-mcp';
+      'npx --yes --package=https://github.com/RavioleLabs/game-motion-library/releases/download/v3.0.0/raviolelabs-game-motion-library-3.0.0.tgz motion-mcp';
     const config = JSON.stringify(
       {
         mcpServers: {
@@ -509,7 +505,7 @@ function showDialog(kind) {
             command: 'npx',
             args: [
               '--yes',
-              '--package=https://github.com/RavioleLabs/game-motion-library/releases/download/v2.0.0/raviolelabs-game-motion-library-2.0.0.tgz',
+              '--package=https://github.com/RavioleLabs/game-motion-library/releases/download/v3.0.0/raviolelabs-game-motion-library-3.0.0.tgz',
               'motion-mcp',
             ],
           },

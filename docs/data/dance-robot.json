@@ -52,14 +52,14 @@
     "model": {
       "path": "models/dance-robot.glb",
       "bytes": 1277892,
-      "sha256": "f3ba2abbe80044864efc78381ab2589e960647b1ae4537c4722743b40c9363d0",
+      "sha256": "f4bc63989f16df03868568bf952b177cf5a4d7235bd85b752a4fe19ddcb0871a",
       "license": "CC-BY-4.0",
       "url": "https://raviolelabs.github.io/game-motion-library/models/dance-robot.glb"
     },
     "poster": {
       "path": "posters/dance-robot.webp",
-      "bytes": 9680,
-      "sha256": "bf60ba7c50105c5f1444cceede565e12aa2fe64b3222b50076a8e7860f17648c",
+      "bytes": 9274,
+      "sha256": "a8b3d3461ebc8ca0e03af13acec7a243195ae7df04db3d444f5d2981c48af67f",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -67,8 +67,8 @@
     },
     "preview": {
       "path": "previews/dance-robot.mp4",
-      "bytes": 145839,
-      "sha256": "04e087154a091e29dfa0364796f5bdf069d7eb733b33d0c682383c51047312eb",
+      "bytes": 166866,
+      "sha256": "c86041a9dcf071a018e3e9ae832070ab847c5757ea18b40c795ab0e238e468fd",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -78,8 +78,8 @@
     },
     "hd": {
       "path": "samples/dance-robot.mp4",
-      "bytes": 418131,
-      "sha256": "f0ca0b16a9a2741ced9079124263a0ecd17f501ac5fe8ee9bcebf4e4c92c9a05",
+      "bytes": 608822,
+      "sha256": "92bfe56d8658aeb2dfda1e7a64631df34b352e83ce15929fd893d5ddf7affeaa",
       "license": "CC-BY-4.0",
       "width": 1080,
       "height": 1080,
@@ -91,11 +91,11 @@
   "previewRig": "universal-65",
   "display": {
     "center": [
-      0.03825,
-      0.96952,
-      0.14786
+      0.04025,
+      0.96729,
+      0.14304
     ],
-    "height": 2.29862,
+    "height": 2.29412,
     "floor": 0,
     "pitch": 0.087
   },

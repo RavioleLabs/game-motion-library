@@ -473,17 +473,11 @@ kbd {
   overflow: hidden;
   width: 100%;
 }
-.card[data-color='studio'] {
-  background: #f9f4f0;
-  border-color: #f6ede6;
-}
-.card[data-color='wild'],
-.card[data-color='kay'] {
+.card[data-color='wild'] {
   background: #eff5f5;
   border-color: #ecf2f3;
 }
-.card[data-color='dance'],
-.card[data-color='mini'] {
+.card[data-color='dance'] {
   background: #f3f1fa;
   border-color: #f0ecf9;
 }

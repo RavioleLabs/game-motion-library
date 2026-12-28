@@ -13,12 +13,12 @@ const sha = (b) => createHash('sha256').update(b).digest('hex');
 
 test('all catalog entries have 13 titles, per-clip endpoints, distinct track data and licenses', () => {
   languagesCheck(index);
-  assert.equal(a.length, 533);
+  assert.equal(a.length, 262);
   assert.equal(index.languages.length, 13);
   assert.equal(new Set(a.map((e) => e.fingerprint)).size, a.length);
-  assert.deepEqual(facet(a, 'license'), { 'CC0-1.0': 354, 'CC-BY-4.0': 179 });
-  assert.equal(a.filter((e) => e.files.hd).length, 24);
-  assert.equal(a.filter((e) => e.endpoints.match).length, 318);
+  assert.deepEqual(facet(a, 'license'), { 'CC0-1.0': 239, 'CC-BY-4.0': 23 });
+  assert.equal(a.filter((e) => e.files.hd).length, 20);
+  assert.equal(a.filter((e) => e.endpoints.match).length, 149);
   assert.deepEqual(Object.keys(facet(a, 'category')).sort(), [...categories].sort());
   assert.equal(csv(index), read('docs/catalog.csv', 'utf8'));
   for (const e of a) {
@@ -139,27 +139,27 @@ test('all GLBs pass Khronos validation and each stripped clip is free of geometr
   }
 });
 test('search combines multilingual names, approximate terms, rig, duration and rights', () => {
-  for (const term of ['smithing', 'forgeron', '鍛冶', 'forge', 'forjar', '锻造', 'studio-forge'])
+  for (const term of ['running', 'courir', 'sprinter', '全力疾走', 'esprintar', '冲刺', 'ual-sprint-loop'])
     assert.ok(
-      search(a, { q: term }).some((e) => e.id === 'studio-forge'),
+      search(a, { q: term }).some((e) => e.id === 'ual-sprint-loop'),
       term,
     );
   assert.ok(search(a, { q: 'cheval galoper' }).some((e) => e.id === 'wild-horse-gallop'));
   assert.ok(search(a, { q: 'epee' }).some((e) => e.id.includes('sword')));
   const r = search(a, { q: 'course', license: 'CC0-1.0', maxSeconds: 2 });
   assert.ok(r.length >= 3 && r.every((e) => e.duration <= 2 && e.license === 'CC0-1.0'));
-  assert.equal(search(a, { hd: true }).length, 24);
-  assert.equal(search(a, { hd: false }).length, a.length - 24);
+  assert.equal(search(a, { hd: true }).length, 20);
+  assert.equal(search(a, { hd: false }).length, a.length - 20);
   assert.deepEqual(search(a, { q: 'xqz9903139zz' }), []);
   assert.ok(search(a, { matchingEndpoints: false }).every((e) => !e.endpoints.match));
   assert.ok(search(a, { withProps: true }).every((e) => e.props.length));
-  assert.ok(compare(get('studio-forge'), get('studio-walk')).sameBaseRig);
-  assert.ok(!compare(get('studio-forge'), get('mini-hop')).sameBaseRig);
-  assert.doesNotMatch(credit(index, get('kay-cheering'), 'motion'), /CC BY/);
-  assert.match(credit(index, get('kay-cheering'), 'model'), /CC BY/);
+  assert.ok(compare(get('flight-vault'), get('flight-land')).sameBaseRig);
+  assert.ok(!compare(get('flight-vault'), get('dance-robot')).sameBaseRig);
+  assert.doesNotMatch(credit(index, get('ual-roll'), 'motion'), /CC BY/);
+  assert.match(credit(index, get('ual-roll'), 'model'), /CC BY/);
 });
 
-test('revised animal walks end after one gait cycle and the fall is a one-shot', () => {
+test('revised animal walks end after one gait cycle', () => {
   for (const [id, seconds] of [
     ['wild-cow-walk', 5 / 3],
     ['wild-zebra-walk', 4 / 3],
@@ -167,6 +167,4 @@ test('revised animal walks end after one gait cycle and the fall is a one-shot',
     assert.ok(Math.abs(get(id).duration - seconds) < 1e-5);
     assert.equal(get(id).endpoints.match, true);
   }
-  assert.equal(get('studio-flatten').endpoints.match, false);
-  assert.ok(get('studio-flatten').moving > 10);
 });

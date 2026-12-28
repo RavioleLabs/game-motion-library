@@ -1,5 +1,5 @@
 import { App } from '@modelcontextprotocol/ext-apps';
-const app = new App({ name: 'Raviole Motion', version: '2.0.0' });
+const app = new App({ name: 'Raviole Motion', version: '3.0.0' });
 const target = document.querySelector('main'),
   note = document.querySelector('#note');
 const domain = 'https://raviolelabs.github.io/game-motion-library/';

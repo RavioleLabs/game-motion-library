@@ -52,14 +52,14 @@
     "model": {
       "path": "models/strike-front-kick.glb",
       "bytes": 1247784,
-      "sha256": "abc52b934d6aa2d400a639600189e405105096f3388a7f7d49a82fbdb9b17d11",
+      "sha256": "1cd37b91ef8c9ac39575fa6b51b496e5357df173359c265a32ae44e08608eedb",
       "license": "CC-BY-4.0",
       "url": "https://raviolelabs.github.io/game-motion-library/models/strike-front-kick.glb"
     },
     "poster": {
       "path": "posters/strike-front-kick.webp",
-      "bytes": 9804,
-      "sha256": "91b994c20405b1dfe7e6aa72a369d86272c4bc98004aa997c01b94557bf6a9fa",
+      "bytes": 9610,
+      "sha256": "a32ddcd462088a6248c716df3433924cda48ee76c01df6e68e12ba73db8f1225",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -67,22 +67,33 @@
     },
     "preview": {
       "path": "previews/strike-front-kick.mp4",
-      "bytes": 73878,
-      "sha256": "330f9116f079691ac5b31066474b083ce32e598fd7ee92f4814b4309be0189a4",
+      "bytes": 73372,
+      "sha256": "800d72c8521cb7cc55c30365ff118b32f81a489c6b6006ed6807ec041e593c5c",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
       "frames": 17,
       "fps": 24,
       "url": "https://raviolelabs.github.io/game-motion-library/previews/strike-front-kick.mp4"
+    },
+    "hd": {
+      "path": "samples/strike-front-kick.mp4",
+      "bytes": 251464,
+      "sha256": "4af5011d17d08f19e1b99a5a0de91e0b482607ad8b1dad9f2c198a328f1135b0",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 21,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/strike-front-kick.mp4"
     }
   },
   "previewRig": "universal-65",
   "display": {
     "center": [
-      0.11664,
-      0.88444,
-      0.34738
+      0.11501,
+      0.88461,
+      0.34841
     ],
     "height": 2.09298,
     "floor": 0,

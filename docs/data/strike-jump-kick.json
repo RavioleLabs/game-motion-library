@@ -52,14 +52,14 @@
     "model": {
       "path": "models/strike-jump-kick.glb",
       "bytes": 1249000,
-      "sha256": "b362970cc8045492310fb2de4e03abcb89a64139bbd5d55357aeffc8887fc688",
+      "sha256": "bbef938c3fd16a9257a0507ebc44cd64f95bb7574cb0300604f9fe608bba21e2",
       "license": "CC-BY-4.0",
       "url": "https://raviolelabs.github.io/game-motion-library/models/strike-jump-kick.glb"
     },
     "poster": {
       "path": "posters/strike-jump-kick.webp",
-      "bytes": 8250,
-      "sha256": "76443c8af3735e2e02f3366f995ce7af68f85e37f37b49a5e67f6d93a6894794",
+      "bytes": 7914,
+      "sha256": "52b9f188c852680724cdc88421d04849263701809b8d4ff32a8846723b51acc3",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -67,8 +67,8 @@
     },
     "preview": {
       "path": "previews/strike-jump-kick.mp4",
-      "bytes": 73342,
-      "sha256": "f58bb04e0f1234ee7e94f575a3eeef6789bc50c15ffd174bf5da6e11357813ad",
+      "bytes": 72621,
+      "sha256": "11e167f32950db157c3bfdd84d401fc8c2edb1b016fafe13cef6a8f6af2250a0",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -78,8 +78,8 @@
     },
     "hd": {
       "path": "samples/strike-jump-kick.mp4",
-      "bytes": 195411,
-      "sha256": "83a50d61065dd250a5523eb0a6a528994208257f5ffbac97b97bb36902861aec",
+      "bytes": 240609,
+      "sha256": "b4b142c1734756774947dafc2d94b8e5da463b3ba5e1018ea96cf5f4b12a25ad",
       "license": "CC-BY-4.0",
       "width": 1080,
       "height": 1080,
@@ -91,9 +91,9 @@
   "previewRig": "universal-65",
   "display": {
     "center": [
-      0.09419,
-      1.09618,
-      0.26407
+      0.08932,
+      1.09646,
+      0.26311
     ],
     "height": 2.63419,
     "floor": -0.00573,

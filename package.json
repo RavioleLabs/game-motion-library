@@ -1,6 +1,6 @@
 {
   "name": "@raviolelabs/game-motion-library",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "type": "module",
   "license": "MIT",
   "repository": {
@@ -30,7 +30,7 @@
     "gltf-validator": "2.0.0-dev.3.10",
     "sharp": "0.35.6"
   },
-  "description": "Search 533 game animation clips in 13 languages, preview them in 3D and download GLBs with a local MCP server.",
+  "description": "Search 262 game animation clips in 13 languages, preview them in 3D and download GLBs with a local MCP server.",
   "bin": {
     "motion-mcp": "bin/cli.mjs"
   },

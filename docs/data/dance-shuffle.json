@@ -52,14 +52,14 @@
     "model": {
       "path": "models/dance-shuffle.glb",
       "bytes": 1257692,
-      "sha256": "02d011df2e61c78dc60ea92735fdbfc0b61c54097a11e4466f37541506bb03bc",
+      "sha256": "36c0f858fef744aa70014e109e28954b259f0c87eda73df8ab001f5b73212e94",
       "license": "CC-BY-4.0",
       "url": "https://raviolelabs.github.io/game-motion-library/models/dance-shuffle.glb"
     },
     "poster": {
       "path": "posters/dance-shuffle.webp",
-      "bytes": 9104,
-      "sha256": "232912dea34ee06da91887237ded88d3eb4282bc0e6916f86040297240783861",
+      "bytes": 9442,
+      "sha256": "d30e7593a79bc2828258874fa8e94411e72eec373f42e770750cb7bc063a134d",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -67,8 +67,8 @@
     },
     "preview": {
       "path": "previews/dance-shuffle.mp4",
-      "bytes": 158610,
-      "sha256": "491ec9e8e995d6bec6042fb4a2658389d942af32927dc666e3e0ee7dcc9d8cf3",
+      "bytes": 158388,
+      "sha256": "595f7dc2391cd14c671e48514757c453cac58cb3ab2c9e7212e77f16cf3decb5",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -78,8 +78,8 @@
     },
     "hd": {
       "path": "samples/dance-shuffle.mp4",
-      "bytes": 429131,
-      "sha256": "8ab633bb372c44cafa14c34e70db03956470db0a1eea92fe99b172a8b52b6fa3",
+      "bytes": 555583,
+      "sha256": "16a7ea72c6143937c75b03455094c8627acd325ffe2dc55a2b9fa21fe321ede0",
       "license": "CC-BY-4.0",
       "width": 1080,
       "height": 1080,
@@ -91,9 +91,9 @@
   "previewRig": "universal-65",
   "display": {
     "center": [
-      0.07307,
-      0.87129,
-      0.05629
+      0.07354,
+      0.87116,
+      0.05442
     ],
     "height": 2.10303,
     "floor": 0,

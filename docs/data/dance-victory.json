@@ -52,14 +52,14 @@
     "model": {
       "path": "models/dance-victory.glb",
       "bytes": 1254808,
-      "sha256": "9afb7c15a6d48c14ec9c101836c103140b03e82f1770926e93ccbe1aa0d5caf8",
+      "sha256": "dde7ce4a4153bedfd465fcb48c62179ac5f51a360e59484abd0c2e193b2ef13d",
       "license": "CC-BY-4.0",
       "url": "https://raviolelabs.github.io/game-motion-library/models/dance-victory.glb"
     },
     "poster": {
       "path": "posters/dance-victory.webp",
-      "bytes": 8644,
-      "sha256": "f102245c3292f870a671677ce10c7ea38dc88e169bcbb5089146bf79cd18526b",
+      "bytes": 8560,
+      "sha256": "fed4e5941ff01ecfec1add0693908aa2d6a64f0eae16625dd5198c062bcbaa9a",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -67,24 +67,35 @@
     },
     "preview": {
       "path": "previews/dance-victory.mp4",
-      "bytes": 124681,
-      "sha256": "248d17bc524d438baabc902ead620ea72c8c724dd153d39cf681154c5e6c0f47",
+      "bytes": 127215,
+      "sha256": "5de73210f8856b3db496ebf53efface071a127b9fdace5dd69a0000877aa897b",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
       "frames": 48,
       "fps": 24,
       "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-victory.mp4"
+    },
+    "hd": {
+      "path": "samples/dance-victory.mp4",
+      "bytes": 437021,
+      "sha256": "90e22c2f9d5192e3f9f4a932a7e4789c55861197a5fc61a9cf9670345c2847ef",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 60,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/dance-victory.mp4"
     }
   },
   "previewRig": "universal-65",
   "display": {
     "center": [
-      0.01202,
-      1.10584,
-      -0.01422
+      0.01488,
+      1.1055,
+      -0.00414
     ],
-    "height": 2.65298,
+    "height": 2.65002,
     "floor": 0,
     "pitch": 0.087
   },

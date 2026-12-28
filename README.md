@@ -4,34 +4,34 @@
 
 Find a game animation by action, duration, skeleton or license. Watch it on a character, inspect the joints, then take the source animation or download the skinned example. You can also search from your editor with the included MCP server.
 
-| [Forge](https://raviolelabs.github.io/game-motion-library/?clip=studio-forge) | [Dance](https://raviolelabs.github.io/game-motion-library/?clip=ual-dance-loop) | [Jump kick](https://raviolelabs.github.io/game-motion-library/?clip=strike-jump-kick) | [Gallop](https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-gallop) |
+| [Gallop](https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-gallop) | [Sprint](https://raviolelabs.github.io/game-motion-library/?clip=ual-sprint-loop) | [Jump kick](https://raviolelabs.github.io/game-motion-library/?clip=strike-jump-kick) | [Vault](https://raviolelabs.github.io/game-motion-library/?clip=flight-vault) |
 | --- | --- | --- | --- |
-| ![Forge](docs/posters/studio-forge.webp) | ![Dance](docs/posters/ual-dance-loop.webp) | ![Jump kick](docs/posters/strike-jump-kick.webp) | ![Gallop](docs/posters/wild-horse-gallop.webp) |
+| ![Gallop](docs/posters/wild-horse-gallop.webp) | ![Sprint](docs/posters/ual-sprint-loop.webp) | ![Jump kick](docs/posters/strike-jump-kick.webp) | ![Vault](docs/posters/flight-vault.webp) |
 
-- **533 clips** including alternate takes. Search their names in 13 languages. The interface is available in English and French.
-- **179 RavioleLabs clips** under CC BY 4.0, **239 Quaternius clips** and **115 Kay Lousberg clips** from CC0 collections.
-- **533 silent previews** at 600 × 600, ten-frame strips and **24 HD examples** at 1080 × 1080, 30 fps.
-- **318 source clips** whose first and last poses match within the published tolerances. Check speed and foot contact before treating a take as a seamless loop.
+- **262 clips**, each reviewed on its character. Search their names in 13 languages. The interface is available in English and French.
+- **239 Quaternius clips** from CC0 collections and **23 RavioleLabs clips** under CC BY 4.0.
+- **262 silent previews** at 600 × 600, ten-frame strips and **20 HD examples** at 1080 × 1080, 30 fps.
+- **149 source clips** whose first and last poses match within the published tolerances. Check speed and foot contact before treating a take as a seamless loop.
 
 ## Preview and download
 
-[Open an example](https://raviolelabs.github.io/game-motion-library/?clip=studio-forge). Drag to orbit. Press Space to pause, use the timeline to scrub and toggle the skeleton to inspect the joints. Favorites stay in your browser.
+[Open an example](https://raviolelabs.github.io/game-motion-library/?clip=wild-horse-gallop). Drag to orbit. Press Space to pause, use the timeline to scrub and toggle the skeleton to inspect the joints. Favorites stay in your browser.
 
 | Download | What you get |
 | --- | --- |
 | Motion only | A GLB with the original animation tracks and node hierarchy. No character geometry. Use it with a compatible skeleton or retarget it in your editor. |
-| Animated character | A GLB with a skinned Quaternius mannequin or animal. The mannequin has a custom finish. Adapted motion and accessory placement can differ from the source. |
+| Animated character | A GLB with a skinned Quaternius mannequin or animal. The mannequin has a custom finish. Adapted motion can differ from the source. |
 | Preview | A short silent MP4. Selected clips also have an HD sample. |
 | Metadata | Source, author, license, dimensions, duration, fingerprints and file digests. |
 
-Source rig, joint counts and pose comparisons describe the motion-only file. Check `previewRig` for the character. Some gestures are mimed. Check `props` and inspect the action with your own rig before using it. [Data format](DATA.md).
+Source rig, joint counts and pose comparisons describe the motion-only file. Check `previewRig` for the character. Some gestures are mimed. Inspect the action with your own rig before using it. [Data format](DATA.md).
 
 ## MCP
 
-Use Node.js 22+ with npm. Search runs locally from a bundled catalog. No key or account is required. The [small CLI package](https://github.com/RavioleLabs/game-motion-library/releases/download/v2.0.0/raviolelabs-game-motion-library-2.0.0.tgz) loads assets only when requested.
+Use Node.js 22+ with npm. Search runs locally from a bundled catalog. No key or account is required. The [small CLI package](https://github.com/RavioleLabs/game-motion-library/releases/download/v3.0.0/raviolelabs-game-motion-library-3.0.0.tgz) loads assets only when requested.
 
 ```sh
-npx --yes --package=https://github.com/RavioleLabs/game-motion-library/releases/download/v2.0.0/raviolelabs-game-motion-library-2.0.0.tgz motion-mcp search "gallop" --limit 3
+npx --yes --package=https://github.com/RavioleLabs/game-motion-library/releases/download/v3.0.0/raviolelabs-game-motion-library-3.0.0.tgz motion-mcp search "gallop" --limit 3
 ```
 
 For an MCP client with stdio support, add this entry to your existing configuration.
@@ -43,7 +43,7 @@ For an MCP client with stdio support, add this entry to your existing configurat
       "command": "npx",
       "args": [
         "--yes",
-        "--package=https://github.com/RavioleLabs/game-motion-library/releases/download/v2.0.0/raviolelabs-game-motion-library-2.0.0.tgz",
+        "--package=https://github.com/RavioleLabs/game-motion-library/releases/download/v3.0.0/raviolelabs-game-motion-library-3.0.0.tgz",
         "motion-mcp"
       ]
     }
@@ -58,10 +58,10 @@ The server provides `motion_facets`, `motion_search`, `motion_get`, `motion_comp
 With a local checkout, run `npm ci` first. These commands do not start a server.
 
 ```sh
-node bin/cli.mjs search "forger" --lang fr --limit 3
-node bin/cli.mjs compare studio-forge studio-walk
-node bin/cli.mjs asset studio-forge --format model
-node bin/cli.mjs download studio-forge --format motion --out .
+node bin/cli.mjs search "galoper" --lang fr --limit 3
+node bin/cli.mjs compare flight-vault flight-land
+node bin/cli.mjs asset flight-vault --format model
+node bin/cli.mjs download flight-vault --format motion --out .
 ```
 
 Downloads verify the expected byte length and SHA-256 digest and refuse to replace an existing file. Downloading and opening remote previews requires internet access.
@@ -77,22 +77,19 @@ for (const item of items) {
 }
 ```
 
-[Complete record](https://raviolelabs.github.io/game-motion-library/data/studio-forge.json) with absolute URLs and a ready-to-copy credit.
+[Complete record](https://raviolelabs.github.io/game-motion-library/data/wild-horse-gallop.json) with absolute URLs and a ready-to-copy credit.
 
 ## Collections
 
 | Collection | Clips | Content |
 | --- | ---: | --- |
-| Studio | 42 | Work, domestic routines and animated accessories |
-| Craft | 41 | Real-time performances baked onto a compact rig |
-| Stage | 41 | Alternate takes on the same compact rig |
-| Flight | 17 | Takeoffs, landings and aerial moves |
-| Mini | 8 | Waves, jumps and rolls |
-| Dance | 10 | Full-body gestures and dance |
-| Strike | 20 | Kicks, punches, swings and throws |
-| Universal Animation Library 1 and 2 | 81 | Quaternius humanoid actions |
-| KayKit Character Animations | 115 | Kay Lousberg’s movement, tools, simulation and combat actions |
 | Wild | 158 | Quaternius animals across 17 species |
+| Universal Animation Library 1 and 2 | 81 | Quaternius humanoid actions |
+| Flight | 17 | Takeoffs, landings and aerial moves |
+| Dance | 4 | Full-body dance |
+| Strike | 2 | Jump kick and front kick |
+
+Version 3 removes 271 clips that did not hold up on the mannequin, mostly work gestures with tools. They remain available under the [v2.0.0 tag](https://github.com/RavioleLabs/game-motion-library/tree/v2.0.0).
 
 ## Build and test
 

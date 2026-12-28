@@ -43,22 +43,14 @@ const vocabulary = [
   ['boxing|boxing punch|boxe|punch|poing', 'punch', 'hook', 'jab', 'uppercut', 'cross'],
   ['dance|dancing|danse|danser|tanz|bailar|baile|ダンス|跳舞', 'dance'],
   ['wave|waving|coucou|saluer|salut|waving hand|saludo|手を振る', 'greet', 'waving', 'wave'],
-  [
-    'crafting|smith|blacksmith|forgeron|forger|forge|smithing|enclume|anvil|schmied|herrería|鍛冶|锻造',
-    'forge',
-  ],
   ['farmer|farm|farming|paysan|ferme|jardin', 'farm', 'plants', 'scythe', 'harvest'],
-  ['drum|tambour', 'drum'],
-  ['guitar|guitare', 'guitar'],
   ['combat|fight|fighting|bataille', 'combat', 'strike', 'attack'],
   ['épée|epee|saber|sword|katana', 'sword'],
-  ['arrow|archer|archery|fleche|arc|bow', 'bow'],
   ['horse|cheval|chevaux|pferd|equine|马', 'horse'],
   ['dog|chien|chiens|canine|hund|perro|犬|狗', 'pug', 'husky', 'shiba'],
   ['animal|animals|animaux|faune|quadruped|quadrupède', 'wild'],
   ['idle|standing|attente|repos|immobile|attendre', 'idle', 'rest'],
   ['mesh|props|accessoire|accessoires', 'has props'],
-  ['fishing|fisherman|pêche|pecheur|pêcher', 'fish'],
   ['salto arrière|tonneau|flip', 'roll'],
 ];
 const aliases = new Map(

@@ -52,14 +52,14 @@
     "model": {
       "path": "models/dance-electro.glb",
       "bytes": 1277896,
-      "sha256": "7b155e2fe2ac32a42efcc15666106245345c6b71ec2d525823f48024cd6b9fae",
+      "sha256": "dd34bdb6c4984bd1bd5a49a90381ac66e81bf4db54a97335207c6b79e5ca7231",
       "license": "CC-BY-4.0",
       "url": "https://raviolelabs.github.io/game-motion-library/models/dance-electro.glb"
     },
     "poster": {
       "path": "posters/dance-electro.webp",
-      "bytes": 9102,
-      "sha256": "0663fe5c4bfbe6088f7d5e5f282fd101b5a4ea045be2b6b827f9b8a80b4448c1",
+      "bytes": 9266,
+      "sha256": "81014714dbefc6f69b90246ed2c1fe55f375720c9aca25a713feede657772dde",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
@@ -67,24 +67,35 @@
     },
     "preview": {
       "path": "previews/dance-electro.mp4",
-      "bytes": 321172,
-      "sha256": "a5b0dbe0568ea8f3065f46f6f3ccbe009a25f41bf8069ad5632b8617001da1aa",
+      "bytes": 318244,
+      "sha256": "8ee19220774e600cd2adca49b8ebd1b37a489748ca7df931eecdd9144d880412",
       "license": "CC-BY-4.0",
       "width": 600,
       "height": 600,
       "frames": 96,
       "fps": 24,
       "url": "https://raviolelabs.github.io/game-motion-library/previews/dance-electro.mp4"
+    },
+    "hd": {
+      "path": "samples/dance-electro.mp4",
+      "bytes": 1133630,
+      "sha256": "ef695323ae8187c2b1acc28176ab48f40bbf868542602afe7298722a48f3ad66",
+      "license": "CC-BY-4.0",
+      "width": 1080,
+      "height": 1080,
+      "frames": 120,
+      "fps": 30,
+      "url": "https://raviolelabs.github.io/game-motion-library/samples/dance-electro.mp4"
     }
   },
   "previewRig": "universal-65",
   "display": {
     "center": [
-      0.12247,
-      0.9879,
-      0.07855
+      0.12826,
+      0.97998,
+      0.09601
     ],
-    "height": 2.34839,
+    "height": 2.3258,
     "floor": 0,
     "pitch": 0.087
   },

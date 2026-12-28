@@ -2,7 +2,7 @@
   "mcpServers": {
     "raviole-motion": {
       "command": "npx",
-      "args": ["--yes", "--package=https://github.com/RavioleLabs/game-motion-library/releases/download/v2.0.0/raviolelabs-game-motion-library-2.0.0.tgz", "motion-mcp"]
+      "args": ["--yes", "--package=https://github.com/RavioleLabs/game-motion-library/releases/download/v3.0.0/raviolelabs-game-motion-library-3.0.0.tgz", "motion-mcp"]
     }
   }
 }
